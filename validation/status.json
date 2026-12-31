@@ -2,7 +2,7 @@
   "schema_version": "1.0",
   "model_version": "ash-physics-v0.2",
   "commit": "",
-  "updated_utc": "2026-06-28T13:15:00Z",
+  "updated_utc": "2026-12-31T03:09:44Z",
   "tasks": [
     {
       "id": "PKG-001",
@@ -305,16 +305,17 @@
         "docs/ash-physics-validation/scripts/check_sensitive_language.py",
         "docs/ash-physics-validation/scripts/run_repository_gate.py"
       ],
-      "notes": "Claim and strict repository scanners are present and wired into CI and the repository gate."
+      "notes": "The pytest suite runs the claim and sensitive-language checks as separate required tests."
     },
     {
       "id": "CI-001",
-      "status": "complete",
-      "completion_type": "implementation_verified",
+      "status": "deferred",
+      "completion_type": "scaffold_created",
       "evidence": [
-        ".github/workflows/ci.yml"
+        "README.md",
+        "tests/test_local_verification.py"
       ],
-      "notes": "Repository CI runs verification, artifact generation, proof, test, language, schema, and consistency gates."
+      "notes": "Commit 38d8565 retired hosted execution. Repository Signal targets a separate local worker. The local checks do not certify hosted execution."
     }
   ],
   "verification_commands": [

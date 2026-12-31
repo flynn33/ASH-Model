@@ -1,0 +1,158 @@
+# Explicit execution policy: local-only
+# Runtimes and pwsh must be preinstalled on local workers; unavailable workers remain queued.
+name: 'Repository Signal Python tests (pyproject.toml)'
+run-name: 'Signal ${{ inputs.signal_operation || github.run_id }} - ${{ github.ref_name }}'
+'on':
+  workflow_dispatch:
+    inputs:
+      signal_operation:
+        description: 'Repository Signal run identifier'
+        type: string
+        required: false
+permissions:
+  contents: read
+jobs:
+  build-test:
+    if: 'github.repository_id == ''1120270361'' && (github.ref == ''refs/heads/ash-runic-geometry'' && ((github.event_name == ''workflow_dispatch'' && github.actor == github.repository_owner) || ((github.event_name == ''push'' || github.event_name == ''schedule'') && github.ref_protected == true)))'
+    runs-on: ['self-hosted', 'Windows', 'X64', 'signal-ash-runic-1120270361']
+    name: build-test (${{ matrix.variant }})
+    strategy:
+      fail-fast: false
+      matrix:
+        variant: ['3.12']
+    defaults:
+      run:
+        shell: powershell
+        working-directory: '.'
+    env:
+      CI_VARIANT: ${{ matrix.variant }}
+      CI_MANIFEST: './pyproject.toml'
+      CI_OUTPUT: 'dist'
+      CI_TARGET_OS: 'Windows'
+      CI_TARGET_ARCH: 'X64'
+      CI_EVIDENCE_ROOT: 'D:\RepositorySignal-CI-Artifacts'
+    steps:
+      - name: Verify worker platform
+        working-directory: '.'
+        run: |
+          $ErrorActionPreference = 'Stop'
+          if ($env:RUNNER_OS -ne $env:CI_TARGET_OS -or $env:RUNNER_ARCH -ne $env:CI_TARGET_ARCH) { throw 'Worker platform differs from approved policy.' }
+      - name: Prepare local evidence
+        id: evidence
+        working-directory: '.'
+        run: |
+          $ErrorActionPreference = 'Stop'
+          $path = $env:CI_EVIDENCE_ROOT
+          foreach ($part in @($env:GITHUB_REPOSITORY_ID,$env:GITHUB_SHA,$env:GITHUB_RUN_ID,$env:GITHUB_RUN_ATTEMPT,'build-test',($env:RUNNER_OS + '-' + $env:RUNNER_ARCH),$env:CI_VARIANT)) { $path = Join-Path $path $part }
+          if (Test-Path -LiteralPath $path) { throw 'Evidence already exists; preserve it and use a new run attempt.' }
+          New-Item -ItemType Directory -Path $path -Force | Out-Null
+          Add-Content -LiteralPath $env:GITHUB_ENV -Value ('CI_EVIDENCE=' + $path) -Encoding utf8
+          Write-Output ('Evidence destination: ' + $path)
+          $proof = @{repository=$env:GITHUB_REPOSITORY;repositoryId=$env:GITHUB_REPOSITORY_ID;commit=$env:GITHUB_SHA;workflow=$env:GITHUB_WORKFLOW_REF;job=$env:GITHUB_JOB;jobName=('build-test ('+$env:CI_VARIANT+')');run=$env:GITHUB_RUN_ID;attempt=$env:GITHUB_RUN_ATTEMPT;variant=$env:CI_VARIANT;platform=$env:RUNNER_OS;architecture=$env:RUNNER_ARCH;runner=$env:RUNNER_NAME}
+          $proof.validation = 'pending'
+          $proof.status = 'in_progress'
+          $proof | ConvertTo-Json | Set-Content -LiteralPath (Join-Path $path 'revision.json') -Encoding utf8
+      - name: Check out triggering revision
+        uses: actions/checkout@11d5960a326750d5838078e36cf38b85af677262
+        with:
+          persist-credentials: false
+      - name: 'Verify preinstalled toolchain'
+        run: |
+          $ErrorActionPreference = 'Stop'
+          $wanted = $env:CI_VARIANT.Replace('.x','')
+          $versionPattern = '^' + [regex]::Escape($wanted) + '(?:\.|$)'
+          $cache = if ($env:RUNNER_TOOL_CACHE) { Join-Path $env:RUNNER_TOOL_CACHE 'Python' } else { $null }
+          if ($cache -and (Test-Path -LiteralPath $cache -PathType Container)) {
+            $versions = Get-ChildItem -LiteralPath $cache -Directory | Where-Object { $_.Name -match '^\d+(?:\.\d+){1,3}$' -and $_.Name -match $versionPattern } | Sort-Object { [version]$_.Name } -Descending
+            foreach ($version in $versions) {
+              $bin = Join-Path $version.FullName $env:CI_TARGET_ARCH.ToLowerInvariant()
+              if ($env:RUNNER_OS -ne 'Windows' -and 'python' -ne 'dotnet') { $bin = Join-Path $bin 'bin' }
+              $executable = if ($env:RUNNER_OS -eq 'Windows') { 'python.exe' } else { 'python' }
+              if (Test-Path -LiteralPath (Join-Path $bin $executable) -PathType Leaf) {
+                $env:PATH = $bin + [IO.Path]::PathSeparator + $env:PATH
+                Add-Content -LiteralPath $env:GITHUB_PATH -Value $bin -Encoding utf8
+                break
+              }
+            }
+          }
+          Get-Command python -ErrorAction Stop | Out-Null
+          $actual = & python --version
+          if ($LASTEXITCODE) { exit $LASTEXITCODE }
+          if (($actual -replace '^[^0-9]*','') -notmatch $versionPattern) { throw ('Preinstall the approved runtime: ' + $env:CI_VARIANT + '; actual: ' + $actual) }
+      - name: 'Python tests'
+        id: validation
+        run: |
+          $ErrorActionPreference = 'Stop'
+          Start-Transcript -Path (Join-Path $env:CI_EVIDENCE 'validation.log') -NoClobber | Out-Null
+          try {
+
+          $venv = Join-Path $env:RUNNER_TEMP ('signal-venv-' + [guid]::NewGuid())
+          python -m venv $venv
+          if ($LASTEXITCODE) { exit $LASTEXITCODE }
+          $python = if ($env:RUNNER_OS -eq 'Windows') { Join-Path $venv 'Scripts/python.exe' } else { Join-Path $venv 'bin/python' }
+          try {
+            if (Test-Path Pipfile) {
+              & $python -m pip install pipenv
+              if ($LASTEXITCODE) { exit $LASTEXITCODE }
+              $env:VIRTUAL_ENV = $venv
+              if (Test-Path Pipfile.lock) { & $python -m pipenv sync --dev } else { & $python -m pipenv install --dev }
+              if ($LASTEXITCODE) { exit $LASTEXITCODE }
+            }
+            foreach ($file in @('requirements.txt','requirements-dev.txt','requirements-test.txt')) {
+              if (Test-Path $file) { & $python -m pip install -r $file; if ($LASTEXITCODE) { exit $LASTEXITCODE } }
+            }
+            if ((Test-Path pyproject.toml) -or (Test-Path setup.py) -or (Test-Path setup.cfg)) {
+              & $python -m pip install -e .
+              if ($LASTEXITCODE) { exit $LASTEXITCODE }
+            }
+            & $python -m pip install pytest
+            if ($LASTEXITCODE) { exit $LASTEXITCODE }
+            & $python -m pytest --junitxml="$env:CI_EVIDENCE/tests.xml"
+            if ($LASTEXITCODE) { exit $LASTEXITCODE }
+          } finally { Remove-Item -LiteralPath $venv -Recurse -Force }
+          } finally { Stop-Transcript | Out-Null }
+      - name: Record validation outcome
+        if: ${{ always() && steps.evidence.outcome == 'success' }}
+        working-directory: '.'
+        env:
+          CI_JOB_STATUS: ${{ job.status }}
+          CI_VALIDATION_RESULT: ${{ steps.validation.outcome }}
+        run: |
+          $ErrorActionPreference = 'Stop'
+          $result = $env:CI_VALIDATION_RESULT
+          if (!$result) { $result = 'skipped' }
+          $proof = @{repository=$env:GITHUB_REPOSITORY;repositoryId=$env:GITHUB_REPOSITORY_ID;commit=$env:GITHUB_SHA;workflow=$env:GITHUB_WORKFLOW_REF;job=$env:GITHUB_JOB;jobName=('build-test ('+$env:CI_VARIANT+')');run=$env:GITHUB_RUN_ID;attempt=$env:GITHUB_RUN_ATTEMPT;variant=$env:CI_VARIANT;platform=$env:RUNNER_OS;architecture=$env:RUNNER_ARCH;runner=$env:RUNNER_NAME}
+          $proof.validation = $result
+          $proof.status = $env:CI_JOB_STATUS
+          $proof | ConvertTo-Json | Set-Content -LiteralPath (Join-Path $env:CI_EVIDENCE 'revision.json') -Encoding utf8
+          $ledger = @()
+          foreach ($name in @('revision.json','validation.log')) {
+            $file = Join-Path $env:CI_EVIDENCE $name
+            if (Test-Path -LiteralPath $file -PathType Leaf) {
+              $stream = [IO.File]::OpenRead($file)
+              $hash = [Security.Cryptography.SHA256]::Create()
+              try {
+                $ledger += @{ name=$name; bytes=$stream.Length; sha256=[BitConverter]::ToString($hash.ComputeHash($stream)).Replace('-','').ToLowerInvariant() }
+              } finally { $hash.Dispose(); $stream.Dispose() }
+            }
+          }
+          $manifest = @{ version=1; identity=$proof; files=$ledger }
+          $temp = Join-Path $env:CI_EVIDENCE ('manifest-'+[guid]::NewGuid().ToString('N')+'.tmp')
+          $manifest | ConvertTo-Json -Depth 5 | Set-Content -LiteralPath $temp -Encoding utf8
+          [IO.File]::Move($temp,(Join-Path $env:CI_EVIDENCE 'manifest.json'))
+          if ($result -ne 'success' -or $env:CI_JOB_STATUS -ne 'success') { throw ('Validation did not complete successfully: ' + $result + ' / ' + $env:CI_JOB_STATUS) }
+  required-check:
+    name: 'CI gate ci-python pyproject.toml'
+    needs: build-test
+    if: ${{ always() }}
+    runs-on: ['self-hosted', 'Windows', 'X64', 'signal-ash-runic-1120270361']
+    defaults:
+      run:
+        shell: powershell
+    steps:
+      - name: Verify every build completed successfully
+        env:
+          RESULT: ${{ needs.build-test.result }}
+        run: |
+          Write-Output ('Build result: ' + $env:RESULT)
+          if ($env:RESULT -ne 'success') { throw ('Required build failed, cancelled or skipped: ' + $env:RESULT) }

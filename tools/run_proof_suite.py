@@ -841,10 +841,12 @@ def main() -> int:
     (output_directory / "computational-certificate.json").write_text(
         json.dumps(certificate, indent=2, sort_keys=True) + "\n",
         encoding="utf-8",
+        newline="\n",
     )
     (output_directory / "computational-certificate.md").write_text(
         _markdown(certificate),
         encoding="utf-8",
+        newline="\n",
     )
     print(json.dumps({"all_checks_pass": certificate["all_checks_pass"], "checks": certificate["checks"]}, indent=2))
     return 0 if certificate["all_checks_pass"] else 1

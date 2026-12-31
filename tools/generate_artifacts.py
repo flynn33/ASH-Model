@@ -99,7 +99,7 @@ def _write_branch_topology() -> Path:
         ],
     }
     path = REPO_ROOT / "data" / "branch-topology.json"
-    path.write_text(json.dumps(payload, indent=2, sort_keys=True) + "\n", encoding="utf-8")
+    path.write_text(json.dumps(payload, indent=2, sort_keys=True) + "\n", encoding="utf-8", newline="\n")
     return path
 
 
@@ -113,14 +113,15 @@ def _write_simulation_data() -> tuple[Path, Path]:
         seed=20260624,
     )
     csv_path = REPO_ROOT / "data" / "simulation-results.csv"
-    np.savetxt(
-        csv_path,
-        result.agents,
-        fmt="%d",
-        delimiter=",",
-        header="dim1,dim2,dim3,dim4,dim5,dim6,dim7,dim8,dim9",
-        comments="",
-    )
+    with csv_path.open("w", encoding="utf-8", newline="") as handle:
+        np.savetxt(
+            handle,
+            result.agents,
+            fmt="%d",
+            delimiter=",",
+            header="dim1,dim2,dim3,dim4,dim5,dim6,dim7,dim8,dim9",
+            comments="",
+        )
     metadata = {
         "seed": result.seed,
         "agent_count": len(result.agents),
@@ -132,7 +133,7 @@ def _write_simulation_data() -> tuple[Path, Path]:
         "interpretation": "Controlled mixing sample; not evidence that ASH transforms uniquely produce the binomial envelope.",
     }
     metadata_path = REPO_ROOT / "data" / "simulation-metadata.json"
-    metadata_path.write_text(json.dumps(metadata, indent=2, sort_keys=True) + "\n", encoding="utf-8")
+    metadata_path.write_text(json.dumps(metadata, indent=2, sort_keys=True) + "\n", encoding="utf-8", newline="\n")
     return csv_path, metadata_path
 
 
@@ -319,7 +320,7 @@ def _write_manifest(paths: list[Path]) -> Path:
         }
     manifest_path = REPO_ROOT / "proofs" / "artifact-manifest.json"
     manifest_path.parent.mkdir(parents=True, exist_ok=True)
-    manifest_path.write_text(json.dumps(entries, indent=2, sort_keys=True) + "\n", encoding="utf-8")
+    manifest_path.write_text(json.dumps(entries, indent=2, sort_keys=True) + "\n", encoding="utf-8", newline="\n")
     return manifest_path
 
 

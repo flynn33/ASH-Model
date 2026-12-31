@@ -213,13 +213,13 @@
     },
     {
       "id": "CI-001",
-      "title": "Wire validation checks into CI",
-      "status": "complete",
+      "title": "Run repository validation on GitHub-hosted workers",
+      "status": "deferred",
       "required_paths": [
         ".github/workflows/ci.yml"
       ],
       "evidence": [
-        ".github/workflows/ci.yml"
+        "README.md"
       ]
     }
   ],

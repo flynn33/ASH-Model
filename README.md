@@ -150,12 +150,20 @@ Exact formulas, thresholds, bit ordering, and transition rules are normative in 
 ## Install and verify
 
 ```bash
-python3 -m pip install -e ".[dev]"
+python3 -m pip install -r requirements-test.txt
 python3 tools/generate_artifacts.py
 python3 tools/run_proof_suite.py
 python3 -m pytest
 python3 tools/verify_repository.py
 ```
+
+Use a Python 3.12 environment outside the checkout so installed files stay out of the source manifest. The test requirements include the development extras and pinned R012–R016 dependencies. To run the full repository audit in a clean checkout, use `python3 tools/final_repository_audit.py . --continue-on-failure`. The audit writes the local checkout path into its readiness report.
+
+### Local verification on ash-runic-geometry
+
+The manual Repository Signal workflow selects a dedicated Windows x64 worker with Python 3.12. It runs pytest, including the runic baseline, both language scans, the repository gate, the proof and artifact checks, and the preprint checksums. Reports stay on the worker. Dispatch requires the workflow on the default branch and an enrolled worker.
+
+The GitHub-hosted workflow tracked by CI-001 was [retired to stop runner charges](https://github.com/flynn33/ASH-Model/commit/38d856504a93d941e22616ae94774cc076b18f66). Hosted execution remains deferred.
 
 After changing manuscript source, bibliography inputs, generated figures, or the committed PDF, refresh the source-input manifest before regenerating the proof certificate:
 

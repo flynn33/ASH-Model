@@ -1,0 +1,3 @@
+# Repository Signal installs this file from the repository root before pytest.
+-e .[dev]
+-r docs/ash-cosmology/r012-r016-science-remediation/requirements.txt
