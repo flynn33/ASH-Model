@@ -41,3 +41,12 @@ def test_preprint_package_checksums():
     for entry in entries:
         digest, path = entry.split("  ", 1)
         assert hashlib.sha256((package / path).read_bytes()).hexdigest() == digest, path
+
+
+def test_signal_workflow_matches_reviewed_local_only_recipe():
+    # Signal compares its full preview, including the indented empty line.
+    # Recheck the target, branch guard and permissions before accepting a new digest.
+    workflow = ROOT / ".github/workflows/repository-signal-ci-python-local-only-windows-x64.yml"
+    assert hashlib.sha256(workflow.read_bytes()).hexdigest() == (
+        "c220ac9fb62fe62f2d1ad764caa192b4965db33c30c5d65f8a6f1552fc815ed8"
+    )

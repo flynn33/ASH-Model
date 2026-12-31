@@ -85,7 +85,7 @@ jobs:
           $ErrorActionPreference = 'Stop'
           Start-Transcript -Path (Join-Path $env:CI_EVIDENCE 'validation.log') -NoClobber | Out-Null
           try {
-
+          
           $venv = Join-Path $env:RUNNER_TEMP ('signal-venv-' + [guid]::NewGuid())
           python -m venv $venv
           if ($LASTEXITCODE) { exit $LASTEXITCODE }

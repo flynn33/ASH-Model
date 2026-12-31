@@ -5,3 +5,6 @@
 *.docx binary
 data/ash-state-reference.csv -text
 data/codewords.csv -text
+# Signal owns the exact bytes of this recipe, including indentation on line 88.
+# tests/test_local_verification.py checks every byte against the reviewed preview.
+.github/workflows/repository-signal-ci-python-local-only-windows-x64.yml whitespace=-blank-at-eol
