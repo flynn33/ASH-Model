@@ -1,0 +1,46 @@
+# ASH Runic Geometry
+
+**Research plan v0.1.0 · 30 December 2026 · James Daley**
+
+Can a single, reproducible description of rune strokes place related forms of the Elder Futhark in the same ASH orbit more often than comparable encodings would by chance?
+
+The project has two goals. First, test how much structure a fixed geometric encoding preserves across 24 rune identities and their documented variants. Second, use the same algebra to construct new bindrunes and branching designs whose transformations can be traced back to their inputs. A negative result in the first study still leaves a usable design system.
+
+[Mathematical basis](MATHEMATICS.md) · [Research roadmap](ROADMAP.md) · [Reference values](baseline.json) · [Verification script](verify_baseline.py)
+
+## What the first experiment teaches us
+
+Consider the proposed transcription of ᛟ as `000110110` and ᛗ as `101100100`. Both have weight four. They differ in four positions. Yet they lie in different orbits because one of the changed positions is coordinate 8, which every ASH translation preserves.
+
+Changing which stroke receives coordinate 8 can change the answer. This makes the choice of encoding part of the experiment. The two strings above are regression examples only. No approved glyph atlas exists yet.
+
+## Research objectives
+
+1. **Define the observations.** Catalogue sourced forms, distinguish inscription variants from modern redrawings and record every decision to join, split or orient a stroke.
+2. **Test representation quality.** Measure coverage, collisions and reconstruction loss before examining orbits. A feature vector may summarize a drawing without identifying it uniquely.
+3. **Classify the accepted states.** Publish the representative, syndrome, admissible translations and decoding distances for each state. Retain ambiguous and unrepresentable cases in the inventory.
+4. **Test the geometry.** Compare the fixed mapping against all relabelings of the seven mutable features and against matched angular symbols. Report the size and uncertainty of any effect, including null results.
+5. **Construct and evaluate.** Compare overlay with cancellation, record the action at each branch and test what can be recovered after controlled damage.
+
+## Scope and evidence
+
+| Evidence | What it supports |
+|---|---|
+| Finite enumeration | The canonical code contains seven Fano lines and their seven complements among its weight-four masks. |
+| Registered glyph experiment | Whether a specified mapping captures structure in the selected corpus. This remains open. |
+| Constructed artwork | A reproducible modern design and its transformation history. |
+| Historical interpretation | Requires independent runological evidence. A geometric match alone cannot establish original intent or shared meaning. |
+
+The project reuses the [ASH algebra](../canonical-computational-specification.md). The proposed stroke features belong to a separate application of that algebra. The original image measurements, state ordering, code and decoder stay fixed.
+
+## Reproduce the baseline
+
+From the repository root with Python 3.10 or later, run
+
+```sh
+python3 docs/ash-runic-geometry/verify_baseline.py
+```
+
+The read-only check uses the standard library. It reconstructs the code from the four rows, compares every message and state with both reference tables, checks all 21 pairs of Fano points, enumerates all 5,040 relabelings and runs a positive and a negative orbit control. It exits unsuccessfully on a discrepancy. The check covers the finite research baseline only.
+
+**Next decision** — Can eight independently defined binary features represent the selected forms at an acceptable loss? Start with [ARG-01](ROADMAP.md#arg-01--source-atlas). Document the corpus and geometry before giving any feature a mathematical role.

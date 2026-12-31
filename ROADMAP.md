@@ -133,6 +133,8 @@ Primary roadmap sources:
 | R-014 | External likelihoods, matched empirical baselines, and reviewed data products | `complete` | 2026-06-28 | [`src/ash_model/external_likelihoods.py`](src/ash_model/external_likelihoods.py), [`tests/test_external_likelihoods.py`](tests/test_external_likelihoods.py), [`tools/generate_external_likelihoods.py`](tools/generate_external_likelihoods.py), [`config/ash_r014_likelihood_contract.json`](config/ash_r014_likelihood_contract.json), [`config/ash_r014_data_product_registry.json`](config/ash_r014_data_product_registry.json), [`docs/ash-cosmology/external-likelihoods/roadmap-014/README.md`](docs/ash-cosmology/external-likelihoods/roadmap-014/README.md), [`data/ash-cosmology/external-likelihoods/v0.1/`](data/ash-cosmology/external-likelihoods/v0.1/), [`figures/ash-cosmology/external-likelihoods/v0.1/`](figures/ash-cosmology/external-likelihoods/v0.1/), [`validation/external-likelihoods/roadmap-014/outputs/verification.json`](validation/external-likelihoods/roadmap-014/outputs/verification.json) |
 | R-015 | Locked prospective or held-out scientific predictions | `complete` | 2026-06-28 | [`src/ash_model/locked_predictions.py`](src/ash_model/locked_predictions.py), [`tests/test_locked_predictions.py`](tests/test_locked_predictions.py), [`tools/generate_locked_predictions.py`](tools/generate_locked_predictions.py), [`config/ash_r015_prediction_lock_contract.json`](config/ash_r015_prediction_lock_contract.json), [`predictions/locked/r015_prediction_ledger.locked.json`](predictions/locked/r015_prediction_ledger.locked.json), [`predictions/locked/r015_lock_certificate.json`](predictions/locked/r015_lock_certificate.json), [`data/ash-cosmology/locked-predictions/v0.1/`](data/ash-cosmology/locked-predictions/v0.1/), [`docs/ash-cosmology/locked-predictions/roadmap-015/README.md`](docs/ash-cosmology/locked-predictions/roadmap-015/README.md), [`validation/locked-predictions/roadmap-015/outputs/verification.json`](validation/locked-predictions/roadmap-015/outputs/verification.json) |
 | R-016 | Branch-centered cosmology model closure | `complete` | 2026-06-28 | [`src/ash_model/branch_centered_closure.py`](src/ash_model/branch_centered_closure.py), [`tests/test_branch_centered_closure.py`](tests/test_branch_centered_closure.py), [`tools/generate_branch_centered_closure.py`](tools/generate_branch_centered_closure.py), [`config/ash_r016_branch_centered_closure_contract.json`](config/ash_r016_branch_centered_closure_contract.json), [`docs/ash-cosmology/branch-centered-closure/roadmap-016/README.md`](docs/ash-cosmology/branch-centered-closure/roadmap-016/README.md), [`data/ash-cosmology/branch-centered-closure/v0.1/`](data/ash-cosmology/branch-centered-closure/v0.1/), [`figures/ash-cosmology/branch-centered-closure/v0.1/`](figures/ash-cosmology/branch-centered-closure/v0.1/), [`validation/branch-centered-closure/roadmap-016/outputs/r016_closure_certificate.json`](validation/branch-centered-closure/roadmap-016/outputs/r016_closure_certificate.json), [`validation/branch-centered-closure/roadmap-016/outputs/runtime_verification.json`](validation/branch-centered-closure/roadmap-016/outputs/runtime_verification.json) |
+| ARG-00 | ASH Runic Geometry finite baseline | `complete` | 2026-12-30 | [Research plan](docs/ash-runic-geometry/README.md), [math](docs/ash-runic-geometry/MATHEMATICS.md), [checks](docs/ash-runic-geometry/verify_baseline.py) |
+| ARG-01–06 | Glyph atlas, measurement, classification, controls, construction and replication | `open` | 2026-12-30 | [Runic Geometry roadmap](docs/ash-runic-geometry/ROADMAP.md) |
 
 Supplemental R012-R016 science-remediation evidence:
 
@@ -155,6 +157,12 @@ Priority interpretation:
   remain outside this tracker state.
 
 ## Completion log
+
+### 2026-12-30
+
+- Completed ARG-00. Verified the [finite baseline](docs/ash-runic-geometry/baseline.json)
+  with `python3 docs/ash-runic-geometry/verify_baseline.py`. This establishes
+  the code incidence and permutation controls. Glyph measurements remain open.
 
 ### 2026-06-29
 

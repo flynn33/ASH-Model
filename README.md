@@ -16,6 +16,12 @@ ASH is an exploratory simulation-theory and computational-ontology framework. Th
 
 The earlier repository overstated self-duality in nine dimensions, error correction in simulations, ASH-specific Gaussian convergence, and branch/Adinkra implementation maturity. Version 1.1.0 resolves those discrepancies and records the evidence in [`docs/audit-resolution.md`](docs/audit-resolution.md).
 
+## ASH Runic Geometry
+
+[Research plan](docs/ash-runic-geometry/README.md) · [Mathematics](docs/ash-runic-geometry/MATHEMATICS.md) · [Roadmap](docs/ash-runic-geometry/ROADMAP.md)
+
+Can a fixed encoding of Elder Futhark strokes predict which forms share an ASH orbit? The initial study derives the Fano plane from the transform code and defines controls for testing future glyph encodings. Historical and symbolic interpretations remain open.
+
 ## ASH-Network research
 
 *ASH-Net and the Timing of Recall in Tool-Using Agents* by **James Daley, AI Engineer** examines how an agent uses cited experience before a tool executes. In four paired repetitions of one simulated ledger task, the baseline agent wrote twice. With ASH-Net’s recollection, it inspected the ledger and left one entry each time. [Read the paper (PDF)](docs/ash-network/preprint-v0.1/ASH-Network_James_Daley.pdf) · [Manuscript and supporting files](docs/ash-network/preprint-v0.1/)
