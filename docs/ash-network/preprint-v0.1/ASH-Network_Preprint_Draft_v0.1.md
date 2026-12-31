@@ -1,6 +1,6 @@
 # ASH-Net and the Timing of Recall in Tool-Using Agents
 
-**James Daley, AI Engineer**
+**James Daley**
 
 November 24, 2026
 

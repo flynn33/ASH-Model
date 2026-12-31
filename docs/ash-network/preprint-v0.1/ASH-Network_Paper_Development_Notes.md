@@ -2,13 +2,13 @@
 
 ## Recommended title
 
-ASH-Network: A Recursive Associative Architecture for Subconscious Memory in AI Agents
+ASH-Network: A Recursive Associative Architecture for Subconscious Memory in Tool-Using Agents
 
 ## Alternative titles
 
-- From ASH to ASH-Network: Recursive Memory and Experience-Triggered Recollection for AI Agents
-- ASH-Network: Source-Backed Associative Memory with Pre-Dispatch Recollection for Artificial Intelligence Agents
-- Memory Before the Question: Recursive ASH Addressing and Background Recollection for AI Agents
+- From ASH to ASH-Network: Recursive Memory and Experience-Triggered Recollection for Tool-Using Agents
+- ASH-Network: Source-Backed Associative Memory with Pre-Dispatch Recollection for Tool-Using Agents
+- Memory Before the Question: Recursive ASH Addressing and Background Recollection for Tool-Using Agents
 
 ## Central thesis
 

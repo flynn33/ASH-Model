@@ -2,7 +2,7 @@
   "document": "ASH-Network preprint evidence ledger",
   "version": "0.1",
   "date_cutoff": "2026-11-24",
-  "question": "How ASH is used in ASH-Network to provide a source-backed, background memory function for AI agents.",
+  "question": "How does ASH-Network use ASH to give tool-using agents access to past experiences and their sources?",
   "repository": {
     "name": "flynn33/ash-network",
     "revision": "eef17dc023732c8897193345d1c3e89f56a3a21f",
@@ -20,7 +20,7 @@
   },
   "material_assumptions": [
     {
-      "assumption": "The deliverable is an AI systems/architecture preprint with controlled prototype results, not a cosmology validation paper.",
+      "assumption": "The preprint describes the memory architecture and controlled prototype tests. Cosmological validation falls outside its scope.",
       "confidence": "High",
       "basis": "User request and implemented memory functionality."
     },

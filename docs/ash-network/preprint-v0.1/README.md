@@ -1,6 +1,6 @@
 # ASH-Net and the Timing of Recall in Tool-Using Agents
 
-**James Daley, AI Engineer**
+**James Daley**
 November 24, 2026
 
 [Read the paper (PDF)](ASH-Network_James_Daley.pdf) · [Read the Markdown manuscript](ASH-Network_Preprint_Draft_v0.1.md) · [Download the editable Word document](ASH-Net-and-the-Timing-of-Recall.docx)
