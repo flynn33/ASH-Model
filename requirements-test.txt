@@ -1,3 +1,7 @@
 # Repository Signal installs this file from the repository root before pytest.
+# Python 3.12. Keep the scientific package's declared versions authoritative.
+-c requirements-test.lock
 -e .[dev]
 -r docs/ash-cosmology/r012-r016-science-remediation/requirements.txt
+setuptools>=68
+wheel
