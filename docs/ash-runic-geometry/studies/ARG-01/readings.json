@@ -1,0 +1,21 @@
+{
+  "protocol": "ARG-01-pilot-1",
+  "status": "awaiting source registration and independent readings",
+  "source_id": "RUNOR-G88",
+  "family_id": "STONE-G88",
+  "use": "development",
+  "candidate_image": {
+    "url": "https://commons.wikimedia.org/wiki/File:Kylverstenens_futhark-inskrift_1384-1385.jpg",
+    "credit": "Gunnar Creutz",
+    "date": "2009-02-22",
+    "license": "https://creativecommons.org/licenses/by-sa/3.0/",
+    "listed_pixels": [2076, 364],
+    "registered_image_sha256": null
+  },
+  "candidates": [
+    {"form_id": "G88-A-11", "screen_for": "intact mark"},
+    {"form_id": "G88-A-01", "screen_for": "damaged mark"},
+    {"form_id": "G88-A-07", "screen_for": "possible junction or crossing"}
+  ],
+  "readings": []
+}

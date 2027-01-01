@@ -1,6 +1,6 @@
 # ASH Runic Geometry phase plans
 
-**Start with [ARG-01](ARG-01.md).** Catalogue the 24 identities, preserve independent readings and set aside unseen objects before selecting geometric features. The [finite baseline](ARG-00.md) has been replayed. All 14 research phases remain open.
+**[ARG-01](ARG-01.md) is active.** The [finite baseline](ARG-00.md) has been replayed and the [first source catalogue](../studies/ARG-01/README.md) is available. Independent readings and source allocation precede feature selection.
 
 [Research roadmap](../ROADMAP.md) · [Mathematical conventions](../MATHEMATICS.md)
 
@@ -9,7 +9,7 @@
 | Plan | Study | Requires | Research status |
 |---|---|---|---|
 | [ARG-00](ARG-00.md) | Finite reference and controls | ASH 1.1.0 | complete |
-| [ARG-01](ARG-01.md) | Source atlas and transcription rules | [ARG-00](ARG-00.md) | open |
+| [ARG-01](ARG-01.md) | Source atlas and transcription rules | [ARG-00](ARG-00.md) | active |
 | [ARG-02](ARG-02.md) | Frozen feature map and study protocol | [ARG-01](ARG-01.md) | open |
 | [ARG-03](ARG-03.md) | State catalogue and pair audit | [ARG-02](ARG-02.md) | open |
 | [ARG-04](ARG-04.md) | Exact comparison and replication | [ARG-03](ARG-03.md) | open |

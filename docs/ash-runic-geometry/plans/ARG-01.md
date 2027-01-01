@@ -2,7 +2,9 @@
 
 [All plans](README.md) · [Roadmap](../ROADMAP.md)
 
-**Open research · plan validated**
+**Active research · plan validated**
+
+2027-01-01 · [Stage 1 catalogue](../studies/ARG-01/README.md) complete. The [stage 2 pilot](../studies/ARG-01/transcription.md) awaits image registration and independent readings.
 
 Build a source atlas that preserves enough evidence to repeat every transcription independently.
 
@@ -20,7 +22,7 @@ Begin with one intact mark, one damaged mark and one disputed junction. Compare 
 
 ## Work and acceptance
 
-The task order below follows the prerequisites in the ledger. Each numbered step owns one requirement. The commands are future checks. Write each named test with its stage and keep earlier checks passing. The paths start at the [phase workspace](README.md#execution-contract).
+The task order below follows the prerequisites in the ledger. Each numbered step owns one requirement. Only the stage 1 check is implemented at this checkpoint. Write each named test with its stage and keep earlier checks passing. The paths start at the [phase workspace](README.md#execution-contract).
 
 ### 1. Catalogue the witnesses
 

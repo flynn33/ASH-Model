@@ -6,14 +6,14 @@
 
 The first study asks whether a mapping fixed on geometric grounds produces more within-orbit pairs than would be expected after relabeling its features. The construction track asks which combinations and transformations can be reproduced from recorded inputs. Both tracks begin with the same source atlas.
 
-**Next step: ARG-01.** Capture source geometry and reserve independent examples before fitting any model. ARG-00 establishes properties of the code. The correspondence between that code and the Elder Futhark remains an open question.
+**ARG-01 is active.** The [source catalogue](studies/ARG-01/README.md) covers 24 identities. The [transcription pilot](studies/ARG-01/transcription.md) requires two independent readings before any geometry is accepted. ARG-00 establishes properties of the code. The correspondence between that code and the Elder Futhark remains an open question.
 
 ARG-00 through ARG-06 retain the original study and its reporting schedule. [Eight additional studies](#additional-studies) share its observations. Their numbers identify questions, not execution order. Plan their measurements now and run each study once its inputs are available.
 
 | ID | Deliverable | Depends on | Status |
 |---|---|---|---|
 | ARG-00 | Finite reference and controls | ASH 1.1.0 | complete |
-| ARG-01 | Source atlas and transcription rules | ARG-00 | open |
+| ARG-01 | Source atlas and transcription rules | ARG-00 | active |
 | ARG-02 | Frozen feature map and study protocol | ARG-01 | open |
 | ARG-03 | State catalogue and pair audit | ARG-02 | open |
 | ARG-04 | Exact comparison and replication | ARG-03 | open |
