@@ -8,6 +8,10 @@ The project has two goals. First, test how much structure a fixed geometric enco
 
 [Mathematical basis](MATHEMATICS.md) · [Research roadmap](ROADMAP.md) · [Reference values](baseline.json) · [Verification script](verify_baseline.py)
 
+[Browse all 15 phase plans](plans/README.md) · [Download the Master Plan package](plans/ASH-Runic-Geometry-Master-Plans.zip)
+
+The package includes the plans for roadmap v0.2.0, all 15 JSON ledgers, the ARG-00 replay audit and the requests for starting each of the 14 open phases.
+
 ## What the first experiment teaches us
 
 Consider the proposed transcription of ᛟ as `000110110` and ᛗ as `101100100`. Both have weight four. They differ in four positions. Yet they lie in different orbits because one of the changed positions is coordinate 8, which every ASH translation preserves.
