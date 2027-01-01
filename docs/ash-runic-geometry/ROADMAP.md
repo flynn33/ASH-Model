@@ -1,10 +1,14 @@
 # ASH Runic Geometry roadmap
 
-**Last updated 2026-12-30 · Research version 0.1.0**
+**Last updated 2027-01-01 · Roadmap v0.2.0 · Finite baseline v0.1.0**
 
 [Purpose and scope](README.md) · [Mathematical basis](MATHEMATICS.md) · [Repository tracker](../../ROADMAP.md)
 
 The first study asks whether a mapping fixed on geometric grounds produces more within-orbit pairs than would be expected after relabeling its features. The construction track asks which combinations and transformations can be reproduced from recorded inputs. Both tracks begin with the same source atlas.
+
+**Next step: ARG-01.** Capture source geometry and reserve independent examples before fitting any model. ARG-00 establishes properties of the code. The correspondence between that code and the Elder Futhark remains an open question.
+
+ARG-00 through ARG-06 retain the original study and its reporting schedule. [Eight additional studies](#additional-studies) share its observations. Their numbers identify questions, not execution order. Plan their measurements now and run each study once its inputs are available.
 
 | ID | Deliverable | Depends on | Status |
 |---|---|---|---|
@@ -15,6 +19,14 @@ The first study asks whether a mapping fixed on geometric grounds produces more 
 | ARG-04 | Exact comparison and replication | ARG-03 | open |
 | ARG-05 | Bindrune and branching experiments | ARG-03 | open |
 | ARG-06 | Research report and reproducibility package | ARG-04, ARG-05 | open |
+| ARG-07 | Higher-dimensional projections | ARG-01, ARG-02 | open |
+| ARG-08 | Ætt algebra | ARG-03 | open |
+| ARG-09 | Fano plane incidence | ARG-03 | open |
+| ARG-10 | Runic operators | ARG-03 | open |
+| ARG-11 | Semantic algebra | ARG-03, ARG-10 | open |
+| ARG-12 | Dimensional comparison | ARG-07 | open |
+| ARG-13 | Adinkra correspondence | ARG-03 | open |
+| ARG-14 | Predictive reconstruction | ARG-02 and the selected model | open |
 
 ## ARG-00 · Finite reference
 
@@ -36,6 +48,13 @@ Run `python3 docs/ash-runic-geometry/verify_baseline.py` from the repository roo
 
 Keep source drawings separate from normalized graphs. Distinguish an intersection from a junction, and an unobserved segment from a confirmed absence. A typeface can illustrate a record but cannot establish its historical form.
 
+### Capture once for all studies
+
+- **Geometry (ARG-07, ARG-09, ARG-12, ARG-13).** Retain scaled endpoint coordinates when available, segment IDs, directions, adjacency, crossing decisions and uncertainty. Keep alternative readings of a damaged mark linked to the same observation. Record the same fields for comparison symbols.
+- **Grouping (ARG-08).** Store the attested sequence, separators, gaps, reading direction and source for each proposed ætt assignment. Distinguish visible divisions from editorial reconstructions. Preserve competing orders.
+- **Relations (ARG-10, ARG-11).** Keep a separate table keyed by identity and source. Record proposed input and output forms, the evidence for their relation, language, date, original wording, translation and confidence. Distinguish inscriptional evidence, later textual witnesses, reconstructed names and modern interpretations. Withhold these labels from geometric feature selection.
+- **Replication (ARG-04, ARG-14).** Give each object, shared die, derivative drawing and edition a provenance link. Group dependent copies before splitting the data. Reserve separate examples for model selection, replication and final prediction. If independent examples are scarce, prioritize the original study and report the remaining gaps.
+
 **Exit** — Account for every identity, explicitly flag missing evidence and reconcile or preserve transcription disagreements. Select one primary form per supported identity using a documented source-quality rule. Reserve other variants for replication. Keep meanings out of feature selection.
 
 ## ARG-02 · Freeze the measurement and study protocol
@@ -43,6 +62,12 @@ Keep source drawings separate from normalized graphs. Distinguish an intersectio
 Prepare `encoding-v1.json` and `protocol-v1.md`. Define a deterministic rule for each of the eight features, including orientation, ambiguous strokes, ties and rejection. Give a geometric reason for assigning the invariant feature to coordinate 8. Derive bit 9 from parity. Record an explicit unrepresentable outcome instead of inventing a stroke.
 
 Before inspecting orbit results, specify the minimum useful coverage, maximum tolerated collisions, any reconstruction tolerance, the primary form list and the matched comparison corpus. Evaluate these representation criteria without using orbit membership. Freeze the input hashes, mapping, exclusions, comparison statistic and decision rule in a dated commit.
+
+### Register the comparisons
+
+Keep the ARG-04 pair count as the primary test. For each additional study, publish a dated protocol before inspecting its outcomes. Specify the unit of analysis, inclusion rules, allowed transformations, metric, control, decision rule and treatment of ties and missing data. Identify the observations already used to design the question. Reserve new observations for confirmation.
+
+Declare related tests as a family and specify how to account for multiple comparisons. Report effect sizes, uncertainty and attainable test resolution. A relabeling with only 30 distinct outcomes cannot support an arbitrarily small tail probability. Keep inconclusive results visible when a design lacks power. Score matched non-runic forms by the same rules wherever a claim concerns rune specificity.
 
 **Exit** — A second transcription pass can reproduce the encoded states or document each disagreement. If the map fails its representation criteria, record the failure. Treat a revised map as a new version and reserve fresh observations for confirmation.
 
@@ -75,4 +100,74 @@ Test single stored-bit faults with a known affine anchor separately from deletin
 
 Package the versioned atlas, encoding decisions, exact tables, analysis, examples and replay instructions. Separate finite results, empirical findings, design choices and symbolic interpretation. Document changes from the registered protocol and unresolved questions.
 
+Publish the original study when ARG-04 and ARG-05 close. Add a dated supplement for each subsequent study with its protocol, input versions, code, replay command, complete results and limits. Record which conclusions depend on the same observations. Keep untested studies open.
+
 **Exit** — A clean replay from the frozen inputs reproduces the tables and conclusions. Only independently sourced historical evidence can support claims about original design or intent.
+
+## Additional studies
+
+Each study can close with a positive, negative or inconclusive result once its evidence and limitations are reproducible. A construction demonstrates what a model can generate. A claim about historical use requires independent historical evidence.
+
+### ARG-07 · Higher-dimensional projections
+
+**Question.** Can a shared projection of hypercube edges reproduce the geometry of previously unseen forms?
+
+Embed the vertices of the nine-cube in real coordinates and define a single linear map into the plane. Specify which edge subsets are admissible, how overlapping segments count and which alignment operations are allowed. Fit the map on training objects only. Record the search over edge subsets and count its cost. Allowing a new projection for each glyph would make the comparison uninformative.
+
+**Exit** — Release the matrix, edge selections, reconstructed drawings and per-form endpoint and junction errors. Compare held-out errors and coverage against a planar stroke dictionary under the same alignment and search rules. Preserve unmatched strokes and failed fits.
+
+### ARG-08 · Ætt algebra
+
+**Question.** Do the three historical groups of eight correspond to distinct translates of the same subcode?
+
+Let $K=\{c\in C:c_9=0\}$. In the [canonical generator](MATHEMATICS.md), only row four changes coordinate 9. The first three independent rows therefore span $K$, giving eight elements. For each documented group, take one member's state $a$ and compare the eight observed states with $a+K$. Exact agreement requires eight distinct states, a common value at each of coordinates 8 and 9, and all differences in $K$. Check that the three translates are distinct.
+
+**Exit** — Publish group membership, collisions, missing states and counterexamples. A single incompatible pair rules out an exact match for that transcription. For partial agreement, compare the count of within-group pairs with nonzero difference in $K$ against shuffled identities preserving group sizes. Report alternative source readings separately.
+
+### ARG-09 · Fano plane incidence
+
+**Question.** Do triples identified from stroke geometry independently recover the seven lines in the code?
+
+Before consulting line membership, define a geometric event that yields three distinct mutable features, such as three incident segments at a documented junction. Specify how a segment maps to a feature and reject ambiguous assignments under the frozen rule. If the encoding cannot identify such triples, record that limitation. Deriving triples from valid translations would guarantee the intended pattern.
+
+**Exit** — Publish the observed triples, their frequencies and coverage of the 21 feature pairs. Compare the number of geometric events on Fano lines under the 5,040 global relabelings from ARG-04. Distinguish repeated occurrences of one line from recovery of all seven. Repeat on independent variants and matched symbols.
+
+### ARG-10 · Runic operators
+
+**Question.** Can a transformation inferred from one pair predict the output of the same operation on a different input?
+
+Specify the relation between inputs and outputs independently of their encoded differences. For a training pair $x,y$, compute $c=x+y$ over the binary field. Test membership in $C$ before calling it an ASH translation. Lock $c$ and predict $z+c$ for a reserved input $z$. A translation is its own inverse, so a reversed training pair supplies no independent test. For compositions, compare the predicted sum of translations with the observed endpoint.
+
+**Exit** — Release an operator table with source pairs, membership checks, predictions, ambiguous decodings and failures. Compare with shuffled pairings and a simple nearest-shape rule. Distinguish exact state recovery from identifying a unique drawing.
+
+### ARG-11 · Semantic algebra
+
+**Question.** Do independently documented relationships between meanings recur under the same geometric translations?
+
+Define relation categories from the source table while the encoded states remain hidden. Have independent readers label pairs and report agreement. Freeze disputed readings and exclusions before joining the labels to ARG-10. Keep the examples that motivated the study exploratory. Analyze traditions and time periods separately when their meanings differ.
+
+**Exit** — Report how often independent pairs in each category share a nonzero ASH translation. Compare against permutations of whole identity labels within the declared source groups, preserving repeated uses of each rune. Publish the annotated evidence, disagreements, effect estimates and results on reserved material. Insufficient independent pairs leave the question unresolved.
+
+### ARG-12 · Dimensional comparison
+
+**Question.** Does a nine-dimensional projection predict unseen geometry more accurately than alternatives of comparable complexity?
+
+Use the same objects, loss function and splits as ARG-07. Register lower and higher dimensions, including the adjacent cases of eight and ten, alongside the planar baseline. Match the search effort, record free parameters and account for the number of edge choices. Select tuning parameters on development data. Change the projection dimension only in the comparison models. Keep the canonical ASH code fixed.
+
+**Exit** — Publish paired errors by object, coverage, uncertainty and model complexity for every dimension. Report ties and sensitivity to the complexity adjustment. Limit any advantage to the tested models and corpus.
+
+### ARG-13 · Adinkra correspondence
+
+**Question.** Does the observed connectivity of rune strokes fit the colored Adinkra quotient better than matched graphs?
+
+Follow the [canonical construction](../canonical-computational-specification.md) and [implementation](../../src/ash_model/adinkra.py). Puncturing coordinate 8 gives the code $C_8$ used in $Q_8/C_8$, with 16 vertices and eight edge colors. Define a stroke graph with endpoints and junctions as vertices. Fix a shared rule for assigning edge colors from observations. Test injective embeddings that preserve incidence, colors and the bipartition. Report uncolored fits separately when color evidence is unavailable.
+
+**Exit** — Publish mappings or failed constraints, including odd cycles and color conflicts. Compare fit rates with matched angular forms and randomized color assignments that preserve one edge of each color at each quotient vertex. An embedding alone says nothing about the signs of the matrix representation.
+
+### ARG-14 · Predictive reconstruction
+
+**Question.** Can a locked model recover a hidden stroke, variant or complete form from specified evidence?
+
+Before revealing targets, record the model and its upstream study, permitted inputs, held-out object IDs, masking rule, scoring rule and dated predictions. Separate restoration of masked strokes from prediction of a previously unseen identity. Withhold every copy of the target identity for the latter task. Never use the target's encoding to generate its prediction. Evaluate simulated damage against intact originals and keep genuinely uncertain restorations separate.
+
+**Exit** — Publish the predictions alongside the revealed targets, stroke precision and recall, exact matches, ambiguity and abstention rates. Score a nearest-training-form baseline on the same inputs. Preserve every miss. Any revision after unblinding requires a fresh test set.
