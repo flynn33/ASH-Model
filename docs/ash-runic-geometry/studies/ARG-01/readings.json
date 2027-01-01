@@ -1,6 +1,6 @@
 {
-  "protocol": "ARG-01-pilot-1",
-  "status": "awaiting source registration and independent readings",
+  "protocol": "ARG-01-pilot-2",
+  "status": "registered for image-plane study only, awaiting independent readings",
   "source_id": "RUNOR-G88",
   "family_id": "STONE-G88",
   "use": "development",
@@ -9,13 +9,65 @@
     "credit": "Gunnar Creutz",
     "date": "2009-02-22",
     "license": "https://creativecommons.org/licenses/by-sa/3.0/",
-    "listed_pixels": [2076, 364],
-    "registered_image_sha256": null
+    "listed_pixels": [
+      2076,
+      364
+    ],
+    "registered_image_sha256": "f5f88ef88b436e27e52ba47b43a9b9b610112b2dfd9a4dc25566823a06f9fa53",
+    "original_url": "https://upload.wikimedia.org/wikipedia/commons/1/1a/Kylverstenens_futhark-inskrift_1384-1385.jpg",
+    "revision_utc": "2013-08-17T22:49Z",
+    "retrieved": "2027-01-01",
+    "bytes": 1187855,
+    "orientation_exif": 1,
+    "software_exif": "Adobe Photoshop Elements 2.0",
+    "decoder": "macOS sips-316, RGB8, top left, unscaled",
+    "raster_rgb_sha256": "4800525636d36cccd493b9efb237eaa247da856eb4e40644def39da6b94db113",
+    "physical_scale": null,
+    "incision_status": "unverified",
+    "museum": "https://samlingar.shm.se/object/B41A7D55-F30E-4706-92AD-CFD16596ADA6",
+    "museum_object": "267753_HST",
+    "museum_date_ce": [
+      400,
+      550
+    ]
   },
   "candidates": [
-    {"form_id": "G88-A-11", "screen_for": "intact mark"},
-    {"form_id": "G88-A-01", "screen_for": "damaged mark"},
-    {"form_id": "G88-A-07", "screen_for": "possible junction or crossing"}
+    {
+      "form_id": "G88-A-11",
+      "screen_for": "intact mark",
+      "rect_xyxy": [
+        765,
+        64,
+        808,
+        288
+      ],
+      "placement": "Single dark upright between the preceding oblique stroke and the next short mark. Inspect the left edge for neighboring marks or damage.",
+      "crop_sha256": "a167944d144c4bc0ca752be9d9019c4a35a5d81b05e84920a35f571f74755c06"
+    },
+    {
+      "form_id": "G88-A-01",
+      "screen_for": "damaged mark",
+      "rect_xyxy": [
+        65,
+        72,
+        176,
+        296
+      ],
+      "placement": "Leftmost long mark before the next tall stem. Side marks are faint. Their extent and attachment are uncertain.",
+      "crop_sha256": "fc7d935122be984cc0d82fc3b349aa003fbd5253daf0370accde2c973801340c"
+    },
+    {
+      "form_id": "G88-A-07",
+      "screen_for": "possible junction or crossing",
+      "rect_xyxy": [
+        478,
+        64,
+        560,
+        288
+      ],
+      "placement": "Two diagonal bands between the angular mark and the looped stem. A visible intersection cannot settle connectivity.",
+      "crop_sha256": "1524aaa0e4a30b46f419bd2129ce22f9dd78ecaa557fde05fa67aa5874d5efd9"
+    }
   ],
   "readings": []
 }

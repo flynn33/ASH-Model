@@ -1,12 +1,13 @@
 """Acceptance checks for the first Runic Geometry study."""
 import json
 import shutil
+import xml.etree.ElementTree as ET
 from collections import Counter
 from dataclasses import replace
 
 import pytest
 
-from tools.runic.arg01 import DATA, Catalogue, check_digests
+from tools.runic.arg01 import DATA, Catalogue, Crop, Segment, check_digests
 
 
 def test_stage_1():
@@ -97,3 +98,78 @@ def test_pilot_candidates_belong_to_one_development_family():
     assert candidates <= forms
     if pilot["candidate_image"]["registered_image_sha256"] is None:
         assert pilot["readings"] == []
+
+
+def test_registered_crop_round_trip_on_every_pixel():
+    pilot = json.loads((DATA / "readings.json").read_text(encoding="utf-8"))
+    photo = pilot["candidate_image"]
+    assert photo["registered_image_sha256"] == (
+        "f5f88ef88b436e27e52ba47b43a9b9b610112b2dfd9a4dc25566823a06f9fa53")
+    assert photo["incision_status"] == "unverified"
+    assert len({c["crop_sha256"] for c in pilot["candidates"]}) == 3
+    pixels = set()
+    for item in pilot["candidates"]:
+        left, top, right, bottom = item["rect_xyxy"]
+        crop = Crop(left, top, right, bottom)
+        crop.validate(photo["listed_pixels"])
+        for x in range(left, right):
+            for y in range(top, bottom):
+                local = crop.translate([x, y], inverse=True)
+                assert local == [x - left, y - top]
+                assert crop.translate(local) == [x, y]
+                pixels.add((x, y))
+    assert len(pixels) == 52864
+
+
+def test_grid_constructions_and_vector_lines_agree():
+    examples = json.loads((DATA / "constructions.json").read_text(encoding="utf-8"))
+    assert examples["role"] == "idealized examples only"
+    svg = ET.parse(DATA / "segments.svg")
+    assert [(e["label"], len(e["segments"])) for e in examples["examples"]] == [
+        ("I", 1), ("G", 2), ("F", 3)]
+    for model in examples["examples"]:
+        segments = {r["id"]: Segment.from_record(r) for r in model["segments"]}
+        group = svg.find(f".//*[@id='model-{model['label']}']")
+        assert group.attrib["transform"] == "scale(26 -26)"
+        assert len(group) == len(segments) == len(model["segments"])
+        for element in group:
+            assert element.tag == "{http://www.w3.org/2000/svg}line"
+            line = segments[element.attrib["id"].split("-")[1]]
+            assert [int(element.attrib[k]) for k in ("x1", "y1", "x2", "y2")] == [
+                *line.start, *line.end]
+        for contact in model["contacts"]:
+            assert all(segments[key].contains(contact["point"]) for key in contact["segments"])
+    assert examples["examples"][1]["contacts"] == [
+        {"point": [2, 4], "segments": ["a", "b"], "alternatives": ["crossing", "junction"]}]
+
+
+def test_synthetic_geometry_preserves_unknowns_and_topology():
+    sample = {"units": "px", "segments": [
+        {"id": "a", "ends": [[1, 1], [9, 9]]},
+        {"id": "b", "ends": [[1, 9], [9, 1]]}],
+        "gaps": [{"status": "unknown", "adjacent": ["a"], "ends": [[9, 9], None]}],
+        "contacts": [{"point": [5, 5], "segments": ["a", "b"],
+                      "alternatives": ["crossing", "junction"]}]}
+    crop = Crop(13, 27, 25, 38)
+    exported = json.loads(json.dumps(crop.transform(sample)))
+    assert exported["contacts"][0]["point"] == [18, 32]
+    assert exported["contacts"][0]["alternatives"] == ["crossing", "junction"]
+    assert exported["gaps"][0]["ends"] == [[22, 36], None]
+    assert crop.transform(exported, inverse=True) == sample
+    with pytest.raises(ValueError):
+        crop.transform(dict(sample, units="mm"))
+    with pytest.raises(ValueError):
+        crop.translate([12, 3])
+    with pytest.raises(ValueError):
+        Crop(0, -1, 10, 10).validate([12, 12])
+
+
+@pytest.mark.parametrize("ends", [
+    [[1, 1], [1, 1]], [[1, 1], [2, 3], [4, 4]], [[1, 1], [float("nan"), 1]],
+    [[1, 1], None], [[0, False], [4, 3]],
+])
+def test_invalid_segments_are_rejected(ends):
+    with pytest.raises(ValueError):
+        Segment.from_record({"id": "a", "ends": ends})
+    with pytest.raises(ValueError):
+        Segment.from_record({"id": "a", "ends": [[1, 2], [3, 4]], "curve": [2, 2]})

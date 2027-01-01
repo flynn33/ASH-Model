@@ -46,7 +46,7 @@ Run `python3 docs/ash-runic-geometry/verify_baseline.py` from the repository roo
 | Normalization | Scale, orientation, reflection, stroke splits and a reversible record of edits |
 | Review | Independent transcription, disagreements, decision and inclusion reason |
 
-Keep source drawings separate from normalized graphs. Distinguish an intersection from a junction, and an unobserved segment from a confirmed absence. A typeface can illustrate a record but cannot establish its historical form.
+Use [straight segments](studies/ARG-01/README.md#straight-segment-model) defined by two distinct endpoints. Represent a supported bend by a shared vertex. Keep source images separate from normalized graphs. Distinguish an intersection from a junction, and an unobserved segment from a confirmed absence. A typeface can illustrate a record but cannot establish its historical form.
 
 ### Capture once for all studies
 

@@ -1,0 +1,34 @@
+{
+  "role": "idealized examples only",
+  "units": "grid",
+  "axes": "x right, y up",
+  "examples": [
+    {
+      "label": "I",
+      "segments": [{"id":"a","ends":[[2,0],[2,8]]}],
+      "contacts": []
+    },
+    {
+      "label": "G",
+      "segments": [
+        {"id":"a","ends":[[0,0],[4,8]]},
+        {"id":"b","ends":[[0,8],[4,0]]}
+      ],
+      "contacts": [
+        {"point":[2,4],"segments":["a","b"],"alternatives":["crossing","junction"]}
+      ]
+    },
+    {
+      "label": "F",
+      "segments": [
+        {"id":"a","ends":[[0,0],[0,8]]},
+        {"id":"b","ends":[[0,6],[4,8]]},
+        {"id":"c","ends":[[0,3],[4,5]]}
+      ],
+      "contacts": [
+        {"point":[0,6],"segments":["a","b"],"alternatives":["junction"]},
+        {"point":[0,3],"segments":["a","c"],"alternatives":["junction"]}
+      ]
+    }
+  ]
+}

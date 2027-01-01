@@ -4,8 +4,11 @@ from __future__ import annotations
 import argparse
 import csv
 import hashlib
+import json
+import math
 import re
 from collections import Counter
+from copy import deepcopy
 from dataclasses import dataclass
 from datetime import date
 from pathlib import Path
@@ -127,14 +130,127 @@ def check_digests(directory: Path = DATA) -> None:
         raise ValueError("catalogue digest mismatch")
 
 
+def point(pair):
+    if (not isinstance(pair, (list, tuple)) or len(pair) != 2
+            or any(type(x) not in (int, float) or not math.isfinite(x) for x in pair)):
+        raise ValueError("expected two finite coordinates")
+    return tuple(pair)
+
+
+@dataclass(frozen=True)
+class Segment:
+    start: tuple
+    end: tuple
+
+    def __post_init__(self):
+        if point(self.start) == point(self.end):
+            raise ValueError("zero-length segment")
+
+    @classmethod
+    def from_record(cls, record):
+        if set(record) != {"id", "ends"} or len(record["ends"]) != 2:
+            raise ValueError("a straight segment requires exactly two endpoints")
+        return cls(*(point(p) for p in record["ends"]))
+
+    def contains(self, p):
+        x, y = point(p)
+        a, b = self.start
+        c, d = self.end
+        return ((x - a) * (d - b) == (y - b) * (c - a)
+                and min(a, c) <= x <= max(a, c) and min(b, d) <= y <= max(b, d))
+
+
+@dataclass(frozen=True)
+class Crop:
+    left: int
+    top: int
+    right: int
+    bottom: int
+
+    def validate(self, size):
+        if (any(type(x) is not int for x in (self.left, self.top, self.right, self.bottom))
+                or not (0 <= self.left < self.right <= size[0]
+                        and 0 <= self.top < self.bottom <= size[1])):
+            raise ValueError("invalid crop bounds")
+
+    def translate(self, p, *, inverse=False):
+        x, y = point(p)
+        if inverse:
+            x, y = x - self.left, y - self.top
+        if not (0 <= x <= self.right - self.left - 1 and 0 <= y <= self.bottom - self.top - 1):
+            raise ValueError("point outside crop")
+        return [x, y] if inverse else [x + self.left, y + self.top]
+
+    def transform(self, geometry, *, inverse=False):
+        """Translate pixel centers only. Preserve unknown intervals and contact alternatives."""
+        if set(geometry) != {"units", "segments", "gaps", "contacts"} or geometry["units"] != "px":
+            raise ValueError("expected pixel geometry")
+        result = deepcopy(geometry)
+        segments = result["segments"]
+        require_unique(segments, ("id",))
+        ids = {s["id"] for s in segments}
+        for item in segments:
+            segment = Segment.from_record(item)
+            item["ends"] = [self.translate(p, inverse=inverse) for p in (segment.start, segment.end)]
+        for gap in result["gaps"]:
+            if (gap["status"] != "unknown" or len(gap["ends"]) != 2
+                    or not set(gap["adjacent"]) <= ids):
+                raise ValueError("invalid unknown interval")
+            gap["ends"] = [None if p is None else self.translate(p, inverse=inverse)
+                           for p in gap["ends"]]
+        for contact in result["contacts"]:
+            members = set(contact["segments"])
+            choices = set(contact["alternatives"])
+            if (len(members) < 2 or not members <= ids or not choices
+                    or not choices <= {"crossing", "junction"}):
+                raise ValueError("invalid contact")
+            contact["point"] = self.translate(contact["point"], inverse=inverse)
+        return result
+
+
+def verify_pilot(directory: Path):
+    """Replay the exact data issued for the image-plane pilot, independent of JPEG decoders."""
+    from PIL import Image
+
+    registry = json.loads((DATA / "readings.json").read_text(encoding="utf-8"))
+    photo = registry["candidate_image"]
+    original = directory / photo["original_url"].split("/")[-1]
+    if hashlib.sha256(original.read_bytes()).hexdigest() != photo["registered_image_sha256"]:
+        raise ValueError("source JPEG digest mismatch")
+    with Image.open(original) as image:
+        if list(image.size) != photo["listed_pixels"] or image.getexif()[274] != 1:
+            raise ValueError("source dimensions or orientation changed")
+    count = 0
+    with Image.open(directory / "raster.png") as raster:
+        if (list(raster.size) != photo["listed_pixels"] or raster.mode != "RGB"
+                or hashlib.sha256(raster.tobytes()).hexdigest() != photo["raster_rgb_sha256"]):
+            raise ValueError("reference raster mismatch")
+        for item in registry["candidates"]:
+            rect = item["rect_xyxy"]
+            Crop(*rect).validate(raster.size)
+            path = directory / ("p" + item["form_id"][-2:] + ".png")
+            if hashlib.sha256(path.read_bytes()).hexdigest() != item["crop_sha256"]:
+                raise ValueError(f"crop digest mismatch for {item['form_id']}")
+            with Image.open(path) as crop:
+                expected = raster.crop(rect)
+                if (crop.size != expected.size or crop.mode != raster.mode
+                        or crop.tobytes() != expected.tobytes()):
+                    raise ValueError(f"pixel mismatch for {item['form_id']}")
+                count += crop.width * crop.height
+    return count
+
+
 def main() -> None:
     parser = argparse.ArgumentParser(description=__doc__)
     parser.add_argument("--check-digests", action="store_true")
+    parser.add_argument("--verify-pilot", type=Path, metavar="CURATOR_DIRECTORY")
     args = parser.parse_args()
     catalogue = Catalogue.load()
     catalogue.validate()
     if args.check_digests:
         check_digests()
+    if args.verify_pilot is not None:
+        print(f"{verify_pilot(args.verify_pilot)} registered crop pixels verified")
     print(f"{len(catalogue.sources)} objects, {len({r['family_id'] for r in catalogue.sources})} "
           f"families, {len(SYMBOLS)} identities, {len(catalogue.forms)} catalogue slots")
     print(dict(Counter(r["status"] for r in catalogue.forms)))

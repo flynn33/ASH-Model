@@ -4,7 +4,7 @@
 
 **Active research · plan validated**
 
-2027-01-01 · [Stage 1 catalogue](../studies/ARG-01/README.md) complete. The [stage 2 pilot](../studies/ARG-01/transcription.md) awaits image registration and independent readings.
+2027-01-01 · [Stage 1 catalogue](../studies/ARG-01/README.md) complete. The [stage 2 pilot](../studies/ARG-01/transcription.md) has three registered crops. Two independent endpoint readings per case are pending.
 
 Build a source atlas that preserves enough evidence to repeat every transcription independently.
 
@@ -16,13 +16,13 @@ No approved glyph atlas exists. Every later study depends on distinguishing a hi
 
 ## Design decision
 
-Begin with one intact mark, one damaged mark and one disputed junction. Compare independent tracings before scaling up. Each segment needs a source ID, form ID, segment ID, endpoints, units, visibility, links to junctions and a reversible edit history. Record source-family membership before choosing primary forms.
+Begin with one intact mark, one damaged mark and one disputed junction. Compare independent endpoint records before scaling up. Construct only straight segments between endpoints. Each segment needs a source ID, form ID, segment ID, endpoints, units, visibility, links to junctions and a reversible edit history. Record source-family membership before choosing primary forms.
 
 **Outside this phase** — Fitting features to orbit membership or selecting preferred meanings. Attributing historical intent without independent source evidence.
 
 ## Work and acceptance
 
-The task order below follows the prerequisites in the ledger. Each numbered step owns one requirement. Only the stage 1 check is implemented at this checkpoint. Write each named test with its stage and keep earlier checks passing. The paths start at the [phase workspace](README.md#execution-contract).
+The task order below follows the prerequisites in the ledger. Each numbered step owns one requirement. Stage 1 and the stage 2 preparation checks are implemented. The two-reader acceptance test remains pending. Write each named test with its stage and keep earlier checks passing. The paths start at the [phase workspace](README.md#execution-contract).
 
 ### 1. Catalogue the witnesses
 

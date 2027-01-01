@@ -33,4 +33,40 @@ python3.12 docs/ash-runic-geometry/verify_baseline.py
 python3.12 -m pytest -q tests/test_local_verification.py::test_rebuilt_proof_matches_committed_certificate
 ```
 
-The [checksums](catalogue.sha256) pin the two local tables. The [validator](../../../../tools/runic/arg01.py) checks their internal agreement. It cannot verify the catalogue against the original objects. The [pilot register](readings.json) identifies candidates only. The next evidence required is a registered image and two independently recorded tracings per case. Geometry, contextual evidence, family allocation and release review remain open.
+The [checksums](catalogue.sha256) pin the two local tables. The [validator](../../../../tools/runic/arg01.py) checks their internal agreement. It cannot verify the catalogue against the original objects.
+
+## Straight-segment model
+
+Each segment is determined by two distinct endpoints. Its points are $P(t)=(1-t)A+tB$ for $0 \le t \le 1$. A bend requires an explicit shared vertex. A crossing can have a known position and uncertain connectivity. The [protocol](transcription.md#straight-segment-rule) requires evidence for each endpoint and retains gaps separately.
+
+![Three illustrative constructions for I, G and F with marked endpoints](segments.svg)
+
+These [integer-grid constructions](constructions.json) illustrate the rule. Their proportions are design choices. The arms of F are hypothetical here. They cannot supply missing strokes on Kylver. The examples use y up, while photograph coordinates use y down. Keep these examples out of reader packets, the observed atlas and all confirmatory analyses.
+
+## Kylver pilot registration
+
+The [Swedish History Museum record 267753_HST](https://samlingar.shm.se/object/B41A7D55-F30E-4706-92AD-CFD16596ADA6) agrees with Runor on G 88, accession 13436 and the selected alphabetic row. Its date range of 400–550 CE differs from the bounds in the Runor record. Preserve both estimates. The museum's dimensions describe the slab. The photograph shows only part of it, so the physical scale is unknown.
+
+The [register](readings.json) fixes the [Gunnar Creutz photograph](https://commons.wikimedia.org/wiki/File:Kylverstenens_futhark-inskrift_1384-1385.jpg), original JPEG digest, EXIF orientation, decoded RGB digest, crop bounds and crop digests. The photograph and unscaled PNG extracts remain under [CC BY-SA 3.0](https://creativecommons.org/licenses/by-sa/3.0/). The reader package includes the attribution and changes. No photograph is embedded in this repository.
+
+The photograph shows dark bands against the stone. EXIF lists editing software, but identifies no particular edit to the inscription. Infill, retouching, stitching and the boundary between color and incision are unresolved. The pilot measures visible marks in the image plane only. A physical groove claim requires a suitable additional view or surface measurement.
+
+| Form | Left, top | Width × height in pixels | Question |
+|---|---|---|---|
+| G88-A-11 | 765, 64 | 43 × 224 | Can both ends be localized? |
+| G88-A-01 | 65, 72 | 111 × 224 | Which portions have readable support? |
+| G88-A-07 | 478, 64 | 82 × 224 | Can the contact be classified? |
+
+Positions follow the catalogue row from the left of the photograph. Bounds include the left and top edges and exclude the right and bottom edges. A rectangle locates the candidate. It gives no endpoint estimate.
+
+### Replay the issued crops
+
+From the checkout root, use the extracted curator directory as the argument below. It contains the downloaded JPEG, its full RGB decode (`raster.png`) and three unscaled PNGs. The verifier checks the registered byte and pixel digests, then compares every crop to its specified region.
+
+```sh
+python3.12 tools/runic/arg01.py --check-digests --verify-pilot /path/to/curator
+```
+
+The raster was decoded with macOS sips-316 using `-s format png`. Each extract used `-c height width --cropOffset top left` on that raster. JPEG decoders can differ slightly, so the supplied raster fixes the comparison pixels. The geometry tests also replay all 52,864 pixel centers without the photographs.
+
+**Pending** — Two separate readers must submit locked records. No reader has yet classified an intact, damaged or disputed case. Assign only the individual reader archives. Keep the curator key and example models separate. Source attribution can reveal the object, so record prior recognition and any exposure to the protocol examples. No independent evidence or ASH classification is claimed.
