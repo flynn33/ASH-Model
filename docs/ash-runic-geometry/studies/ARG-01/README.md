@@ -76,4 +76,4 @@ python3.12 tools/runic/arg01.py --check-digests --verify-pilot /path/to/curator
 
 The raster was decoded with macOS sips-316 using `-s format png`. Each extract used `-c height width --cropOffset top left` on that raster. JPEG decoders can differ slightly, so the supplied raster fixes the comparison pixels. The geometry tests also replay all 52,864 pixel centers without the photographs.
 
-**Review open.** Two separately submitted machine readings are [recorded](machine.md). Preserve the private receipts and curator key. No form is approved for ASH classification.
+**Review open.** The [first pair](machine.md) and [two follow-up pairs](reconciliation.md) supplied 28 readings across 11 crops. The [development atlas](atlas.json) preserves the follow-up cases and references the first pair by digest. Preserve the private receipts and curator keys. No form is approved for ASH classification.

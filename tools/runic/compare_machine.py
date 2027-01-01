@@ -40,8 +40,7 @@ def check_case(case, item, size):
     crop = Crop(*item["rect_xyxy"])
     crop.validate(size)
     geometry = case["geometry"]
-    if crop.transform(crop.transform(geometry), inverse=True) != geometry:
-        raise ValueError("geometry round trip failed")
+    crop.checked_transform(case)
     require_unique(case["support"], ("id",))
     support = {s["id"]: s for s in case["support"]}
     if not support or set(support) != {s["id"] for s in geometry["segments"]}:
@@ -62,11 +61,19 @@ def check_case(case, item, size):
 
 
 def load_cases(registry, receipts=None):
-    items = {c["crop_sha256"]: c for c in registry["candidates"]}
     readers = json.loads(checked_bytes(DATA / "machine.json", registry["machine_export_sha256"]))
-    logs = registry["readings"]
+    return validate_readers(registry, registry, readers, "AB", set(MATCHES), receipts)
+
+
+def validate_readers(registry, batch, readers, labels, forms, receipts=None):
+    require_unique(batch["candidates"], ("form_id", "crop_sha256"))
+    items = {c["crop_sha256"]: c for c in batch["candidates"]}
+    expected = {"G88-A-" + key for key in forms}
+    if {item["form_id"] for item in items.values()} != expected:
+        raise ValueError("incomplete crop register")
+    logs = batch["readings"]
     require_unique(logs, ("reader_id", "set", "locked_sha256"))
-    if len(logs) != 2 or set(readers) != {"A", "B"}:
+    if set(readers) != set(labels) or {entry["set"] for entry in logs} != set(labels):
         raise ValueError("expected two readers")
     cases = {}
     for entry in logs:
@@ -77,13 +84,14 @@ def load_cases(registry, receipts=None):
                 or not data["prior_exposure"] or not data["viewer_and_version"]
                 or datetime.fromisoformat(data["submitted_utc"]) > datetime.fromisoformat(entry["received_utc"])):
             raise ValueError("invalid machine receipt")
-        if receipts:
+        if receipts is not None:
             raw = json.loads(checked_bytes(receipts / f"{label}.json", entry["locked_sha256"]))
-            # Keep raw provider attribution in the private receipt.
-            _, viewer, versions = raw["viewer_and_version"].partition("tools.view_image")
-            if not viewer:
-                raise ValueError("missing viewer information")
-            raw["viewer_and_version"] = "Machine reader, " + viewer + versions
+            if label in "AB":
+                # Keep raw provider attribution in the private receipt.
+                _, viewer, versions = raw["viewer_and_version"].partition("tools.view_image")
+                if not viewer:
+                    raise ValueError("missing viewer information")
+                raw["viewer_and_version"] = "Machine reader, " + viewer + versions
             for case in raw["cases"]:
                 del case["crop_id"]
                 case["form_id"] = items[case["sha256"]]["form_id"]
@@ -91,7 +99,7 @@ def load_cases(registry, receipts=None):
             if raw != data:
                 raise ValueError("export differs from locked submission")
         require_unique(data["cases"], ("form_id",))
-        if {c["form_id"] for c in data["cases"]} != {"G88-A-" + key for key in MATCHES}:
+        if {c["form_id"] for c in data["cases"]} != expected:
             raise ValueError("incomplete set of forms")
         for case in data["cases"]:
             item = items[case["sha256"]]
@@ -102,11 +110,11 @@ def load_cases(registry, receipts=None):
     return cases
 
 
-def compare(cases, form):
+def compare(cases, form, labels="AB", matches=MATCHES):
     result = {}
-    for name, (a, b) in MATCHES[form].items():
-        p, r = cases["A", form][a]
-        q, s = cases["B", form][b]
+    for name, (a, b) in matches[form].items():
+        p, r = cases[labels[0], form][a]
+        q, s = cases[labels[1], form][b]
         distance = math.dist(p, q)
         result[name] = {"distance_px": round(distance, 6), "sum_radii_px": r+s,
                         "overlap": distance <= r+s}

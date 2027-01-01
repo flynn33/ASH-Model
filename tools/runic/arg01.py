@@ -208,6 +208,36 @@ class Crop:
             contact["point"] = self.translate(contact["point"], inverse=inverse)
         return result
 
+    def checked_transform(self, case):
+        """Preserve the integer observations and bound roundoff on derived contacts."""
+        original = case["geometry"]
+        translated = self.transform(original)
+        restored = self.transform(translated, inverse=True)
+        error = 0
+        for before, after in zip(original["contacts"], restored["contacts"], strict=True):
+            # An intersection computed from two chords may be fractional even on a pixel grid.
+            for u, v in zip(before["point"], after["point"], strict=True):
+                if type(u) is float:
+                    error = max(error, abs(u-v))
+                elif u != v:
+                    raise ValueError("integer contact changed")
+            after["point"] = before["point"]
+        limit = min(case["increment_px"] / 2, math.ulp(max(self.right, self.bottom)))
+        if error > limit or restored != original:
+            raise ValueError("geometry round trip failed")
+        return translated, error
+
+    def export_record(self, label, case):
+        """A single reversible edit from submitted crop pixels to full-image pixels."""
+        key = label + "/" + case["form_id"]
+        translated, error = self.checked_transform(case)
+        return {
+            "input": key + "/crop", "output": key + "/image",
+            "operation": "translate", "reason": "Locate observations in the registered image",
+            "offset_px": [self.left, self.top], "inverse_offset_px": [-self.left, -self.top],
+            "max_round_trip_error_px": error, "record": dict(case, geometry=translated),
+        }
+
 
 def measure_band(rows, threshold):
     """Explore a single upright. Stop a block at missing, competing or disjoint runs."""

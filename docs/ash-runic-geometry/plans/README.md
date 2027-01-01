@@ -1,6 +1,6 @@
 # ASH Runic Geometry phase plans
 
-**[ARG-01](ARG-01.md) is active.** The [finite baseline](ARG-00.md) has been replayed and the [first source catalogue](../studies/ARG-01/README.md) is available. Independent readings and source allocation precede feature selection.
+**[ARG-01](ARG-01.md) is active.** The [finite baseline](ARG-00.md) has been replayed and the [first source catalogue](../studies/ARG-01/README.md) is available. The [Stage 2 review](../studies/ARG-01/reconciliation.md) preserves all six machine submissions. Complete the pilot and allocate source families before feature selection.
 
 [Research roadmap](../ROADMAP.md) · [Mathematical conventions](../MATHEMATICS.md)
 

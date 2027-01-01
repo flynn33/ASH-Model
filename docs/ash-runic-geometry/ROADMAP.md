@@ -6,7 +6,7 @@
 
 The first study asks whether a mapping fixed on geometric grounds produces more within-orbit pairs than would be expected after relabeling its features. The construction track asks which combinations and transformations can be reproduced from recorded inputs. Both tracks begin with the same source atlas.
 
-**ARG-01 is active.** The [source catalogue](studies/ARG-01/README.md) covers 24 identities. The [transcription pilot](studies/ARG-01/transcription.md) requires two independent readings before any geometry is accepted. ARG-00 establishes properties of the code. The correspondence between that code and the Elder Futhark remains an open question.
+**ARG-01 is active.** The [source catalogue](studies/ARG-01/README.md) covers 24 identities. The [measurement review](studies/ARG-01/reconciliation.md) compares 28 machine readings across 11 positions on one stone. No primary geometry has been approved. ARG-00 establishes properties of the code. The correspondence between that code and the Elder Futhark remains an open question.
 
 ARG-00 through ARG-06 retain the original study and its reporting schedule. [Eight additional studies](#additional-studies) share its observations. Their numbers identify questions, not execution order. Plan their measurements now and run each study once its inputs are available.
 

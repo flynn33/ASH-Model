@@ -331,3 +331,134 @@ def test_machine_export_matches_diagram_and_rejects_missing_evidence(tmp_path):
     item = next(c for c in registry["candidates"] if c["form_id"] == case["form_id"])
     with pytest.raises(ValueError, match="unmatched support"):
         check_case(case, item, registry["candidate_image"]["listed_pixels"])
+
+
+def test_stage_2():
+    from tools.runic.reconcile import full_frame, replay
+
+    registry = json.loads((DATA / "readings.json").read_bytes())
+    atlas, cases, records, _ = replay(registry)
+    exports = json.loads(json.dumps(full_frame(registry, records)))
+    assert len(exports) == len(cases) == len(records) == 28
+    assert len({e["output"] for e in exports}) == len(exports)
+    assert not atlas["approved_forms"]
+    items = {item["form_id"]: item for screen in registry["followup"]["batches"].values()
+             for item in screen["candidates"]}
+    for edit in exports:
+        label, form_id, frame = edit["input"].split("/")
+        assert frame == "crop" and edit["output"] == f"{label}/{form_id}/image"
+        crop = Crop(*items[form_id]["rect_xyxy"])
+        assert edit["offset_px"] == [crop.left, crop.top]
+        assert edit["inverse_offset_px"] == [-crop.left, -crop.top]
+        record = edit["record"]
+        record["geometry"] = crop.transform(record["geometry"], inverse=True)
+        original = records[label, form_id[-2:]]
+        if label == "F" and form_id[-2:] in {"23", "24"}:
+            assert 0 < edit["max_round_trip_error_px"] < 1e-12
+            actual = record["geometry"]["contacts"][-1]
+            expected = original["geometry"]["contacts"][-1]
+            assert actual["point"] == pytest.approx(expected["point"], abs=1e-12)
+            actual["point"] = expected["point"]
+        else:
+            assert edit["max_round_trip_error_px"] == 0
+        assert record == original
+    assert records["C", "10"]["geometry"]["gaps"][0]["ends"] == [[60, 125], None]
+    assert records["D", "10"]["geometry"]["gaps"] == []
+    for label in "ABCD":
+        contact = records[label, "07"]["geometry"]["contacts"][0]
+        assert set(contact["alternatives"]) == {"junction", "crossing"}
+    for label in "CD":
+        choices = {"junction", "crossing"} if label == "C" else {"junction"}
+        assert [set(c["alternatives"]) for c in records[label, "09"]["geometry"]["contacts"]] == [choices]*2
+
+
+def test_phase_audit_grid_offset_and_gap_loss():
+    from tools.runic.reconcile import phase_audit, replay
+
+    def audit(*vertices):
+        return phase_audit(dict(enumerate((v, 0) for v in vertices)))
+
+    assert audit((0, 0), (4, 0))["phases"]["4"]["collision"] == "0"
+    pair = audit((0, 0), (3, 3))
+    assert pair["phases"]["4"] == {"collision": "1/16", "expected_distinct": "31/16"}
+    assert pair == audit((-1, 7), (-1, 7), (2, 10))
+    for bad in [((0, 0), (0, 0)), ((1.5, 1), (1, 2))]:
+        with pytest.raises(ValueError, match="integer"):
+            audit(*bad)
+    _, cases, _, _ = replay(json.loads((DATA / "readings.json").read_bytes()))
+    results = {r+f: phase_audit(points) for (r, f), points in cases.items()}
+    assert results["A01"]["phases"]["8"]["collision"] == "3/32"
+    assert results["B01"]["phases"]["8"]["expected_distinct"] == "19/2"
+    assert results["C01"]["phases"]["4"]["collision"] == "1/16"
+    assert results["C20"]["phases"]["8"]["collision"] == "41/64"
+    assert results["D01"]["phases"]["8"]["collision"] == "0"
+
+
+def test_probe_counts_and_digests():
+    from tools.runic.reconcile import probes, replay
+
+    registry = json.loads((DATA / "readings.json").read_bytes())
+    _, _, records, counts = replay(registry)
+    assert counts["01-row69"] == counts["01-row70"] == [0]*6
+    assert counts["07-A"] == [66, 72, 75, 77, 79, 79]
+    assert counts["07-B"] == [78, 79, 80, 80, 80, 80]
+    assert counts["11-A"] == counts["11-B"] == [140]*6
+    coords = probes(records)
+    assert sum(p == q for p, q in zip(coords["11-A"], coords["11-B"], strict=True)) == 32
+    for field in ("atlas_sha256", "probes_sha256"):
+        changed = dict(registry, followup=dict(registry["followup"], **{field: "0"*64}))
+        with pytest.raises(ValueError, match="digest mismatch"):
+            replay(changed)
+
+
+def test_phase_fractions_by_exact_breakpoint_integration():
+    from fractions import Fraction
+    from itertools import pairwise
+    from tools.runic.reconcile import phase_audit, replay
+
+    _, cases, _, _ = replay(json.loads((DATA / "readings.json").read_bytes()))
+    for points in cases.values():
+        vertices = {p for p, _ in points.values()}
+        audit = phase_audit(points)
+        for denominator, result in audit["phases"].items():
+            q = int(denominator)
+            axes = [sorted({0, q} | {-p[i] % q for p in vertices}) for i in range(2)]
+            lost = distinct = 0
+            for a, b in pairwise(axes[0]):
+                for c, d in pairwise(axes[1]):
+                    # Integrate each constant rectangle at its midpoint.
+                    count = len({((2*x+a+b)//(2*q), (2*y+c+d)//(2*q)) for x, y in vertices})
+                    area = Fraction((b-a)*(d-c), q*q)
+                    lost += (count < len(vertices))*area
+                    distinct += count*area
+            assert str(lost) == result["collision"]
+            assert str(distinct) == result["expected_distinct"]
+
+
+def test_landmarks_and_all_straight_segments():
+    from tools.runic.compare_machine import MATCHES, compare, scale_test
+    from tools.runic.reconcile import phase_audit, replay
+
+    registry = json.loads((DATA / "readings.json").read_bytes())
+    atlas, cases, records, _ = replay(registry)
+    matches = {"AB": MATCHES, **atlas["landmarks"]}
+    rows = [row for labels, forms in matches.items() for form in forms
+            for row in compare(cases, form, labels, forms).values()]
+    assert len(rows) == 82 and all(row["overlap"] for row in rows)
+    assert max(row["distance_px"] for row in rows) == 8.602325
+    assert records["E", "17"]["geometry"] == records["F", "17"]["geometry"]
+    for reader, lower in [("E", 14), ("F", 13)]:
+        audit = phase_audit(cases[reader, "17"])
+        assert audit["min_separation_px"] == 21
+        assert audit["separation_lower_bound_px"] == lower
+        assert audit["phases"]["32"]["collision"] == "3/16"
+    diagram = ET.parse(DATA / "reconciliation.svg")
+    total = 0
+    for (label, form), case in records.items():
+        assert scale_test(cases[label, form])["distinct_endpoints"] >= 2
+        group = diagram.find(f".//*[@id='{label}-{case['form_id']}']")
+        lines = group.findall("{http://www.w3.org/2000/svg}line")
+        for line, segment in zip(lines, case["geometry"]["segments"], strict=True):
+            assert [int(line.get(k)) for k in ("x1", "y1", "x2", "y2")] == sum(segment["ends"], [])
+            total += 1
+    assert total == 143

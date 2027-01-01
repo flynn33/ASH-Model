@@ -30,7 +30,7 @@ Coordinates use the upper left crop pixel as (0, 0), x right and y down. The cur
 - **07**. A reports (35, 115) and B (36, 116) at the overlap. Both allow crossing and junction. The two readers agree that connectivity is unresolved. B alone splits the upper right arm at (61, 49). Pairing opposite outer tips for an angle diagnostic gives 37.431205° for A and 37.744083° for B, a difference of 0.313° rounded. These chords do not settle which arms connect. The [other images](history.md) use interior samples, so the estimators differ.
 - **11**. A starts at (14, 30) and B at (14, 36), each with a 6 px radius. Both end at (21, 175). B reports an unknown interval above the tip and a possible gradual bend at (22, 129). A reports a single band and notes a departure from the chord. The earlier [partial-band calculation](correction.md) uses an interior section. It cannot settle this difference.
 
-The next review needs image evidence for the side marks on 01, the upper right split on 07 and the proposed bend on 11. The pilot still needs a genuinely disputed junction and an adequately supported intact example. Continue screening within STONE-G88. Retain unresolved alternatives in the meantime.
+The [follow-up review](reconciliation.md) checks the source pixels for the side marks on 01, the upper right split on 07 and the proposed bend on 11. In that review, position 17 meets the visible-continuity criterion. The pilot still needs a genuinely disputed junction.
 
 ## Does size change the information?
 

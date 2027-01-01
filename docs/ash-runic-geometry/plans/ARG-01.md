@@ -4,7 +4,7 @@
 
 **Active research · plan validated**
 
-2027-01-01 · [Stage 1 catalogue](../studies/ARG-01/README.md) complete. The [stage 2 pilot](../studies/ARG-01/transcription.md) has three registered crops. Two independent endpoint readings per case are pending.
+2027-01-01 · [Stage 1 catalogue](../studies/ARG-01/README.md) complete. The [stage 2 pilot](../studies/ARG-01/transcription.md) now has a [reversible development export](../studies/ARG-01/reconciliation.md) for 28 readings across 11 crops. The pilot remains open.
 
 Build a source atlas that preserves enough evidence to repeat every transcription independently.
 
@@ -22,7 +22,7 @@ Begin with one intact mark, one damaged mark and one disputed junction. Compare 
 
 ## Work and acceptance
 
-The task order below follows the prerequisites in the ledger. Each numbered step owns one requirement. Stage 1 and the stage 2 preparation checks are implemented. The two-reader acceptance test remains pending. Write each named test with its stage and keep earlier checks passing. The paths start at the [phase workspace](README.md#execution-contract).
+The task order below follows the prerequisites in the ledger. Each numbered step owns one requirement. Stage 1 and the stage 2 export checks are implemented. The export test checks preservation of evidence. The case requirements below still govern progression. Write each named test with its stage and keep earlier checks passing. The paths start at the [phase workspace](README.md#execution-contract).
 
 ### 1. Catalogue the witnesses
 
