@@ -2,7 +2,7 @@
 
 **Last updated 2027-01-01 · Roadmap v0.2.0 · Finite baseline v0.1.0**
 
-[Purpose and scope](README.md) · [Mathematical basis](MATHEMATICS.md) · [Repository tracker](../../ROADMAP.md)
+[Phase plans](plans/README.md) · [Purpose and scope](README.md) · [Mathematical basis](MATHEMATICS.md) · [Repository tracker](../../ROADMAP.md)
 
 The first study asks whether a mapping fixed on geometric grounds produces more within-orbit pairs than would be expected after relabeling its features. The construction track asks which combinations and transformations can be reproduced from recorded inputs. Both tracks begin with the same source atlas.
 
