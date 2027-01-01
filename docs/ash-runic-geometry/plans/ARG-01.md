@@ -8,7 +8,7 @@
 
 Build a source atlas that preserves enough evidence to repeat every transcription independently.
 
-No approved glyph atlas exists. Every later study depends on distinguishing a historical mark, a reading of that mark and a normalized graph.
+No approved glyph atlas exists. Every later study depends on distinguishing historical geometry, [corrected geometry](../studies/ARG-01/correction.md) and the later ASH encoding.
 
 **Requires** — [ARG-00](ARG-00.md)
 
@@ -16,7 +16,7 @@ No approved glyph atlas exists. Every later study depends on distinguishing a hi
 
 ## Design decision
 
-Begin with one intact mark, one damaged mark and one disputed junction. Compare independent endpoint records before scaling up. Construct only straight segments between endpoints. Each segment needs a source ID, form ID, segment ID, endpoints, units, visibility, links to junctions and a reversible edit history. Record source-family membership before choosing primary forms.
+Begin with one intact mark, one damaged mark and one disputed junction. Compare independent endpoint records before scaling up. Construct a straight segment between the supported endpoints of each continuous run. Retain the input record and justify any separate change to endpoints or connectivity. Each segment needs a source ID, form ID, segment ID, endpoints, units, visibility, links to junctions and a reversible edit history. Record source-family membership before choosing primary forms.
 
 **Outside this phase** — Fitting features to orbit membership or selecting preferred meanings. Attributing historical intent without independent source evidence.
 

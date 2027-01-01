@@ -1,13 +1,18 @@
 """Acceptance checks for the first Runic Geometry study."""
 import json
 import shutil
+import subprocess
+import sys
 import xml.etree.ElementTree as ET
 from collections import Counter
 from dataclasses import replace
 
 import pytest
 
-from tools.runic.arg01 import DATA, Catalogue, Crop, Segment, check_digests
+from tools.runic.arg01 import (
+    DATA, Catalogue, Crop, Segment, check_digests, correction_input, measure_band,
+    replay_correction, verify_correction,
+)
 
 
 def test_stage_1():
@@ -123,7 +128,7 @@ def test_registered_crop_round_trip_on_every_pixel():
 
 def test_grid_constructions_and_vector_lines_agree():
     examples = json.loads((DATA / "constructions.json").read_text(encoding="utf-8"))
-    assert examples["role"] == "idealized examples only"
+    assert examples["role"] == "constructed grid examples only"
     svg = ET.parse(DATA / "segments.svg")
     assert [(e["label"], len(e["segments"])) for e in examples["examples"]] == [
         ("I", 1), ("G", 2), ("F", 3)]
@@ -173,3 +178,80 @@ def test_invalid_segments_are_rejected(ends):
         Segment.from_record({"id": "a", "ends": ends})
     with pytest.raises(ValueError):
         Segment.from_record({"id": "a", "ends": [[1, 2], [3, 4]], "curve": [2, 2]})
+
+
+def test_band_correction_keeps_tilt_and_stops_at_ambiguity():
+    # Exactly three dark pixels per run. The fourth row has two competing runs.
+    rows = [[765] * 10 for _ in range(6)]
+    for y, starts in enumerate([[1], [1], [3], [3, 7], [3], [4]]):
+        for start in starts:
+            for x in range(start, start + 3):
+                rows[y][x] = 60
+    summary, samples = measure_band(rows, 60)
+    assert samples == [(0, 1, 3), (1, 1, 3), (2, 3, 5)]
+    assert summary == {
+        "threshold": 60, "rows": 3, "ends": [[2, 0], [4, 2]],
+        "max_abs_horizontal_offset_px": 1, "rows_outside_band": 0,
+    }
+    with pytest.raises(ValueError, match="no continuous band"):
+        measure_band(rows, 20)
+
+
+def test_correction_remains_a_partial_development_example():
+    record = json.loads((DATA / "correction.json").read_text(encoding="utf-8"))
+    registry = json.loads((DATA / "readings.json").read_text(encoding="utf-8"))
+    candidate = next(c for c in registry["candidates"] if c["form_id"] == "G88-A-11")
+    for key in ("form_id", "rect_xyxy", "crop_sha256"):
+        assert record[key] == candidate[key]
+    assert record["family_id"] == registry["family_id"]
+    assert record["accepted_for_atlas"] is False
+    assert record["ash_state"] is None
+    assert record["independent_readings_used"] == 0
+    assert [r["threshold"] for r in record["threshold_runs"]] == list(range(50, 101, 10))
+    run = record["threshold_runs"][1]
+    assert run["ends"] == [[14.5, 37], [19, 119]]
+    crop = Crop(*candidate["rect_xyxy"])
+    original = record["illustration"]["full_image_ends"]
+    assert [crop.translate(p, inverse=True) for p in original] == run["ends"]
+    for row, left, right in record["illustration"]["samples"]:
+        x = 14.5 + (row - 37) * 4.5 / 82
+        assert left - 0.5 <= x <= right + 0.5
+
+
+def test_public_replay_and_rejection_of_changed_inputs(tmp_path):
+    record = json.loads((DATA / "correction.json").read_text(encoding="utf-8"))
+    assert replay_correction() == record["threshold_runs"]
+    registry = json.loads((DATA / "readings.json").read_text(encoding="utf-8"))
+    candidate = next(c for c in registry["candidates"] if c["form_id"] == "G88-A-11")
+    rows = correction_input(record)
+    path = tmp_path / record["input"]["file"]
+    path.write_bytes((DATA / path.name).read_bytes() + b"0")
+    with pytest.raises(ValueError, match="digest mismatch"):
+        correction_input(record, tmp_path)
+    record["threshold_runs"][1]["ends"][1][0] = 14.5
+    with pytest.raises(ValueError, match="replay mismatch"):
+        verify_correction(rows, candidate, record)
+
+
+def test_band_does_not_bridge_a_gap_or_disjoint_intervals():
+    dark = [0, 0, 0, 765, 765, 765]
+    light = [765] * 6
+    other = list(reversed(dark))
+    for rows in ([dark, dark, light, dark, dark], [dark, dark, other, other]):
+        summary, _ = measure_band(rows, 60)
+        assert summary["ends"] == [[1, 0], [1, 1]]
+
+
+def test_fraction_check_is_portable_and_rejects_changed_reference(tmp_path):
+    for name in ("G88-A-11-rgb-sums.csv", "correction.json", "verify_correction.py"):
+        shutil.copyfile(DATA / name, tmp_path / name)
+    command = [sys.executable, "-I", "-S", "verify_correction.py"]
+    result = subprocess.run(command, cwd=tmp_path, capture_output=True, text=True, check=True)
+    assert "317/164 px" in result.stdout
+    reference = tmp_path / "correction.json"
+    record = json.loads(reference.read_text(encoding="utf-8"))
+    record["threshold_runs"][1]["max_abs_horizontal_offset_px"] = 0
+    reference.write_text(json.dumps(record), encoding="utf-8")
+    changed = subprocess.run(command, cwd=tmp_path, capture_output=True, text=True)
+    assert changed.returncode != 0
+    assert "result mismatch at threshold 60" in changed.stderr

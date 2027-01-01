@@ -1,0 +1,47 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="900" height="438" viewBox="0 0 900 438" role="img" aria-labelledby="title desc">
+  <title id="title">Corrected geometry of a partial band on Kylver G 88</title>
+  <desc id="desc">Five sampled pixel intervals and their midpoints, with the straight segment between crop coordinates (14.5, 37) and (19, 119). Both axes use the same scale.</desc>
+  <rect width="900" height="438" fill="#f5f8f8"/>
+  <g font-family="Arial,sans-serif" fill="#193544">
+    <text x="36" y="36" font-size="16" font-weight="bold" letter-spacing="2">G 88   /   CORRECTED GEOMETRY</text>
+    <text x="36" y="65" font-size="15">Partial upright · threshold 60 · crop pixels</text>
+    <g transform="translate(140 96) scale(3.5)" stroke-linecap="butt">
+      <rect x="0" y="0" width="43" height="82" fill="#ffffff" stroke="#b9cdd4" stroke-width="0.3"/>
+      <line x1="10.5" y1="8" x2="17.5" y2="8" stroke="#99bac6" stroke-width="1.9"/>
+      <line x1="12.5" y1="23" x2="19.5" y2="23" stroke="#99bac6" stroke-width="1.9"/>
+      <line x1="12.5" y1="38" x2="21.5" y2="38" stroke="#99bac6" stroke-width="1.9"/>
+      <line x1="14.5" y1="53" x2="20.5" y2="53" stroke="#99bac6" stroke-width="1.9"/>
+      <line x1="15.5" y1="68" x2="23.5" y2="68" stroke="#99bac6" stroke-width="1.9"/>
+      <line x1="14.5" y1="0" x2="19" y2="82" stroke="#123745" stroke-width="0.85"/>
+      <circle cx="14" cy="8" r="0.9" fill="#c84a29"/>
+      <circle cx="16" cy="23" r="0.9" fill="#c84a29"/>
+      <circle cx="17" cy="38" r="0.9" fill="#c84a29"/>
+      <circle cx="17.5" cy="53" r="0.9" fill="#c84a29"/>
+      <circle cx="19.5" cy="68" r="0.9" fill="#c84a29"/>
+      <circle cx="14.5" cy="0" r="1.4" fill="#123745"/>
+      <circle cx="19" cy="82" r="1.4" fill="#123745"/>
+    </g>
+    <g text-anchor="end" font-size="14" fill="#476673">
+      <text x="124" y="101">37</text>
+      <text x="124" y="129">45</text>
+      <text x="124" y="181.5">60</text>
+      <text x="124" y="234">75</text>
+      <text x="124" y="286.5">90</text>
+      <text x="124" y="339">105</text>
+      <text x="124" y="388">119</text>
+    </g>
+    <text x="215" y="415" font-size="14" text-anchor="middle">Equal scale on both axes</text>
+    <text x="363" y="111" font-size="22" font-weight="bold">The endpoints stay fixed</text>
+    <text x="363" y="143" font-size="17">A (14.5, 37)    →    B (19, 119)</text>
+    <text x="363" y="171" font-size="16">The line moves 4.5 px right over 82 px down.</text>
+    <line x1="364" y1="213" x2="393" y2="213" stroke="#123745" stroke-width="3"/>
+    <text x="410" y="218" font-size="16">Corrected segment</text>
+    <line x1="364" y1="245" x2="393" y2="245" stroke="#99bac6" stroke-width="7"/>
+    <text x="410" y="250" font-size="16">Width of the dark band at a sampled row</text>
+    <circle cx="378" cy="277" r="3.5" fill="#c84a29"/>
+    <text x="410" y="282" font-size="16">Observed midpoint of that interval</text>
+    <text x="363" y="333" font-size="16">Five of 83 rows shown. The largest horizontal</text>
+    <text x="363" y="358" font-size="16">offset across all 83 rows was 1.93 px.</text>
+    <text x="363" y="405" font-size="14" fill="#476673">Development example only · Full stroke extent unknown</text>
+  </g>
+</svg>

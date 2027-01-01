@@ -28,6 +28,10 @@ ARG-00 through ARG-06 retain the original study and its reporting schedule. [Eig
 | ARG-13 | Adinkra correspondence | ARG-03 | open |
 | ARG-14 | Predictive reconstruction | ARG-02 and the selected model | open |
 
+## Reproducible calculations
+
+Publish each numerical result alongside the Python source, input data or a documented acquisition procedure, expected outputs and a command that checks them. Record units, versions, thresholds, exclusions and any tolerances. Provide an independent check or counterexample for each mathematical rule. Keep exploratory runs identifiable. The [Kylver example](studies/ARG-01/correction.md#reproduce-the-calculation) is the first image-based check.
+
 ## ARG-00 · Finite reference
 
 Completed 2026-12-30. [Reference values](baseline.json) and [checks](verify_baseline.py) cover the 16 transform words, 512 states, the seven triples and complements, all pair incidences and the permutation design. The two controls distinguish orbit membership from distance. No rune classifications are accepted at this stage.
@@ -43,10 +47,11 @@ Run `python3 docs/ash-runic-geometry/verify_baseline.py` from the repository roo
 | Identity | Stable rune ID, form ID, transliteration, variant relationship |
 | Provenance | Object or edition ID, source URL or page, dating range, region, rights and uncertainty |
 | Observation | Original direction, missing or damaged segments, endpoints, junctions and crossings |
-| Normalization | Scale, orientation, reflection, stroke splits and a reversible record of edits |
+| Corrected geometry | Source endpoints, straight segments, evidence for each bend, gaps, contact alternatives and a reversible correction record |
+| Normalization | Separate coordinate transforms for scale, orientation or reflection, each with its inverse |
 | Review | Independent transcription, disagreements, decision and inclusion reason |
 
-Use [straight segments](studies/ARG-01/README.md#straight-segment-model) defined by two distinct endpoints. Represent a supported bend by a shared vertex. Keep source images separate from normalized graphs. Distinguish an intersection from a junction, and an unobserved segment from a confirmed absence. A typeface can illustrate a record but cannot establish its historical form.
+Use [straight segments](studies/ARG-01/README.md#straight-segment-model) defined by two distinct endpoints. Represent a supported bend by a shared vertex. Keep historical geometry, [corrected geometry](studies/ARG-01/correction.md) and the later ASH encoding separate. Preserve endpoint positions during straightening. Distinguish an intersection from a junction, and an unobserved segment from a confirmed absence. A typeface can illustrate a record but cannot establish its historical form.
 
 ### Capture once for all studies
 

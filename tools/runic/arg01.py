@@ -11,6 +11,7 @@ from collections import Counter
 from copy import deepcopy
 from dataclasses import dataclass
 from datetime import date
+from itertools import groupby
 from pathlib import Path
 from uuid import UUID
 
@@ -208,6 +209,92 @@ class Crop:
         return result
 
 
+def measure_band(rows, threshold):
+    """Explore a single upright. Stop a block at missing, competing or disjoint runs."""
+    blocks = []
+    current = []
+    for y, row in enumerate(rows):
+        runs = []
+        for dark, columns in groupby(range(len(row)), key=lambda x: row[x] < 3 * threshold):
+            if dark:
+                xs = list(columns)
+                if len(xs) >= 3:
+                    runs.append((xs[0], xs[-1]))
+        if len(runs) != 1:
+            current = []
+            continue
+        left, right = runs[0]
+        if not current or current[-1][2] < left or current[-1][1] > right:
+            current = []
+            blocks.append(current)
+        current.append((y, left, right))
+
+    band = max(blocks, key=len, default=[])
+    if len(band) < 2:
+        raise ValueError("no continuous band")
+    y0, left, right = band[0]
+    y1, last_left, last_right = band[-1]
+    x0, x1 = (left + right) / 2, (last_left + last_right) / 2
+    # Twice the horizontal residual times the row span, in integer units.
+    span = y1 - y0
+    maximum = outside = 0
+    for y, lo, hi in band:
+        error = abs((left + right - lo - hi) * span
+                    + (last_left + last_right - left - right) * (y - y0))
+        maximum = max(maximum, error)
+        outside += error > (hi - lo + 1) * span
+    return {
+        "threshold": threshold, "rows": len(band), "ends": [[x0, y0], [x1, y1]],
+        "max_abs_horizontal_offset_px": round(maximum / (2 * span), 6),
+        "rows_outside_band": outside,
+    }, band
+
+
+def correction_input(record, directory=DATA):
+    path = directory / "G88-A-11-rgb-sums.csv"
+    source = record["input"]
+    if (source["file"] != path.name
+            or hashlib.sha256(path.read_bytes()).hexdigest() != source["sha256"]):
+        raise ValueError("correction input digest mismatch")
+    with path.open(encoding="ascii", newline="") as stream:
+        rows = [[int(value) for value in row] for row in csv.reader(stream, strict=True)]
+    left, top, right, bottom = record["rect_xyxy"]
+    if (source["width"] != right - left or source["height"] != bottom - top
+            or len(rows) != bottom - top or any(len(row) != right - left for row in rows)
+            or any(not 0 <= value <= 765 for row in rows for value in row)):
+        raise ValueError("invalid channel sums or crop dimensions")
+    return rows
+
+
+def verify_correction(rows, candidate, record):
+    """Measure the band from the channel sums before comparing with the published results."""
+    if (record["form_id"] != candidate["form_id"]
+            or record["use"] != "development only" or record["independent_readings_used"] != 0
+            or record["crop_sha256"] != candidate["crop_sha256"]
+            or record["rect_xyxy"] != candidate["rect_xyxy"]
+            or record["minimum_run_pixels"] != 3
+            or record["accepted_for_atlas"] is not False or record["ash_state"] is not None):
+        raise ValueError("incorrect correction provenance or status")
+    runs = [measure_band(rows, threshold) for threshold in range(50, 101, 10)]
+    if record["threshold_runs"] != [summary for summary, _ in runs]:
+        raise ValueError("correction replay mismatch")
+    example = record["illustration"]
+    summary, band = runs[1]
+    crop = Crop(*candidate["rect_xyxy"])
+    if (example["threshold"] != summary["threshold"]
+            or example["full_image_ends"] != [crop.translate(p) for p in summary["ends"]]
+            or example["samples"] != [list(row) for row in band if row[0] % 15 == 0]):
+        raise ValueError("correction illustration mismatch")
+    return [result for result, _ in runs]
+
+
+def replay_correction():
+    registry = json.loads((DATA / "readings.json").read_text(encoding="utf-8"))
+    record = json.loads((DATA / "correction.json").read_text(encoding="utf-8"))
+    candidate = next(c for c in registry["candidates"] if c["form_id"] == "G88-A-11")
+    return verify_correction(correction_input(record), candidate, record)
+
+
 def verify_pilot(directory: Path):
     """Replay the exact data issued for the image-plane pilot, independent of JPEG decoders."""
     from PIL import Image
@@ -236,6 +323,13 @@ def verify_pilot(directory: Path):
                 if (crop.size != expected.size or crop.mode != raster.mode
                         or crop.tobytes() != expected.tobytes()):
                     raise ValueError(f"pixel mismatch for {item['form_id']}")
+                if item["form_id"] == "G88-A-11":
+                    record = json.loads((DATA / "correction.json").read_text(encoding="utf-8"))
+                    rows = [[sum(crop.getpixel((x, y))) for x in range(crop.width)]
+                            for y in range(crop.height)]
+                    if rows != correction_input(record):
+                        raise ValueError("published channel sums differ from the registered crop")
+                    verify_correction(rows, item, record)
                 count += crop.width * crop.height
     return count
 
@@ -244,13 +338,20 @@ def main() -> None:
     parser = argparse.ArgumentParser(description=__doc__)
     parser.add_argument("--check-digests", action="store_true")
     parser.add_argument("--verify-pilot", type=Path, metavar="CURATOR_DIRECTORY")
+    parser.add_argument("--correction", action="store_true",
+                        help="recompute and check all six Kylver thresholds from the public CSV")
     args = parser.parse_args()
     catalogue = Catalogue.load()
     catalogue.validate()
     if args.check_digests:
         check_digests()
     if args.verify_pilot is not None:
-        print(f"{verify_pilot(args.verify_pilot)} registered crop pixels verified")
+        pixels = verify_pilot(args.verify_pilot)
+        if not args.correction:
+            print(f"{pixels} registered crop pixels verified")
+    if args.correction:
+        print(json.dumps(replay_correction(), indent=2))
+        return
     print(f"{len(catalogue.sources)} objects, {len({r['family_id'] for r in catalogue.sources})} "
           f"families, {len(SYMBOLS)} identities, {len(catalogue.forms)} catalogue slots")
     print(dict(Counter(r["status"] for r in catalogue.forms)))

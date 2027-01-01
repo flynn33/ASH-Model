@@ -12,6 +12,28 @@ The project has two goals. First, test how much structure a fixed geometric enco
 
 The package includes the plans for roadmap v0.2.0, all 15 JSON ledgers, the ARG-00 replay audit and the requests for starting each of the 14 open phases.
 
+## From a historical mark to an ASH state
+
+| Representation | What we record |
+|---|---|
+| Historical geometry | The source image, visible marks, measured endpoints, uncertainty and areas where the evidence is incomplete. |
+| Corrected geometry | Straight segments between supported endpoints, with each correction linked to its original observations. Preserve bends, gaps and alternative readings of contacts. |
+| ASH geometry | The encoding of a reviewed form under the fixed feature map. Assignment awaits the atlas and encoding studies. |
+
+The [Kylver example](studies/ARG-01/correction.md) demonstrates how to straighten a visible band while retaining its tilt. Correction is a modeling operation. The intended historical construction remains an open question.
+
+### Check the mathematics
+
+From the research branch root, run these standard-library checks with Python 3.12.
+
+```sh
+python3 tools/runic/arg01.py --correction
+python3 docs/ash-runic-geometry/studies/ARG-01/verify_correction.py
+python3 docs/ash-runic-geometry/verify_baseline.py
+```
+
+The first command [recomputes the Kylver example](studies/ARG-01/correction.md#reproduce-the-calculation) from the published numeric input. The second checks the same data with exact fractions. The third verifies the finite ASH reference. Rune classification remains open.
+
 ## What the first experiment teaches us
 
 Consider the proposed transcription of ᛟ as `000110110` and ᛗ as `101100100`. Both have weight four. They differ in four positions. Yet they lie in different orbits because one of the changed positions is coordinate 8, which every ASH translation preserves.

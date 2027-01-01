@@ -27,6 +27,7 @@ Mariedamm and Vadstena share a die. Runor also reconstructs the text of Nä 10 f
 ## Verification from the repository root
 
 ```sh
+python3.12 tools/runic/arg01.py --correction
 python3.12 tools/runic/arg01.py --check-digests
 python3.12 -m pytest -q tests/runic/test_arg01.py
 python3.12 docs/ash-runic-geometry/verify_baseline.py
@@ -35,19 +36,23 @@ python3.12 -m pytest -q tests/test_local_verification.py::test_rebuilt_proof_mat
 
 The [checksums](catalogue.sha256) pin the two local tables. The [validator](../../../../tools/runic/arg01.py) checks their internal agreement. It cannot verify the catalogue against the original objects.
 
-## Straight-segment model
+## Corrected geometry
+
+Preserve the observed endpoints of each supported run. Join those endpoints with a straight segment. The [Kylver worked example](correction.md) compares six ways to locate a continuous part of the upright in G88-A-11. It demonstrates a correction on a photograph. Independent readers still have to establish the extent of the stroke.
+
+### Straight-segment model
 
 Each segment is determined by two distinct endpoints. Its points are $P(t)=(1-t)A+tB$ for $0 \le t \le 1$. A bend requires an explicit shared vertex. A crossing can have a known position and uncertain connectivity. The [protocol](transcription.md#straight-segment-rule) requires evidence for each endpoint and retains gaps separately.
 
 ![Three illustrative constructions for I, G and F with marked endpoints](segments.svg)
 
-These [integer-grid constructions](constructions.json) illustrate the rule. Their proportions are design choices. The arms of F are hypothetical here. They cannot supply missing strokes on Kylver. The examples use y up, while photograph coordinates use y down. Keep these examples out of reader packets, the observed atlas and all confirmatory analyses.
+These [integer-grid constructions](constructions.json) illustrate the segment notation. Their proportions are design choices and they have no measured source endpoints. The arms of F are hypothetical here. They cannot supply missing strokes on Kylver. The examples use y up, while photograph coordinates use y down. Keep these examples out of reader packets, the observed atlas and all confirmatory analyses.
 
 ## Kylver pilot registration
 
 The [Swedish History Museum record 267753_HST](https://samlingar.shm.se/object/B41A7D55-F30E-4706-92AD-CFD16596ADA6) agrees with Runor on G 88, accession 13436 and the selected alphabetic row. Its date range of 400–550 CE differs from the bounds in the Runor record. Preserve both estimates. The museum's dimensions describe the slab. The photograph shows only part of it, so the physical scale is unknown.
 
-The [register](readings.json) fixes the [Gunnar Creutz photograph](https://commons.wikimedia.org/wiki/File:Kylverstenens_futhark-inskrift_1384-1385.jpg), original JPEG digest, EXIF orientation, decoded RGB digest, crop bounds and crop digests. The photograph and unscaled PNG extracts remain under [CC BY-SA 3.0](https://creativecommons.org/licenses/by-sa/3.0/). The reader package includes the attribution and changes. No photograph is embedded in this repository.
+The [register](readings.json) fixes the [Gunnar Creutz photograph](https://commons.wikimedia.org/wiki/File:Kylverstenens_futhark-inskrift_1384-1385.jpg), original JPEG digest, EXIF orientation, decoded RGB digest, crop bounds and crop digests. The photograph and unscaled PNG extracts remain under [CC BY-SA 3.0](https://creativecommons.org/licenses/by-sa/3.0/). The [published numeric input](G88-A-11-rgb-sums.csv) contains the per-pixel RGB channel sums of the upright crop under the same license. [Replay the Python calculation](correction.md#reproduce-the-calculation) without the reader package.
 
 The photograph shows dark bands against the stone. EXIF lists editing software, but identifies no particular edit to the inscription. Infill, retouching, stitching and the boundary between color and incision are unresolved. The pilot measures visible marks in the image plane only. A physical groove claim requires a suitable additional view or surface measurement.
 
@@ -61,7 +66,7 @@ Positions follow the catalogue row from the left of the photograph. Bounds inclu
 
 ### Replay the issued crops
 
-From the checkout root, use the extracted curator directory as the argument below. It contains the downloaded JPEG, its full RGB decode (`raster.png`) and three unscaled PNGs. The verifier checks the registered byte and pixel digests, then compares every crop to its specified region.
+From the checkout root, use the extracted curator directory as the argument below. It contains the downloaded JPEG, its full RGB decode (`raster.png`) and three unscaled PNGs. The verifier checks the registered byte and pixel digests, compares every crop to its specified region and recomputes the six upright measurements.
 
 ```sh
 python3.12 tools/runic/arg01.py --check-digests --verify-pilot /path/to/curator

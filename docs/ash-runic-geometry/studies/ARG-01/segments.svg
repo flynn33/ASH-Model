@@ -1,6 +1,6 @@
 <svg xmlns="http://www.w3.org/2000/svg" width="900" height="360" viewBox="0 0 900 360" role="img" aria-labelledby="title desc">
   <title id="title">Straight segment constructions for I, G and F</title>
-  <desc id="desc">Idealized grid examples. One upright, two diagonals and a branched stem. No measured data.</desc>
+  <desc id="desc">Constructed grid examples. One upright, two diagonals and a branched stem. No measured data.</desc>
   <defs>
     <pattern id="grid" width="26" height="26" patternUnits="userSpaceOnUse">
       <path d="M0 26 V0 H26" stroke="#bbd0d6" fill="none" stroke-width="1.25"/>
@@ -8,7 +8,7 @@
   </defs>
   <rect width="900" height="360" fill="#f5f8f8"/>
   <g font-family="Arial,sans-serif" fill="#193544" text-anchor="middle">
-    <text x="450" y="31" font-size="15" font-weight="bold" letter-spacing="2">IDEALIZED GEOMETRY  /  GRID UNITS</text>
+    <text x="450" y="31" font-size="15" font-weight="bold" letter-spacing="2">GRID EXAMPLES  /  CONSTRUCTED SEGMENTS</text>
     <g transform="translate(98 264)">
       <rect x="-52" y="-208" width="208" height="208" fill="url(#grid)" stroke="#bbd0d6"/>
       <g id="model-I" transform="scale(26 -26)" stroke="#123745" stroke-width="0.19" stroke-linecap="butt">

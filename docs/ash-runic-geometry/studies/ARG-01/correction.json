@@ -1,0 +1,176 @@
+{
+  "id": "G88-A-11-C01",
+  "use": "development only",
+  "status": "exploratory partial segment",
+  "protocol": "ARG-01-pilot-2",
+  "source_id": "RUNOR-G88",
+  "family_id": "STONE-G88",
+  "form_id": "G88-A-11",
+  "crop_sha256": "a167944d144c4bc0ca752be9d9019c4a35a5d81b05e84920a35f571f74755c06",
+  "rect_xyxy": [
+    765,
+    64,
+    808,
+    288
+  ],
+  "units": "crop px",
+  "axes": "x right, y down",
+  "rule": "Join the first and last band midpoints within one continuous block. Preserve the original crop and both endpoints.",
+  "minimum_run_pixels": 3,
+  "threshold_runs": [
+    {
+      "threshold": 50,
+      "rows": 83,
+      "ends": [
+        [
+          14,
+          38
+        ],
+        [
+          21,
+          120
+        ]
+      ],
+      "max_abs_horizontal_offset_px": 1.414634,
+      "rows_outside_band": 0
+    },
+    {
+      "threshold": 60,
+      "rows": 83,
+      "ends": [
+        [
+          14.5,
+          37
+        ],
+        [
+          19,
+          119
+        ]
+      ],
+      "max_abs_horizontal_offset_px": 1.932927,
+      "rows_outside_band": 0
+    },
+    {
+      "threshold": 70,
+      "rows": 84,
+      "ends": [
+        [
+          14.5,
+          37
+        ],
+        [
+          19,
+          120
+        ]
+      ],
+      "max_abs_horizontal_offset_px": 2.03012,
+      "rows_outside_band": 0
+    },
+    {
+      "threshold": 80,
+      "rows": 61,
+      "ends": [
+        [
+          16,
+          59
+        ],
+        [
+          19,
+          119
+        ]
+      ],
+      "max_abs_horizontal_offset_px": 1.9,
+      "rows_outside_band": 0
+    },
+    {
+      "threshold": 90,
+      "rows": 56,
+      "ends": [
+        [
+          15.5,
+          59
+        ],
+        [
+          21,
+          114
+        ]
+      ],
+      "max_abs_horizontal_offset_px": 1.5,
+      "rows_outside_band": 0
+    },
+    {
+      "threshold": 100,
+      "rows": 22,
+      "ends": [
+        [
+          15,
+          35
+        ],
+        [
+          16,
+          56
+        ]
+      ],
+      "max_abs_horizontal_offset_px": 1.690476,
+      "rows_outside_band": 0
+    }
+  ],
+  "illustration": {
+    "threshold": 60,
+    "full_image_ends": [
+      [
+        779.5,
+        101
+      ],
+      [
+        784,
+        183
+      ]
+    ],
+    "sample_columns": [
+      "row",
+      "left_inclusive",
+      "right_inclusive"
+    ],
+    "samples": [
+      [
+        45,
+        11,
+        17
+      ],
+      [
+        60,
+        13,
+        19
+      ],
+      [
+        75,
+        13,
+        21
+      ],
+      [
+        90,
+        15,
+        20
+      ],
+      [
+        105,
+        16,
+        23
+      ]
+    ]
+  },
+  "independent_readings_used": 0,
+  "accepted_for_atlas": false,
+  "ash_state": null,
+  "input": {
+    "file": "G88-A-11-rgb-sums.csv",
+    "sha256": "e78e39f490ef71e1ce5ec830d7452aef3ff8fc97eefa2b31769905a489598620",
+    "width": 43,
+    "height": 224,
+    "values": "R + G + B (8-bit channels)",
+    "credit": "Gunnar Creutz, Kylverstenens futhark-inskrift 1384-1385, 2009. Unscaled crop converted to channel sums.",
+    "source": "https://commons.wikimedia.org/wiki/File:Kylverstenens_futhark-inskrift_1384-1385.jpg",
+    "license": "https://creativecommons.org/licenses/by-sa/3.0/"
+  }
+}
