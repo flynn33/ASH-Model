@@ -255,3 +255,79 @@ def test_fraction_check_is_portable_and_rejects_changed_reference(tmp_path):
     changed = subprocess.run(command, cwd=tmp_path, capture_output=True, text=True)
     assert changed.returncode != 0
     assert "result mismatch at threshold 60" in changed.stderr
+
+
+def test_history_replay_and_rejection_of_changed_input(tmp_path):
+    for name in ("verify_history.py", "history.json", "runesdb.csv", "identities.csv"):
+        shutil.copyfile(DATA / name, tmp_path / name)
+    command = [sys.executable, "-I", "-S", "verify_history.py"]
+    result = subprocess.run(command, cwd=tmp_path, capture_output=True, text=True, check=True)
+    assert result.stdout.count("scale checks passed") == 2
+    assert "32.394487" in result.stdout and "36.253838" in result.stdout
+    path = tmp_path / "history.json"
+    altered = json.loads(path.read_text(encoding="utf-8"))
+    altered["museum"]["samples"][0][0][0] += 1
+    path.write_text(json.dumps(altered), encoding="utf-8")
+    rejected = subprocess.run(command, cwd=tmp_path, capture_output=True, text=True)
+    assert rejected.returncode != 0 and "digest mismatch" in rejected.stderr
+
+
+def test_uniform_scale_and_resolution_are_distinct():
+    import runpy
+    from fractions import Fraction
+
+    history = runpy.run_path(str(DATA / "verify_history.py"))
+    normalize = history["normalized"]
+    points = [(0, 0), (3, 7), (1, 1)]
+    assert normalize(points) == normalize([(2*x+3, 2*y-5) for x, y in points])
+    assert normalize(points) != normalize([(2*x, y) for x, y in points])
+    rounded = [(round(Fraction(x, 4)), round(Fraction(y, 4))) for x, y in points]
+    assert rounded[0] == rounded[2] and normalize(points) != normalize(rounded)
+    with pytest.raises(ValueError, match="zero span"):
+        normalize([(1, 1), (1, 1)])
+    for row in ([0]*9, [255]*9, [255, 1, 255, 1, 255, 255, 255, 255, 255]):
+        assert history["midpoint"](row, 10, 5, 128) is None
+
+
+def test_machine_landmarks_preserve_dissent_and_scale():
+    from tools.runic.compare_machine import MATCHES, acute, compare, load_cases, scale_test
+
+    registry = json.loads((DATA / "readings.json").read_bytes())
+    cases = load_cases(registry)
+    assert len(cases) == 6
+    matched = [p for key in MATCHES for p in compare(cases, key).values()]
+    assert len(matched) == 15 and all(p["overlap"] for p in matched)
+    assert compare(cases, "11")["top"]["distance_px"] == 6
+    assert [acute(cases[r, "07"], i) for i, r in enumerate("AB")] == [37.431205, 37.744083]
+    for (r, form), case in cases.items():
+        result = scale_test(case)
+        losses = result["merged_after_rounding"]
+        assert losses["1/16"] == ({"A": 1, "B": 2}[r] if form == "01" else 0)
+        assert losses["1/1000"] == result["distinct_endpoints"] - 1
+    registry["readings"][1]["reader_id"] = registry["readings"][0]["reader_id"]
+    with pytest.raises(ValueError, match="duplicate reader"):
+        load_cases(registry)
+
+
+def test_machine_export_matches_diagram_and_rejects_missing_evidence(tmp_path):
+    from tools.runic.compare_machine import check_case, load_cases
+
+    registry = json.loads((DATA / "readings.json").read_bytes())
+    (tmp_path / "A.json").write_bytes(b"{}")
+    with pytest.raises(ValueError, match="digest mismatch"):
+        load_cases(registry, tmp_path)
+    data = json.loads((DATA / "machine.json").read_bytes())
+    diagram = ET.parse(DATA / "machine.svg")
+    for r in "AB":
+        for c in data[r]["cases"]:
+            group = diagram.find(f".//*[@id='{r}-{c['form_id']}']")
+            lines = group.findall("{http://www.w3.org/2000/svg}line")
+            for line, s in zip(lines, c["geometry"]["segments"], strict=True):
+                assert [int(line.get(a)) for a in ("x1", "y1", "x2", "y2")] == sum(s["ends"], [])
+    assert data["B"]["cases"][0]["geometry"]["gaps"][0]["ends"] == [[82, 71], [86, 68]]
+    case = data["A"]["cases"][1]
+    assert case["geometry"]["contacts"][0]["alternatives"] == ["crossing", "junction"]
+    case["support"].pop()
+    item = next(c for c in registry["candidates"] if c["form_id"] == case["form_id"])
+    with pytest.raises(ValueError, match="unmatched support"):
+        check_case(case, item, registry["candidate_image"]["listed_pixels"])

@@ -1,0 +1,1035 @@
+{
+  "A": {
+    "protocol": "ARG-01-pilot-2",
+    "set": "A",
+    "reader_id": "MRA-LVUW-01",
+    "submitted_utc": "2027-01-01T22:17:47Z",
+    "viewer_and_version": "Machine reader, tools.view_image (version unspecified), Python 3.12.16 with Pillow 13.0.0",
+    "prior_exposure": "No prior viewing of these crops known to me. I know the project name and that this concerns an inscription. I cannot check model training exposure. No source or inscription recognized while reading these images. Familiar geometric forms were visible. No identity sought or reference consulted.",
+    "cases": [
+      {
+        "sha256": "fc7d935122be984cc0d82fc3b349aa003fbd5253daf0370accde2c973801340c",
+        "status": "uncertain",
+        "zoom": "1x, 6x",
+        "display_adjustments": "Unaltered native PNG and nearest-neighbor zoom with small coordinate dots every five pixels. Checked native luminance row intervals as a coordinate aid. No rotation, smoothing or gap filling.",
+        "increment_px": 1,
+        "orientation": "unknown",
+        "geometry": {
+          "units": "px",
+          "segments": [
+            {
+              "id": "s1",
+              "ends": [
+                [
+                  25,
+                  36
+                ],
+                [
+                  31,
+                  41
+                ]
+              ]
+            },
+            {
+              "id": "s2",
+              "ends": [
+                [
+                  31,
+                  41
+                ],
+                [
+                  40,
+                  60
+                ]
+              ]
+            },
+            {
+              "id": "s3",
+              "ends": [
+                [
+                  31,
+                  41
+                ],
+                [
+                  40,
+                  48
+                ]
+              ]
+            },
+            {
+              "id": "s4",
+              "ends": [
+                [
+                  40,
+                  60
+                ],
+                [
+                  62,
+                  37
+                ]
+              ]
+            },
+            {
+              "id": "s5",
+              "ends": [
+                [
+                  40,
+                  60
+                ],
+                [
+                  55,
+                  96
+                ]
+              ]
+            },
+            {
+              "id": "s6",
+              "ends": [
+                [
+                  55,
+                  96
+                ],
+                [
+                  92,
+                  201
+                ]
+              ]
+            },
+            {
+              "id": "s7",
+              "ends": [
+                [
+                  55,
+                  96
+                ],
+                [
+                  74,
+                  77
+                ]
+              ]
+            },
+            {
+              "id": "s8",
+              "ends": [
+                [
+                  74,
+                  77
+                ],
+                [
+                  100,
+                  49
+                ]
+              ]
+            },
+            {
+              "id": "s9",
+              "ends": [
+                [
+                  64,
+                  65
+                ],
+                [
+                  74,
+                  77
+                ]
+              ]
+            }
+          ],
+          "gaps": [],
+          "contacts": [
+            {
+              "point": [
+                31,
+                41
+              ],
+              "segments": [
+                "s1",
+                "s2",
+                "s3"
+              ],
+              "alternatives": [
+                "crossing",
+                "junction"
+              ]
+            },
+            {
+              "point": [
+                40,
+                60
+              ],
+              "segments": [
+                "s2",
+                "s4",
+                "s5"
+              ],
+              "alternatives": [
+                "crossing",
+                "junction"
+              ]
+            },
+            {
+              "point": [
+                55,
+                96
+              ],
+              "segments": [
+                "s5",
+                "s6",
+                "s7"
+              ],
+              "alternatives": [
+                "crossing",
+                "junction"
+              ]
+            },
+            {
+              "point": [
+                74,
+                77
+              ],
+              "segments": [
+                "s7",
+                "s8",
+                "s9"
+              ],
+              "alternatives": [
+                "crossing",
+                "junction"
+              ]
+            }
+          ]
+        },
+        "support": [
+          {
+            "id": "s1",
+            "radii_px": [
+              2,
+              3
+            ],
+            "endpoint_evidence": [
+              "Slim dark point emerges from mottling at the upper left of the main mark.",
+              "The dark upper tip widens near x=31 into two ridges with a lighter trough below."
+            ],
+            "split_reason": "Divided at the apparent contact to preserve ambiguity in path assignment."
+          },
+          {
+            "id": "s2",
+            "radii_px": [
+              3,
+              3
+            ],
+            "endpoint_evidence": [
+              "The dark upper tip widens near x=31 into two ridges with a lighter trough below.",
+              "A narrow northeast band enters the main dark band at its first constriction near y=60."
+            ],
+            "split_reason": "Divided at the apparent contact to preserve ambiguity in path assignment."
+          },
+          {
+            "id": "s3",
+            "radii_px": [
+              3,
+              3
+            ],
+            "endpoint_evidence": [
+              "The dark upper tip widens near x=31 into two ridges with a lighter trough below.",
+              "Short dark shoulder runs right and down and fades beside a lighter wedge at y=49."
+            ],
+            "split_reason": "Divided at the apparent contact to preserve ambiguity in path assignment."
+          },
+          {
+            "id": "s4",
+            "radii_px": [
+              3,
+              4
+            ],
+            "endpoint_evidence": [
+              "A narrow northeast band enters the main dark band at its first constriction near y=60.",
+              "Dark narrow diagonal weakens at x=59 to 64 where it blends with a horizontal patch."
+            ],
+            "split_reason": "Divided at the apparent contact to preserve ambiguity in path assignment."
+          },
+          {
+            "id": "s5",
+            "radii_px": [
+              3,
+              4
+            ],
+            "endpoint_evidence": [
+              "A narrow northeast band enters the main dark band at its first constriction near y=60.",
+              "The lower northeast band reaches the right shoulder of the main band around y=94 to 97. Its depth into that band is unresolved."
+            ],
+            "split_reason": "Divided at the apparent contact to preserve ambiguity in path assignment."
+          },
+          {
+            "id": "s6",
+            "radii_px": [
+              4,
+              2
+            ],
+            "endpoint_evidence": [
+              "The lower northeast band reaches the right shoulder of the main band around y=94 to 97. Its depth into that band is unresolved.",
+              "Dark core tapers to a blunt cap at rows 200 to 202, with lighter pixels beneath."
+            ],
+            "split_reason": "Divided at the apparent contact to preserve ambiguity in path assignment."
+          },
+          {
+            "id": "s7",
+            "radii_px": [
+              4,
+              3
+            ],
+            "endpoint_evidence": [
+              "The lower northeast band reaches the right shoulder of the main band around y=94 to 97. Its depth into that band is unresolved.",
+              "Compact dark patch at x=74 to 75, y=76 to 79, where the oblique trace meets a fainter streak."
+            ],
+            "split_reason": "Divided at the apparent contact to preserve ambiguity in path assignment."
+          },
+          {
+            "id": "s8",
+            "radii_px": [
+              3,
+              4
+            ],
+            "endpoint_evidence": [
+              "Compact dark patch at x=74 to 75, y=76 to 79, where the oblique trace meets a fainter streak.",
+              "Thin ascending band becomes indistinct in lighter texture above and to right of the dark patch near x=92, y=59."
+            ],
+            "split_reason": "Divided at the apparent contact to preserve ambiguity in path assignment."
+          },
+          {
+            "id": "s9",
+            "radii_px": [
+              4,
+              3
+            ],
+            "endpoint_evidence": [
+              "Faint descending streak emerges from mottling just left of a pale patch, with especially indistinct start.",
+              "Compact dark patch at x=74 to 75, y=76 to 79, where the oblique trace meets a fainter streak."
+            ],
+            "split_reason": "Divided at the apparent contact to preserve ambiguity in path assignment."
+          }
+        ],
+        "notes": "The long band descends to the right. The three contacts on it look like attachments, but superposition remains possible because the dark cores merge. The short upper shoulder s3 may be edge damage. The oblique s8 has weak contrast near (83,70) but is still discernible against the light field. At (74,77) the faint s9 may simply be texture crossing it. I see no definite through-gap. The long lower run is an approximate chord across uneven width and slight bowing. I cannot separate any additional paths in the blotches around (69,140) and (81,157). Diffuse streaks near (8,9) to (26,24) and the lower left edge resemble other background streaks and lack clear narrow edges, so I have excluded them. No view outside the frame or beneath the dark patches. Radii estimate native-pixel localization uncertainty.",
+        "form_id": "G88-A-01"
+      },
+      {
+        "sha256": "1524aaa0e4a30b46f419bd2129ce22f9dd78ecaa557fde05fa67aa5874d5efd9",
+        "status": "recorded",
+        "zoom": "1x, 6x",
+        "display_adjustments": "Unaltered native PNG and nearest-neighbor zoom with small coordinate dots every five pixels. Checked native luminance row intervals as a coordinate aid. No rotation, smoothing or gap filling.",
+        "increment_px": 1,
+        "orientation": "unknown",
+        "geometry": {
+          "units": "px",
+          "segments": [
+            {
+              "id": "s1",
+              "ends": [
+                [
+                  12,
+                  27
+                ],
+                [
+                  35,
+                  115
+                ]
+              ]
+            },
+            {
+              "id": "s2",
+              "ends": [
+                [
+                  70,
+                  34
+                ],
+                [
+                  35,
+                  115
+                ]
+              ]
+            },
+            {
+              "id": "s3",
+              "ends": [
+                [
+                  35,
+                  115
+                ],
+                [
+                  12,
+                  196
+                ]
+              ]
+            },
+            {
+              "id": "s4",
+              "ends": [
+                [
+                  35,
+                  115
+                ],
+                [
+                  67,
+                  199
+                ]
+              ]
+            }
+          ],
+          "gaps": [],
+          "contacts": [
+            {
+              "point": [
+                35,
+                115
+              ],
+              "segments": [
+                "s1",
+                "s2",
+                "s3",
+                "s4"
+              ],
+              "alternatives": [
+                "crossing",
+                "junction"
+              ]
+            }
+          ]
+        },
+        "support": [
+          {
+            "id": "s1",
+            "radii_px": [
+              2,
+              5
+            ],
+            "endpoint_evidence": [
+              "Upper left dark cap starts with a narrow tip at y=26, widening immediately below.",
+              "The opposed edges of the merged dark waist are near x=33 and 38. No distinct boundaries between paths here."
+            ],
+            "split_reason": "The two dark bands coalesce into a narrow waist with a change of direction across it. I divided both there to avoid imposing continuity."
+          },
+          {
+            "id": "s2",
+            "radii_px": [
+              2,
+              5
+            ],
+            "endpoint_evidence": [
+              "The upper right taper ends in a short dark row near x=69 to 71, with lighter surface beyond.",
+              "The opposed edges of the merged dark waist are near x=33 and 38. No distinct boundaries between paths here."
+            ],
+            "split_reason": "The two dark bands coalesce into a narrow waist with a change of direction across it. I divided both there to avoid imposing continuity."
+          },
+          {
+            "id": "s3",
+            "radii_px": [
+              5,
+              2
+            ],
+            "endpoint_evidence": [
+              "The opposed edges of the merged dark waist are near x=33 and 38. No distinct boundaries between paths here.",
+              "Lower left taper narrows to a few pixels at y=196 and fades below."
+            ],
+            "split_reason": "The two dark bands coalesce into a narrow waist with a change of direction across it. I divided both there to avoid imposing continuity."
+          },
+          {
+            "id": "s4",
+            "radii_px": [
+              5,
+              2
+            ],
+            "endpoint_evidence": [
+              "The opposed edges of the merged dark waist are near x=33 and 38. No distinct boundaries between paths here.",
+              "Rounded lower right termination is dark to y=199 with a weaker pixel below."
+            ],
+            "split_reason": "The two dark bands coalesce into a narrow waist with a change of direction across it. I divided both there to avoid imposing continuity."
+          }
+        ],
+        "notes": "Four visible arms in the displayed frame. I cannot resolve whether opposite arms cross independently or meet, nor distinguish their individual edges over roughly y=108 to 124. The upper right arm bows slightly left of the chord, especially around y=60 to 75. I see no sharply localized additional vertex. No clear interruption along any arm. Small isolated dark spots in the mottled surface lack a sustained axis. The margins are visible, but anything beyond the crop and the original upright direction are unknown. Radii are visual localization estimates in native pixels, including ambiguity in the center of the contact.",
+        "form_id": "G88-A-07"
+      },
+      {
+        "sha256": "a167944d144c4bc0ca752be9d9019c4a35a5d81b05e84920a35f571f74755c06",
+        "status": "recorded",
+        "zoom": "1x, 6x",
+        "display_adjustments": "Unaltered native PNG and nearest-neighbor zoom with small coordinate dots every five pixels. Checked native luminance row intervals as a coordinate aid. No rotation, smoothing or gap filling.",
+        "increment_px": 1,
+        "orientation": "unknown",
+        "geometry": {
+          "units": "px",
+          "segments": [
+            {
+              "id": "s1",
+              "ends": [
+                [
+                  14,
+                  30
+                ],
+                [
+                  21,
+                  175
+                ]
+              ]
+            }
+          ],
+          "gaps": [],
+          "contacts": []
+        },
+        "support": [
+          {
+            "id": "s1",
+            "radii_px": [
+              6,
+              2
+            ],
+            "endpoint_evidence": [
+              "Thin dim tip at x=14 to 15 from about y=29 to 35 is contiguous with the broad dark core beginning near y=36. The chip or stain interpretation of this tip would move the end down.",
+              "Rounded dark foot contracts from x=17 to 26 at y=171 to x=20 to 22 at y=176 and becomes much lighter immediately below."
+            ],
+            "split_reason": null
+          }
+        ],
+        "notes": "One continuous strong band descends slightly right in this frame. The chord misses the middle of the band by a few pixels to the left near y=130 to 155. No sharp bend, definite gap or secure contact visible. The faint top tip could be incidental. Around x=8 to 16, y=118 to 132 and x=29 to 40, y=128 to 158 there are dark flecks and short streaks. Their boundaries blend with mottled texture and I cannot resolve them as additional paths. Detail is especially hard to distinguish along the left shoulder at y=123. Both side margins are narrow and any continuation beyond them is uninspectable. Radii describe visual localization uncertainty in pixels.",
+        "form_id": "G88-A-11"
+      }
+    ]
+  },
+  "B": {
+    "protocol": "ARG-01-pilot-2",
+    "set": "B",
+    "reader_id": "MR-B-lvuw-356",
+    "submitted_utc": "2027-01-01T22:18:06Z",
+    "viewer_and_version": "Machine reader, tools.view_image (build unavailable), Python 3.12.16 and Pillow 13.0.0",
+    "prior_exposure": "Aware of the Runic-Concepts project name and that the task concerns an inscription. General model training may include relevant material, with specific prior exposure unknown. No prior view of these crops in this session, no recognition of a specific source while reading and no comparison to other readings.",
+    "cases": [
+      {
+        "sha256": "fc7d935122be984cc0d82fc3b349aa003fbd5253daf0370accde2c973801340c",
+        "status": "uncertain",
+        "zoom": "1x and 6x nearest neighbor",
+        "display_adjustments": "Original PNG, no color or contrast adjustment. Magnified inspection copy with external pixel labels and a one-screen-pixel cyan dot every 5 native pixels. Checked native grayscale intensity profiles numerically for dark core positions. No image smoothing or slope fitting.",
+        "increment_px": 1,
+        "orientation": "unknown",
+        "geometry": {
+          "units": "px",
+          "segments": [
+            {
+              "id": "s1",
+              "ends": [
+                [
+                  30,
+                  40
+                ],
+                [
+                  40,
+                  60
+                ]
+              ]
+            },
+            {
+              "id": "s2",
+              "ends": [
+                [
+                  40,
+                  60
+                ],
+                [
+                  55,
+                  95
+                ]
+              ]
+            },
+            {
+              "id": "s3",
+              "ends": [
+                [
+                  55,
+                  95
+                ],
+                [
+                  92,
+                  201
+                ]
+              ]
+            },
+            {
+              "id": "s4",
+              "ends": [
+                [
+                  25,
+                  36
+                ],
+                [
+                  40,
+                  47
+                ]
+              ]
+            },
+            {
+              "id": "s5",
+              "ends": [
+                [
+                  40,
+                  60
+                ],
+                [
+                  63,
+                  36
+                ]
+              ]
+            },
+            {
+              "id": "s6",
+              "ends": [
+                [
+                  55,
+                  95
+                ],
+                [
+                  82,
+                  71
+                ]
+              ]
+            },
+            {
+              "id": "s7",
+              "ends": [
+                [
+                  86,
+                  68
+                ],
+                [
+                  104,
+                  47
+                ]
+              ]
+            }
+          ],
+          "gaps": [
+            {
+              "status": "unknown",
+              "adjacent": [
+                "s6",
+                "s7"
+              ],
+              "ends": [
+                [
+                  82,
+                  71
+                ],
+                [
+                  86,
+                  68
+                ]
+              ]
+            }
+          ],
+          "contacts": [
+            {
+              "point": [
+                30,
+                40
+              ],
+              "segments": [
+                "s1",
+                "s4"
+              ],
+              "alternatives": [
+                "crossing",
+                "junction"
+              ]
+            },
+            {
+              "point": [
+                40,
+                60
+              ],
+              "segments": [
+                "s1",
+                "s2",
+                "s5"
+              ],
+              "alternatives": [
+                "junction",
+                "crossing"
+              ]
+            },
+            {
+              "point": [
+                55,
+                95
+              ],
+              "segments": [
+                "s2",
+                "s3",
+                "s6"
+              ],
+              "alternatives": [
+                "junction",
+                "crossing"
+              ]
+            }
+          ]
+        },
+        "support": [
+          {
+            "id": "s1",
+            "radii_px": [
+              3,
+              2
+            ],
+            "endpoint_evidence": [
+              "Dark mass below the short diagonal separates into a steep descending trace near x30.",
+              "Axes of the steep trace and the short up-right arm meet at a dark fork."
+            ],
+            "split_reason": "The trace turns closer to vertical below the fork."
+          },
+          {
+            "id": "s2",
+            "radii_px": [
+              2,
+              2
+            ],
+            "endpoint_evidence": [
+              "Dark fork with a narrower continuation below.",
+              "Dark core at the attachment of the longer fine diagonal."
+            ],
+            "split_reason": "Between the two visible attachments the axis has a slightly greater rightward drift than it has below them."
+          },
+          {
+            "id": "s3",
+            "radii_px": [
+              2,
+              2
+            ],
+            "endpoint_evidence": [
+              "Dark core at lower attachment, directly above the continuing thick stripe.",
+              "Blunt low end of dark stripe, before a marked lightening at y203."
+            ],
+            "split_reason": "A nearly straight lower run with less rightward drift."
+          },
+          {
+            "id": "s4",
+            "radii_px": [
+              2,
+              3
+            ],
+            "endpoint_evidence": [
+              "Isolated narrow tip above and left of the thick upper mass.",
+              "End of a short black ridge at the right of that mass. Gray texture below."
+            ],
+            "split_reason": null
+          },
+          {
+            "id": "s5",
+            "radii_px": [
+              2,
+              4
+            ],
+            "endpoint_evidence": [
+              "Narrow dark streak leaves the right side of the upper fork.",
+              "Several aligned dark spots end in a small one near x63. The surrounding texture has similar values."
+            ],
+            "split_reason": null
+          },
+          {
+            "id": "s6",
+            "radii_px": [
+              2,
+              3
+            ],
+            "endpoint_evidence": [
+              "Narrow ridge joins the dark stripe at y94–96.",
+              "Low-contrast end against a pale patch just above a local darkening near x75 y77."
+            ],
+            "split_reason": null
+          },
+          {
+            "id": "s7",
+            "radii_px": [
+              3,
+              4
+            ],
+            "endpoint_evidence": [
+              "Narrow contrast resumes at the edge of the pale patch.",
+              "Thin dark tip at x104 with weak support around y48–52."
+            ],
+            "split_reason": null
+          }
+        ],
+        "notes": "The main dark band descends to the right. Both forks coincide with slight changes of direction, though the lower two runs could represent one straight band. The arms appear to end in the band, favoring junctions, but relative depth and any continuation under the opaque core are unresolved. At the top, s4 may be an independent crossing, a connected spur or the edge of a flared head. The pale interval between s6 and s7 lacks a distinct center and may be a reduction of contrast along a continuous trace. A dark smudge slopes down from (64,66) into s6 around (75,77), near other similar patches. I cannot separate it reliably from the textured ground. The same applies to a broad diagonal near the upper left and mottling near (75,146). Entire crop viewed. No claim about continuation outside the frame.",
+        "form_id": "G88-A-01"
+      },
+      {
+        "sha256": "1524aaa0e4a30b46f419bd2129ce22f9dd78ecaa557fde05fa67aa5874d5efd9",
+        "status": "recorded",
+        "zoom": "1x and 6x nearest neighbor",
+        "display_adjustments": "Original PNG, no color or contrast adjustment. Magnified inspection copy with external pixel labels and a one-screen-pixel cyan dot every 5 native pixels. Checked native grayscale intensity profiles numerically for dark core positions. No image smoothing or slope fitting.",
+        "increment_px": 1,
+        "orientation": "unknown",
+        "geometry": {
+          "units": "px",
+          "segments": [
+            {
+              "id": "s1",
+              "ends": [
+                [
+                  12,
+                  26
+                ],
+                [
+                  36,
+                  116
+                ]
+              ]
+            },
+            {
+              "id": "s2",
+              "ends": [
+                [
+                  36,
+                  116
+                ],
+                [
+                  67,
+                  198
+                ]
+              ]
+            },
+            {
+              "id": "s3",
+              "ends": [
+                [
+                  70,
+                  34
+                ],
+                [
+                  61,
+                  49
+                ]
+              ]
+            },
+            {
+              "id": "s4",
+              "ends": [
+                [
+                  61,
+                  49
+                ],
+                [
+                  36,
+                  116
+                ]
+              ]
+            },
+            {
+              "id": "s5",
+              "ends": [
+                [
+                  36,
+                  116
+                ],
+                [
+                  11,
+                  196
+                ]
+              ]
+            }
+          ],
+          "gaps": [],
+          "contacts": [
+            {
+              "point": [
+                36,
+                116
+              ],
+              "segments": [
+                "s1",
+                "s2",
+                "s4",
+                "s5"
+              ],
+              "alternatives": [
+                "crossing",
+                "junction"
+              ]
+            },
+            {
+              "point": [
+                61,
+                49
+              ],
+              "segments": [
+                "s3",
+                "s4"
+              ],
+              "alternatives": [
+                "junction"
+              ]
+            }
+          ]
+        },
+        "support": [
+          {
+            "id": "s1",
+            "radii_px": [
+              2,
+              3
+            ],
+            "endpoint_evidence": [
+              "First compact dark pixels above a widened cap on the upper left.",
+              "Narrowest part of the dark overlap between the upper and lower forks."
+            ],
+            "split_reason": "At overlap the opposite lower arm has a different inclination. Connectivity unresolved."
+          },
+          {
+            "id": "s2",
+            "radii_px": [
+              3,
+              2
+            ],
+            "endpoint_evidence": [
+              "Center of the narrow waist.",
+              "Rounded dark terminal patch at the lower right, just above the change to much lighter pixels."
+            ],
+            "split_reason": "Separate lower arm from the overlap."
+          },
+          {
+            "id": "s3",
+            "radii_px": [
+              2,
+              5
+            ],
+            "endpoint_evidence": [
+              "High right tip narrows to two dark pixels.",
+              "Change in slope at the short constriction near x61 where the edge turns more vertical."
+            ],
+            "split_reason": "Upper tip moves left faster per row than the remaining arm. Local curvature is an alternative."
+          },
+          {
+            "id": "s4",
+            "radii_px": [
+              5,
+              3
+            ],
+            "endpoint_evidence": [
+              "Same constriction near y49–50.",
+              "Narrow dark waist at the center of the overlap."
+            ],
+            "split_reason": "Less oblique below constriction. At overlap the opposite lower arm again has a different inclination."
+          },
+          {
+            "id": "s5",
+            "radii_px": [
+              3,
+              2
+            ],
+            "endpoint_evidence": [
+              "Center of overlap before lower arms separate.",
+              "Slim left terminal with a loss of contrast just below y196."
+            ],
+            "split_reason": "Separate lower arm from the overlap."
+          }
+        ],
+        "notes": "Two diagonal bands with four exposed ends. They merge optically around y106–125. Pairing opposite arms gives plausible continuous paths but there is no clear edge through the overlap to distinguish crossing from junction or reveal which lies above. The upper right changes inclination over several pixels. The indicated vertex approximates that change, with no sharp corner established. Minor edge fluctuations along both lower arms do not interrupt the dark core. No other sustained run or gap is evident. All pixels visible, depth at the overlap uninspectable.",
+        "form_id": "G88-A-07"
+      },
+      {
+        "sha256": "a167944d144c4bc0ca752be9d9019c4a35a5d81b05e84920a35f571f74755c06",
+        "status": "uncertain",
+        "zoom": "1x and 6x nearest neighbor",
+        "display_adjustments": "Original PNG, no color or contrast adjustment. Magnified inspection copy with external pixel labels and a one-screen-pixel cyan dot every 5 native pixels. Checked native grayscale intensity profiles numerically for dark core positions. No image smoothing or slope fitting.",
+        "increment_px": 1,
+        "orientation": "unknown",
+        "geometry": {
+          "units": "px",
+          "segments": [
+            {
+              "id": "s1",
+              "ends": [
+                [
+                  14,
+                  36
+                ],
+                [
+                  22,
+                  129
+                ]
+              ]
+            },
+            {
+              "id": "s2",
+              "ends": [
+                [
+                  22,
+                  129
+                ],
+                [
+                  21,
+                  175
+                ]
+              ]
+            }
+          ],
+          "gaps": [
+            {
+              "status": "unknown",
+              "adjacent": [
+                "s1"
+              ],
+              "ends": [
+                [
+                  14,
+                  36
+                ],
+                null
+              ]
+            }
+          ],
+          "contacts": [
+            {
+              "point": [
+                22,
+                129
+              ],
+              "segments": [
+                "s1",
+                "s2"
+              ],
+              "alternatives": [
+                "junction"
+              ]
+            }
+          ]
+        },
+        "support": [
+          {
+            "id": "s1",
+            "radii_px": [
+              6,
+              8
+            ],
+            "endpoint_evidence": [
+              "Narrow dark tip immediately above the wider dark head at y40. Fainter thread up to y30 may belong.",
+              "Core shifts right down to about y129 then holds near x22. The right margin also stops drifting."
+            ],
+            "split_reason": "Change from right drift to near vertical, with no discrete corner."
+          },
+          {
+            "id": "s2",
+            "radii_px": [
+              8,
+              2
+            ],
+            "endpoint_evidence": [
+              "Same transition, at the level of the mottling to the left.",
+              "Center of the rounded foot at the sharp loss of contrast at y176–177."
+            ],
+            "split_reason": "Same gradual change of direction."
+          }
+        ],
+        "notes": "One continuous dark band descends slightly to the right and straightens. The shared point approximates a gradual bend. A single chord also stays within most of the broad band but passes left of the lower middle core. The split height is weakly constrained and may vary by more than the stated local radius. A faint neck near (15,30) makes the top limit uncertain. The broken oblique dark patches left of the band around y116–142 and the blotch to its right near y155 do not have clear paired margins. I cannot distinguish surface texture from a second trace there. No internal break or separate contact is clear. All crop pixels were available, with context beyond the edges unknown.",
+        "form_id": "G88-A-11"
+      }
+    ]
+  }
+}

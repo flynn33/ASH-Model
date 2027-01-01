@@ -4,6 +4,8 @@
 
 **2027-01-01 · Stage 1 complete · Stage 2 in progress**
 
+[Two blind machine readings and the scale test](machine.md) · [Drawing, museum photograph and RuneS observations](history.md)
+
 The first inventory covers 24 identities in four published rows. Each identity has at least one unmarked catalogue reading. **No stroke geometry has been accepted.** The 96 positions include damage, unidentified marks and editorial reconstructions. They cannot be treated as 96 independent samples.
 
 ## What the records support
@@ -38,7 +40,7 @@ The [checksums](catalogue.sha256) pin the two local tables. The [validator](../.
 
 ## Corrected geometry
 
-Preserve the observed endpoints of each supported run. Join those endpoints with a straight segment. The [Kylver worked example](correction.md) compares six ways to locate a continuous part of the upright in G88-A-11. It demonstrates a correction on a photograph. Independent readers still have to establish the extent of the stroke.
+Preserve the observed endpoints of each supported run. Join those endpoints with a straight segment. The [Kylver worked example](correction.md) compares six ways to locate a continuous part of the upright in G88-A-11. It demonstrates a correction on a photograph. The two machine readings differ on the upper limit and a possible bend.
 
 ### Straight-segment model
 
@@ -74,4 +76,4 @@ python3.12 tools/runic/arg01.py --check-digests --verify-pilot /path/to/curator
 
 The raster was decoded with macOS sips-316 using `-s format png`. Each extract used `-c height width --cropOffset top left` on that raster. JPEG decoders can differ slightly, so the supplied raster fixes the comparison pixels. The geometry tests also replay all 52,864 pixel centers without the photographs.
 
-**Pending** — Two separate readers must submit locked records. No reader has yet classified an intact, damaged or disputed case. Assign only the individual reader archives. Keep the curator key and example models separate. Source attribution can reveal the object, so record prior recognition and any exposure to the protocol examples. No independent evidence or ASH classification is claimed.
+**Review open.** Two separately submitted machine readings are [recorded](machine.md). Preserve the private receipts and curator key. No form is approved for ASH classification.

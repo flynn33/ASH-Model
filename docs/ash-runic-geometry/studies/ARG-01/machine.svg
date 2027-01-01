@@ -1,0 +1,133 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="960" height="428" viewBox="0 0 960 428" role="img" aria-labelledby="title desc">
+  <title id="title">Six Kylver machine readings, paired at the same pixel scale</title>
+  <desc id="desc">Three pairs of straight segment readings. A is blue and B is rust. Dots locate endpoints, rings show reported radii. The first pair differs on a spur and gap, the seventh on an upper bend, the eleventh on an internal bend.</desc>
+  <rect width="960" height="428" fill="#f3f6f6"/>
+  <g text-anchor="middle" font-family="Arial,sans-serif" fill="#183844">
+    <text x="480" y="28" font-size="15" font-weight="bold" letter-spacing="2">KYLVER  /  BLIND MACHINE READINGS</text>
+    <rect x="11" y="46" width="298" height="338" rx="9" fill="white"/>
+    <text x="160" y="73" font-size="17" font-weight="bold">01  /  Side marks and gap</text>
+    <text x="88" y="105" font-weight="bold" fill="#065b78">A</text>
+    <g id="A-G88-A-01" transform="translate(24.175000000000004 111) scale(1.15)" stroke="#065b78" fill="#065b78">
+      <line x1="25" y1="36" x2="31" y2="41" stroke-width="2" stroke-linecap="round"/>
+      <line x1="31" y1="41" x2="40" y2="60" stroke-width="2" stroke-linecap="round"/>
+      <line x1="31" y1="41" x2="40" y2="48" stroke-width="2" stroke-linecap="round"/>
+      <line x1="40" y1="60" x2="62" y2="37" stroke-width="2" stroke-linecap="round"/>
+      <line x1="40" y1="60" x2="55" y2="96" stroke-width="2" stroke-linecap="round"/>
+      <line x1="55" y1="96" x2="92" y2="201" stroke-width="2" stroke-linecap="round"/>
+      <line x1="55" y1="96" x2="74" y2="77" stroke-width="2" stroke-linecap="round"/>
+      <line x1="74" y1="77" x2="100" y2="49" stroke-width="2" stroke-linecap="round"/>
+      <line x1="64" y1="65" x2="74" y2="77" stroke-width="2" stroke-linecap="round"/>
+      <circle cx="25" cy="36" r="2" fill="none" opacity=".53" stroke-width=".9"/>
+      <circle cx="25" cy="36" r="1.25" stroke="none"/>
+      <circle cx="31" cy="41" r="3" fill="none" opacity=".53" stroke-width=".9"/>
+      <circle cx="31" cy="41" r="1.25" stroke="none"/>
+      <circle cx="40" cy="48" r="3" fill="none" opacity=".53" stroke-width=".9"/>
+      <circle cx="40" cy="48" r="1.25" stroke="none"/>
+      <circle cx="40" cy="60" r="3" fill="none" opacity=".53" stroke-width=".9"/>
+      <circle cx="40" cy="60" r="1.25" stroke="none"/>
+      <circle cx="55" cy="96" r="4" fill="none" opacity=".53" stroke-width=".9"/>
+      <circle cx="55" cy="96" r="1.25" stroke="none"/>
+      <circle cx="62" cy="37" r="4" fill="none" opacity=".53" stroke-width=".9"/>
+      <circle cx="62" cy="37" r="1.25" stroke="none"/>
+      <circle cx="64" cy="65" r="4" fill="none" opacity=".53" stroke-width=".9"/>
+      <circle cx="64" cy="65" r="1.25" stroke="none"/>
+      <circle cx="74" cy="77" r="3" fill="none" opacity=".53" stroke-width=".9"/>
+      <circle cx="74" cy="77" r="1.25" stroke="none"/>
+      <circle cx="92" cy="201" r="2" fill="none" opacity=".53" stroke-width=".9"/>
+      <circle cx="92" cy="201" r="1.25" stroke="none"/>
+      <circle cx="100" cy="49" r="4" fill="none" opacity=".53" stroke-width=".9"/>
+      <circle cx="100" cy="49" r="1.25" stroke="none"/>
+    </g>
+    <text x="232" y="105" font-weight="bold" fill="#af451e">B</text>
+    <g id="B-G88-A-01" transform="translate(168.175 111) scale(1.15)" stroke="#af451e" fill="#af451e">
+      <line x1="30" y1="40" x2="40" y2="60" stroke-width="2" stroke-linecap="round"/>
+      <line x1="40" y1="60" x2="55" y2="95" stroke-width="2" stroke-linecap="round"/>
+      <line x1="55" y1="95" x2="92" y2="201" stroke-width="2" stroke-linecap="round"/>
+      <line x1="25" y1="36" x2="40" y2="47" stroke-width="2" stroke-linecap="round"/>
+      <line x1="40" y1="60" x2="63" y2="36" stroke-width="2" stroke-linecap="round"/>
+      <line x1="55" y1="95" x2="82" y2="71" stroke-width="2" stroke-linecap="round"/>
+      <line x1="86" y1="68" x2="104" y2="47" stroke-width="2" stroke-linecap="round"/>
+      <circle cx="25" cy="36" r="2" fill="none" opacity=".53" stroke-width=".9"/>
+      <circle cx="25" cy="36" r="1.25" stroke="none"/>
+      <circle cx="30" cy="40" r="3" fill="none" opacity=".53" stroke-width=".9"/>
+      <circle cx="30" cy="40" r="1.25" stroke="none"/>
+      <circle cx="40" cy="47" r="3" fill="none" opacity=".53" stroke-width=".9"/>
+      <circle cx="40" cy="47" r="1.25" stroke="none"/>
+      <circle cx="40" cy="60" r="2" fill="none" opacity=".53" stroke-width=".9"/>
+      <circle cx="40" cy="60" r="1.25" stroke="none"/>
+      <circle cx="55" cy="95" r="2" fill="none" opacity=".53" stroke-width=".9"/>
+      <circle cx="55" cy="95" r="1.25" stroke="none"/>
+      <circle cx="63" cy="36" r="4" fill="none" opacity=".53" stroke-width=".9"/>
+      <circle cx="63" cy="36" r="1.25" stroke="none"/>
+      <circle cx="82" cy="71" r="3" fill="none" opacity=".53" stroke-width=".9"/>
+      <circle cx="82" cy="71" r="1.25" stroke="none"/>
+      <circle cx="86" cy="68" r="3" fill="none" opacity=".53" stroke-width=".9"/>
+      <circle cx="86" cy="68" r="1.25" stroke="none"/>
+      <circle cx="92" cy="201" r="2" fill="none" opacity=".53" stroke-width=".9"/>
+      <circle cx="92" cy="201" r="1.25" stroke="none"/>
+      <circle cx="104" cy="47" r="4" fill="none" opacity=".53" stroke-width=".9"/>
+      <circle cx="104" cy="47" r="1.25" stroke="none"/>
+    </g>
+    <rect x="331" y="46" width="298" height="338" rx="9" fill="white"/>
+    <text x="480" y="73" font-size="17" font-weight="bold">07  /  Contact and upper bend</text>
+    <text x="408" y="105" font-weight="bold" fill="#065b78">A</text>
+    <g id="A-G88-A-07" transform="translate(360.85 111) scale(1.15)" stroke="#065b78" fill="#065b78">
+      <line x1="12" y1="27" x2="35" y2="115" stroke-width="2" stroke-linecap="round"/>
+      <line x1="70" y1="34" x2="35" y2="115" stroke-width="2" stroke-linecap="round"/>
+      <line x1="35" y1="115" x2="12" y2="196" stroke-width="2" stroke-linecap="round"/>
+      <line x1="35" y1="115" x2="67" y2="199" stroke-width="2" stroke-linecap="round"/>
+      <circle cx="12" cy="27" r="2" fill="none" opacity=".53" stroke-width=".9"/>
+      <circle cx="12" cy="27" r="1.25" stroke="none"/>
+      <circle cx="12" cy="196" r="2" fill="none" opacity=".53" stroke-width=".9"/>
+      <circle cx="12" cy="196" r="1.25" stroke="none"/>
+      <circle cx="35" cy="115" r="5" fill="none" opacity=".53" stroke-width=".9"/>
+      <circle cx="35" cy="115" r="1.25" stroke="none"/>
+      <circle cx="67" cy="199" r="2" fill="none" opacity=".53" stroke-width=".9"/>
+      <circle cx="67" cy="199" r="1.25" stroke="none"/>
+      <circle cx="70" cy="34" r="2" fill="none" opacity=".53" stroke-width=".9"/>
+      <circle cx="70" cy="34" r="1.25" stroke="none"/>
+    </g>
+    <text x="552" y="105" font-weight="bold" fill="#af451e">B</text>
+    <g id="B-G88-A-07" transform="translate(504.85 111) scale(1.15)" stroke="#af451e" fill="#af451e">
+      <line x1="12" y1="26" x2="36" y2="116" stroke-width="2" stroke-linecap="round"/>
+      <line x1="36" y1="116" x2="67" y2="198" stroke-width="2" stroke-linecap="round"/>
+      <line x1="70" y1="34" x2="61" y2="49" stroke-width="2" stroke-linecap="round"/>
+      <line x1="61" y1="49" x2="36" y2="116" stroke-width="2" stroke-linecap="round"/>
+      <line x1="36" y1="116" x2="11" y2="196" stroke-width="2" stroke-linecap="round"/>
+      <circle cx="11" cy="196" r="2" fill="none" opacity=".53" stroke-width=".9"/>
+      <circle cx="11" cy="196" r="1.25" stroke="none"/>
+      <circle cx="12" cy="26" r="2" fill="none" opacity=".53" stroke-width=".9"/>
+      <circle cx="12" cy="26" r="1.25" stroke="none"/>
+      <circle cx="36" cy="116" r="3" fill="none" opacity=".53" stroke-width=".9"/>
+      <circle cx="36" cy="116" r="1.25" stroke="none"/>
+      <circle cx="61" cy="49" r="5" fill="none" opacity=".53" stroke-width=".9"/>
+      <circle cx="61" cy="49" r="1.25" stroke="none"/>
+      <circle cx="67" cy="198" r="2" fill="none" opacity=".53" stroke-width=".9"/>
+      <circle cx="67" cy="198" r="1.25" stroke="none"/>
+      <circle cx="70" cy="34" r="2" fill="none" opacity=".53" stroke-width=".9"/>
+      <circle cx="70" cy="34" r="1.25" stroke="none"/>
+    </g>
+    <rect x="651" y="46" width="298" height="338" rx="9" fill="white"/>
+    <text x="800" y="73" font-size="17" font-weight="bold">11  /  Extent and bend</text>
+    <text x="728" y="105" font-weight="bold" fill="#065b78">A</text>
+    <g id="A-G88-A-11" transform="translate(703.275 111) scale(1.15)" stroke="#065b78" fill="#065b78">
+      <line x1="14" y1="30" x2="21" y2="175" stroke-width="2" stroke-linecap="round"/>
+      <circle cx="14" cy="30" r="6" fill="none" opacity=".53" stroke-width=".9"/>
+      <circle cx="14" cy="30" r="1.25" stroke="none"/>
+      <circle cx="21" cy="175" r="2" fill="none" opacity=".53" stroke-width=".9"/>
+      <circle cx="21" cy="175" r="1.25" stroke="none"/>
+    </g>
+    <text x="872" y="105" font-weight="bold" fill="#af451e">B</text>
+    <g id="B-G88-A-11" transform="translate(847.275 111) scale(1.15)" stroke="#af451e" fill="#af451e">
+      <line x1="14" y1="36" x2="22" y2="129" stroke-width="2" stroke-linecap="round"/>
+      <line x1="22" y1="129" x2="21" y2="175" stroke-width="2" stroke-linecap="round"/>
+      <circle cx="14" cy="36" r="6" fill="none" opacity=".53" stroke-width=".9"/>
+      <circle cx="14" cy="36" r="1.25" stroke="none"/>
+      <circle cx="21" cy="175" r="2" fill="none" opacity=".53" stroke-width=".9"/>
+      <circle cx="21" cy="175" r="1.25" stroke="none"/>
+      <circle cx="22" cy="129" r="8" fill="none" opacity=".53" stroke-width=".9"/>
+      <circle cx="22" cy="129" r="1.25" stroke="none"/>
+    </g>
+    <text x="480" y="411" font-size="15">Same image scale throughout   ·   Dots mark endpoints   ·   Rings show reported uncertainty radii</text>
+  </g>
+</svg>

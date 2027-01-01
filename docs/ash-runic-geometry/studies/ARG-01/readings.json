@@ -1,6 +1,6 @@
 {
   "protocol": "ARG-01-pilot-2",
-  "status": "registered for image-plane study only, awaiting independent readings",
+  "status": "two blind machine submissions locked, reconciliation open, image plane only",
   "source_id": "RUNOR-G88",
   "family_id": "STONE-G88",
   "use": "development",
@@ -69,5 +69,23 @@
       "crop_sha256": "1524aaa0e4a30b46f419bd2129ce22f9dd78ecaa557fde05fa67aa5874d5efd9"
     }
   ],
-  "readings": []
+  "readings": [
+    {
+      "set": "A",
+      "reader_id": "MRA-LVUW-01",
+      "kind": "machine",
+      "received_utc": "2027-01-01T22:18:08.641763+00:00",
+      "locked_sha256": "c52b36c3224261b35a9814d2dd00b4e108cb03e12d8bd490044dae319a26e5e0",
+      "export": "machine.json"
+    },
+    {
+      "set": "B",
+      "reader_id": "MR-B-lvuw-356",
+      "kind": "machine",
+      "received_utc": "2027-01-01T22:18:22.352508+00:00",
+      "locked_sha256": "cb96e8481072d496bca49162f13bdbf27d50cf0177cb17acedfa3f7e7d04c6d0",
+      "export": "machine.json"
+    }
+  ],
+  "machine_export_sha256": "b8d517b518655b1582b870bd57192abf7dabddd2840b7931cfe1aee2f5d6d17e"
 }

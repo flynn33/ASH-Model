@@ -22,6 +22,8 @@ The package includes the plans for roadmap v0.2.0, all 15 JSON ledgers, the ARG-
 
 The [Kylver example](studies/ARG-01/correction.md) demonstrates how to straighten a visible band while retaining its tilt. Correction is a modeling operation. The intended historical construction remains an open question.
 
+The [blind machine readings](studies/ARG-01/machine.md) compare three Kylver marks and test uniform resizing. The [historical comparison](studies/ARG-01/history.md) measures a drawing and a separate museum photograph.
+
 ### Check the mathematics
 
 From the research branch root, run these standard-library checks with Python 3.12.
