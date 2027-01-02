@@ -1,0 +1,1146 @@
+{
+  "joined": {
+    "chain": {
+      "operations": {
+        "connect": {
+          "differences": {
+            "000000011": 16,
+            "100000010": 8,
+            "100000111": 8
+          },
+          "exclusions": {
+            "collinear at tip": 16,
+            "extra contact": 32
+          },
+          "status": {
+            "excluded": 48,
+            "outside": 32
+          }
+        },
+        "reflect": {
+          "differences": {
+            "000000000": 80
+          },
+          "exclusions": {},
+          "status": {
+            "unchanged": 80
+          }
+        },
+        "rotate": {
+          "differences": {
+            "000000000": 80
+          },
+          "exclusions": {},
+          "status": {
+            "unchanged": 80
+          }
+        },
+        "shear": {
+          "differences": {
+            "000000000": 42,
+            "001000001": 10,
+            "010000001": 4,
+            "011000000": 4,
+            "100000001": 6,
+            "101000000": 8,
+            "110000000": 4,
+            "111000001": 2
+          },
+          "exclusions": {},
+          "status": {
+            "outside": 38,
+            "unchanged": 42
+          }
+        },
+        "stretch": {
+          "differences": {
+            "000000000": 32,
+            "001000001": 8,
+            "011000000": 2,
+            "100000001": 16,
+            "101000000": 10,
+            "110000000": 4,
+            "111000001": 8
+          },
+          "exclusions": {},
+          "status": {
+            "outside": 48,
+            "unchanged": 32
+          }
+        },
+        "switch": {
+          "differences": {
+            "000000000": 80
+          },
+          "exclusions": {},
+          "status": {
+            "unchanged": 80
+          }
+        }
+      },
+      "sources": 80,
+      "states": {
+        "plus_contact": {
+          "distinct": 8,
+          "largest": 24,
+          "paired": 588
+        },
+        "plus_count": {
+          "distinct": 8,
+          "largest": 24,
+          "paired": 588
+        },
+        "state": {
+          "distinct": 8,
+          "largest": 24,
+          "paired": 588
+        }
+      }
+    },
+    "cross": {
+      "operations": {
+        "connect": {
+          "differences": {
+            "100000010": 12,
+            "110000011": 8
+          },
+          "exclusions": {
+            "collinear at tip": 10
+          },
+          "status": {
+            "excluded": 10,
+            "outside": 20
+          }
+        },
+        "reflect": {
+          "differences": {
+            "000000000": 5
+          },
+          "exclusions": {},
+          "status": {
+            "unchanged": 5
+          }
+        },
+        "rotate": {
+          "differences": {
+            "000000000": 5
+          },
+          "exclusions": {},
+          "status": {
+            "unchanged": 5
+          }
+        },
+        "shear": {
+          "differences": {
+            "000000000": 4,
+            "001000001": 1
+          },
+          "exclusions": {},
+          "status": {
+            "outside": 1,
+            "unchanged": 4
+          }
+        },
+        "stretch": {
+          "differences": {
+            "000000000": 5
+          },
+          "exclusions": {},
+          "status": {
+            "unchanged": 5
+          }
+        },
+        "switch": {
+          "differences": {
+            "000000000": 5
+          },
+          "exclusions": {},
+          "status": {
+            "unchanged": 5
+          }
+        }
+      },
+      "sources": 5,
+      "states": {
+        "plus_contact": {
+          "distinct": 2,
+          "largest": 4,
+          "paired": 6
+        },
+        "plus_count": {
+          "distinct": 2,
+          "largest": 4,
+          "paired": 6
+        },
+        "state": {
+          "distinct": 2,
+          "largest": 4,
+          "paired": 6
+        }
+      }
+    },
+    "register": {
+      "operations": {
+        "connect": {
+          "differences": {
+            "000000000": 2,
+            "000000011": 2,
+            "001000010": 3,
+            "010000010": 3,
+            "100000001": 2,
+            "100000010": 12,
+            "101000011": 1,
+            "110000000": 2,
+            "110000011": 5
+          },
+          "exclusions": {
+            "collinear at tip": 14,
+            "extra contact": 14
+          },
+          "status": {
+            "excluded": 28,
+            "outside": 30,
+            "unchanged": 2
+          }
+        },
+        "reflect": {
+          "differences": {
+            "000000000": 25
+          },
+          "exclusions": {},
+          "status": {
+            "unchanged": 25
+          }
+        },
+        "rotate": {
+          "differences": {
+            "000000000": 25
+          },
+          "exclusions": {},
+          "status": {
+            "unchanged": 25
+          }
+        },
+        "shear": {
+          "differences": {
+            "000000000": 9,
+            "001000001": 6,
+            "011000000": 7,
+            "111000001": 3
+          },
+          "exclusions": {},
+          "status": {
+            "outside": 16,
+            "unchanged": 9
+          }
+        },
+        "stretch": {
+          "differences": {
+            "000000000": 10,
+            "001000001": 7,
+            "011000000": 2,
+            "101000000": 4,
+            "111000001": 2
+          },
+          "exclusions": {},
+          "status": {
+            "outside": 15,
+            "unchanged": 10
+          }
+        },
+        "switch": {
+          "differences": {
+            "000000000": 24,
+            "000000011": 1
+          },
+          "exclusions": {},
+          "status": {
+            "outside": 1,
+            "unchanged": 24
+          }
+        }
+      },
+      "sources": 25,
+      "states": {
+        "plus_contact": {
+          "distinct": 20,
+          "largest": 2,
+          "paired": 5
+        },
+        "plus_count": {
+          "distinct": 23,
+          "largest": 2,
+          "paired": 2
+        },
+        "state": {
+          "distinct": 19,
+          "largest": 2,
+          "paired": 6
+        }
+      }
+    },
+    "staff": {
+      "operations": {
+        "connect": {
+          "differences": {
+            "000000011": 1,
+            "010000111": 8,
+            "100000010": 26,
+            "100000111": 14,
+            "101000011": 8,
+            "110000011": 12,
+            "110000110": 6
+          },
+          "exclusions": {
+            "collinear at tip": 25,
+            "extra contact": 50
+          },
+          "status": {
+            "excluded": 75,
+            "outside": 75
+          }
+        },
+        "reflect": {
+          "differences": {
+            "000000000": 25
+          },
+          "exclusions": {},
+          "status": {
+            "unchanged": 25
+          }
+        },
+        "rotate": {
+          "differences": {
+            "000000000": 25
+          },
+          "exclusions": {},
+          "status": {
+            "unchanged": 25
+          }
+        },
+        "shear": {
+          "differences": {
+            "000000000": 16,
+            "001000001": 9
+          },
+          "exclusions": {},
+          "status": {
+            "outside": 9,
+            "unchanged": 16
+          }
+        },
+        "stretch": {
+          "differences": {
+            "000000000": 25
+          },
+          "exclusions": {},
+          "status": {
+            "unchanged": 25
+          }
+        },
+        "switch": {
+          "differences": {
+            "000000000": 25
+          },
+          "exclusions": {},
+          "status": {
+            "unchanged": 25
+          }
+        }
+      },
+      "sources": 25,
+      "states": {
+        "plus_contact": {
+          "distinct": 4,
+          "largest": 12,
+          "paired": 100
+        },
+        "plus_count": {
+          "distinct": 4,
+          "largest": 12,
+          "paired": 100
+        },
+        "state": {
+          "distinct": 4,
+          "largest": 12,
+          "paired": 100
+        }
+      }
+    },
+    "synthetic": {
+      "operations": {
+        "connect": {
+          "differences": {
+            "000000011": 17,
+            "001000001": 10,
+            "010000001": 276,
+            "010000100": 4,
+            "010000111": 8,
+            "011000000": 8,
+            "011000101": 2,
+            "100000001": 358,
+            "100000010": 46,
+            "100000100": 2,
+            "100000111": 22,
+            "101000000": 26,
+            "101000011": 8,
+            "101000101": 4,
+            "110000000": 648,
+            "110000011": 20,
+            "110000101": 22,
+            "110000110": 6
+          },
+          "exclusions": {
+            "collinear at tip": 566,
+            "extra contact": 82
+          },
+          "status": {
+            "excluded": 648,
+            "nonzero": 22,
+            "outside": 1465
+          }
+        },
+        "reflect": {
+          "differences": {
+            "000000000": 235
+          },
+          "exclusions": {},
+          "status": {
+            "unchanged": 235
+          }
+        },
+        "rotate": {
+          "differences": {
+            "000000000": 235
+          },
+          "exclusions": {},
+          "status": {
+            "unchanged": 235
+          }
+        },
+        "shear": {
+          "differences": {
+            "000000000": 187,
+            "001000001": 20,
+            "010000001": 4,
+            "011000000": 4,
+            "100000001": 6,
+            "101000000": 8,
+            "110000000": 4,
+            "111000001": 2
+          },
+          "exclusions": {},
+          "status": {
+            "outside": 48,
+            "unchanged": 187
+          }
+        },
+        "stretch": {
+          "differences": {
+            "000000000": 187,
+            "001000001": 8,
+            "011000000": 2,
+            "100000001": 16,
+            "101000000": 10,
+            "110000000": 4,
+            "111000001": 8
+          },
+          "exclusions": {},
+          "status": {
+            "outside": 48,
+            "unchanged": 187
+          }
+        },
+        "switch": {
+          "differences": {
+            "000000000": 235
+          },
+          "exclusions": {},
+          "status": {
+            "unchanged": 235
+          }
+        }
+      },
+      "sources": 235,
+      "states": {
+        "plus_contact": {
+          "distinct": 16,
+          "largest": 64,
+          "paired": 4540
+        },
+        "plus_count": {
+          "distinct": 16,
+          "largest": 64,
+          "paired": 4540
+        },
+        "state": {
+          "distinct": 16,
+          "largest": 64,
+          "paired": 4540
+        }
+      }
+    },
+    "three": {
+      "operations": {
+        "connect": {
+          "differences": {
+            "001000001": 10,
+            "010000001": 276,
+            "010000100": 4,
+            "011000000": 8,
+            "011000101": 2,
+            "100000001": 358,
+            "100000100": 2,
+            "101000000": 26,
+            "101000101": 4,
+            "110000000": 648,
+            "110000101": 22
+          },
+          "exclusions": {
+            "collinear at tip": 515
+          },
+          "status": {
+            "excluded": 515,
+            "nonzero": 22,
+            "outside": 1338
+          }
+        },
+        "reflect": {
+          "differences": {
+            "000000000": 125
+          },
+          "exclusions": {},
+          "status": {
+            "unchanged": 125
+          }
+        },
+        "rotate": {
+          "differences": {
+            "000000000": 125
+          },
+          "exclusions": {},
+          "status": {
+            "unchanged": 125
+          }
+        },
+        "shear": {
+          "differences": {
+            "000000000": 125
+          },
+          "exclusions": {},
+          "status": {
+            "unchanged": 125
+          }
+        },
+        "stretch": {
+          "differences": {
+            "000000000": 125
+          },
+          "exclusions": {},
+          "status": {
+            "unchanged": 125
+          }
+        },
+        "switch": {
+          "differences": {
+            "000000000": 125
+          },
+          "exclusions": {},
+          "status": {
+            "unchanged": 125
+          }
+        }
+      },
+      "sources": 125,
+      "states": {
+        "plus_contact": {
+          "distinct": 2,
+          "largest": 64,
+          "paired": 3846
+        },
+        "plus_count": {
+          "distinct": 2,
+          "largest": 64,
+          "paired": 3846
+        },
+        "state": {
+          "distinct": 2,
+          "largest": 64,
+          "paired": 3846
+        }
+      }
+    }
+  },
+  "through": {
+    "chain": {
+      "operations": {
+        "connect": {
+          "differences": {
+            "000000011": 16,
+            "100000010": 8,
+            "100000111": 8
+          },
+          "exclusions": {
+            "collinear at tip": 16,
+            "extra contact": 32
+          },
+          "status": {
+            "excluded": 48,
+            "outside": 32
+          }
+        },
+        "reflect": {
+          "differences": {
+            "000000000": 80
+          },
+          "exclusions": {},
+          "status": {
+            "unchanged": 80
+          }
+        },
+        "rotate": {
+          "differences": {
+            "000000000": 80
+          },
+          "exclusions": {},
+          "status": {
+            "unchanged": 80
+          }
+        },
+        "shear": {
+          "differences": {
+            "000000000": 42,
+            "001000001": 10,
+            "010000001": 4,
+            "011000000": 4,
+            "100000001": 6,
+            "101000000": 8,
+            "110000000": 4,
+            "111000001": 2
+          },
+          "exclusions": {},
+          "status": {
+            "outside": 38,
+            "unchanged": 42
+          }
+        },
+        "stretch": {
+          "differences": {
+            "000000000": 32,
+            "001000001": 8,
+            "011000000": 2,
+            "100000001": 16,
+            "101000000": 10,
+            "110000000": 4,
+            "111000001": 8
+          },
+          "exclusions": {},
+          "status": {
+            "outside": 48,
+            "unchanged": 32
+          }
+        },
+        "switch": {
+          "differences": {
+            "000000000": 80
+          },
+          "exclusions": {},
+          "status": {
+            "unchanged": 80
+          }
+        }
+      },
+      "sources": 80,
+      "states": {
+        "plus_contact": {
+          "distinct": 8,
+          "largest": 24,
+          "paired": 588
+        },
+        "plus_count": {
+          "distinct": 8,
+          "largest": 24,
+          "paired": 588
+        },
+        "state": {
+          "distinct": 8,
+          "largest": 24,
+          "paired": 588
+        }
+      }
+    },
+    "cross": {
+      "operations": {
+        "connect": {
+          "differences": {
+            "100000001": 12,
+            "110000000": 8
+          },
+          "exclusions": {
+            "collinear at tip": 10
+          },
+          "status": {
+            "excluded": 10,
+            "outside": 20
+          }
+        },
+        "reflect": {
+          "differences": {
+            "000000000": 5
+          },
+          "exclusions": {},
+          "status": {
+            "unchanged": 5
+          }
+        },
+        "rotate": {
+          "differences": {
+            "000000000": 5
+          },
+          "exclusions": {},
+          "status": {
+            "unchanged": 5
+          }
+        },
+        "shear": {
+          "differences": {
+            "000000000": 4,
+            "001000001": 1
+          },
+          "exclusions": {},
+          "status": {
+            "outside": 1,
+            "unchanged": 4
+          }
+        },
+        "stretch": {
+          "differences": {
+            "000000000": 5
+          },
+          "exclusions": {},
+          "status": {
+            "unchanged": 5
+          }
+        },
+        "switch": {
+          "differences": {
+            "000000000": 5
+          },
+          "exclusions": {},
+          "status": {
+            "unchanged": 5
+          }
+        }
+      },
+      "sources": 5,
+      "states": {
+        "plus_contact": {
+          "distinct": 2,
+          "largest": 4,
+          "paired": 6
+        },
+        "plus_count": {
+          "distinct": 2,
+          "largest": 4,
+          "paired": 6
+        },
+        "state": {
+          "distinct": 2,
+          "largest": 4,
+          "paired": 6
+        }
+      }
+    },
+    "register": {
+      "operations": {
+        "connect": {
+          "differences": {
+            "000000000": 2,
+            "000000011": 2,
+            "001000010": 3,
+            "010000010": 3,
+            "100000001": 7,
+            "100000010": 7,
+            "101000011": 1,
+            "110000000": 4,
+            "110000011": 3
+          },
+          "exclusions": {
+            "collinear at tip": 14,
+            "extra contact": 14
+          },
+          "status": {
+            "excluded": 28,
+            "outside": 30,
+            "unchanged": 2
+          }
+        },
+        "reflect": {
+          "differences": {
+            "000000000": 25
+          },
+          "exclusions": {},
+          "status": {
+            "unchanged": 25
+          }
+        },
+        "rotate": {
+          "differences": {
+            "000000000": 25
+          },
+          "exclusions": {},
+          "status": {
+            "unchanged": 25
+          }
+        },
+        "shear": {
+          "differences": {
+            "000000000": 9,
+            "001000001": 6,
+            "011000000": 7,
+            "111000001": 3
+          },
+          "exclusions": {},
+          "status": {
+            "outside": 16,
+            "unchanged": 9
+          }
+        },
+        "stretch": {
+          "differences": {
+            "000000000": 10,
+            "001000001": 7,
+            "011000000": 2,
+            "101000000": 4,
+            "111000001": 2
+          },
+          "exclusions": {},
+          "status": {
+            "outside": 15,
+            "unchanged": 10
+          }
+        },
+        "switch": {
+          "differences": {
+            "000000000": 24,
+            "000000011": 1
+          },
+          "exclusions": {},
+          "status": {
+            "outside": 1,
+            "unchanged": 24
+          }
+        }
+      },
+      "sources": 25,
+      "states": {
+        "plus_contact": {
+          "distinct": 19,
+          "largest": 2,
+          "paired": 6
+        },
+        "plus_count": {
+          "distinct": 22,
+          "largest": 2,
+          "paired": 3
+        },
+        "state": {
+          "distinct": 18,
+          "largest": 2,
+          "paired": 7
+        }
+      }
+    },
+    "staff": {
+      "operations": {
+        "connect": {
+          "differences": {
+            "000000011": 1,
+            "010000111": 8,
+            "100000010": 26,
+            "100000111": 14,
+            "101000011": 8,
+            "110000011": 12,
+            "110000110": 6
+          },
+          "exclusions": {
+            "collinear at tip": 25,
+            "extra contact": 50
+          },
+          "status": {
+            "excluded": 75,
+            "outside": 75
+          }
+        },
+        "reflect": {
+          "differences": {
+            "000000000": 25
+          },
+          "exclusions": {},
+          "status": {
+            "unchanged": 25
+          }
+        },
+        "rotate": {
+          "differences": {
+            "000000000": 25
+          },
+          "exclusions": {},
+          "status": {
+            "unchanged": 25
+          }
+        },
+        "shear": {
+          "differences": {
+            "000000000": 16,
+            "001000001": 9
+          },
+          "exclusions": {},
+          "status": {
+            "outside": 9,
+            "unchanged": 16
+          }
+        },
+        "stretch": {
+          "differences": {
+            "000000000": 25
+          },
+          "exclusions": {},
+          "status": {
+            "unchanged": 25
+          }
+        },
+        "switch": {
+          "differences": {
+            "000000000": 25
+          },
+          "exclusions": {},
+          "status": {
+            "unchanged": 25
+          }
+        }
+      },
+      "sources": 25,
+      "states": {
+        "plus_contact": {
+          "distinct": 4,
+          "largest": 12,
+          "paired": 100
+        },
+        "plus_count": {
+          "distinct": 4,
+          "largest": 12,
+          "paired": 100
+        },
+        "state": {
+          "distinct": 4,
+          "largest": 12,
+          "paired": 100
+        }
+      }
+    },
+    "synthetic": {
+      "operations": {
+        "connect": {
+          "differences": {
+            "000000011": 17,
+            "001000001": 10,
+            "010000001": 276,
+            "010000100": 4,
+            "010000111": 8,
+            "011000000": 8,
+            "011000101": 2,
+            "100000001": 370,
+            "100000010": 34,
+            "100000100": 2,
+            "100000111": 22,
+            "101000000": 26,
+            "101000011": 8,
+            "101000101": 4,
+            "110000000": 656,
+            "110000011": 12,
+            "110000101": 22,
+            "110000110": 6
+          },
+          "exclusions": {
+            "collinear at tip": 566,
+            "extra contact": 82
+          },
+          "status": {
+            "excluded": 648,
+            "nonzero": 22,
+            "outside": 1465
+          }
+        },
+        "reflect": {
+          "differences": {
+            "000000000": 235
+          },
+          "exclusions": {},
+          "status": {
+            "unchanged": 235
+          }
+        },
+        "rotate": {
+          "differences": {
+            "000000000": 235
+          },
+          "exclusions": {},
+          "status": {
+            "unchanged": 235
+          }
+        },
+        "shear": {
+          "differences": {
+            "000000000": 187,
+            "001000001": 20,
+            "010000001": 4,
+            "011000000": 4,
+            "100000001": 6,
+            "101000000": 8,
+            "110000000": 4,
+            "111000001": 2
+          },
+          "exclusions": {},
+          "status": {
+            "outside": 48,
+            "unchanged": 187
+          }
+        },
+        "stretch": {
+          "differences": {
+            "000000000": 187,
+            "001000001": 8,
+            "011000000": 2,
+            "100000001": 16,
+            "101000000": 10,
+            "110000000": 4,
+            "111000001": 8
+          },
+          "exclusions": {},
+          "status": {
+            "outside": 48,
+            "unchanged": 187
+          }
+        },
+        "switch": {
+          "differences": {
+            "000000000": 235
+          },
+          "exclusions": {},
+          "status": {
+            "unchanged": 235
+          }
+        }
+      },
+      "sources": 235,
+      "states": {
+        "plus_contact": {
+          "distinct": 16,
+          "largest": 64,
+          "paired": 4540
+        },
+        "plus_count": {
+          "distinct": 16,
+          "largest": 64,
+          "paired": 4540
+        },
+        "state": {
+          "distinct": 16,
+          "largest": 64,
+          "paired": 4540
+        }
+      }
+    },
+    "three": {
+      "operations": {
+        "connect": {
+          "differences": {
+            "001000001": 10,
+            "010000001": 276,
+            "010000100": 4,
+            "011000000": 8,
+            "011000101": 2,
+            "100000001": 358,
+            "100000100": 2,
+            "101000000": 26,
+            "101000101": 4,
+            "110000000": 648,
+            "110000101": 22
+          },
+          "exclusions": {
+            "collinear at tip": 515
+          },
+          "status": {
+            "excluded": 515,
+            "nonzero": 22,
+            "outside": 1338
+          }
+        },
+        "reflect": {
+          "differences": {
+            "000000000": 125
+          },
+          "exclusions": {},
+          "status": {
+            "unchanged": 125
+          }
+        },
+        "rotate": {
+          "differences": {
+            "000000000": 125
+          },
+          "exclusions": {},
+          "status": {
+            "unchanged": 125
+          }
+        },
+        "shear": {
+          "differences": {
+            "000000000": 125
+          },
+          "exclusions": {},
+          "status": {
+            "unchanged": 125
+          }
+        },
+        "stretch": {
+          "differences": {
+            "000000000": 125
+          },
+          "exclusions": {},
+          "status": {
+            "unchanged": 125
+          }
+        },
+        "switch": {
+          "differences": {
+            "000000000": 125
+          },
+          "exclusions": {},
+          "status": {
+            "unchanged": 125
+          }
+        }
+      },
+      "sources": 125,
+      "states": {
+        "plus_contact": {
+          "distinct": 2,
+          "largest": 64,
+          "paired": 3846
+        },
+        "plus_count": {
+          "distinct": 2,
+          "largest": 64,
+          "paired": 3846
+        },
+        "state": {
+          "distinct": 2,
+          "largest": 64,
+          "paired": 3846
+        }
+      }
+    }
+  }
+}

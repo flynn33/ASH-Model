@@ -1,8 +1,8 @@
 # ARG-26 · What can runic geometry contribute to ASH?
 
-**Open question · 2 January 2027** · [Roadmap](ROADMAP.md) · [Finite mathematics](MATHEMATICS.md) · [Register](register/v1/README.md)
+**Original questions · 2 January 2027** · [Roadmap](ROADMAP.md) · [Finite mathematics](MATHEMATICS.md) · [Register](register/v1/README.md)
 
-**Which operations on a drawing have a consistent meaning in ASH, and when would keeping more of the geometry improve a decision?** The measurements below establish where information is lost. The proposed applications have yet to be tested.
+**Which operations on a drawing have a consistent meaning in ASH, and when would keeping more of the geometry improve a decision?** The measurements below established where information is lost. See the [completed experiments and integration decisions](studies/ARG-26/README.md) for the results of the [frozen protocol](studies/ARG-26/protocol.md).
 
 ## When can geometry represent an ASH operation?
 

@@ -1,0 +1,18 @@
+{
+  "docs/ash-runic-geometry/register/v1/drawings.json": "eafaf96596bb429512ea93fcafdacafdd7be55f78bf1e95897f16ab256318126",
+  "docs/ash-runic-geometry/register/v1/occurrences.csv": "dbf7f55411fa9389cf44df2073fc1e52dbff483c2fb5b194e45e90c4b2a3b2cd",
+  "docs/ash-runic-geometry/studies/ARG-26/protocol.md": "8c3ca9eaec42f91728d965bf2296844a06f7451de485147bc3a5cc895874ee10",
+  "requirements-test.lock": "35718d8ce6093bc12ba44dbf0f7bbf19d6aaf44c9c7b5badafa919c3512ebcf1",
+  "src/ash_model/bits.py": "cdcc9027da11b4dcae5d6bd53dda404d021dee10b01bbf0f86dd9be1c9d481cb",
+  "src/ash_model/branching.py": "7c6378e1a3f03e7d277bca04651eaf3d24b5e4cb15799c106c99a76d2f2c3ef3",
+  "src/ash_model/code.py": "272a91ad1af3e51d6b9fe2545212448cefb404e0818d55c5623441ae636ba992",
+  "src/ash_model/features.py": "47f31bde543768caee3e325edffb60770c2a93428a32479dfbfeeccfda77de30",
+  "src/ash_model/pipeline.py": "8bd106051a922721836df78584ce478c3ecda2072264970b477a104a0fbecc77",
+  "src/ash_model/reconstruction.py": "89dc2de96f75d0ccedc1be7d48c4f558071270650806daaf58ae4c3ed313fc1f",
+  "tools/runic/angles/sectors.py": "ea7396750c3d8b91fe949e6727d69e0d1f3224f44516440ad81a4265b40dd0e0",
+  "tools/runic/geometry/arg21.py": "f1115057b1f59c5f43893a2e238fda3e11703b4858e1800a0e179b289cf2f78f",
+  "tools/runic/geometry/arg24.py": "7efdfff6295d9f61095055dc64d9cfcbe9958eedd2573bd770483b452bb59c2e",
+  "tools/runic/geometry/release.py": "a694d32212e963d7aa7ac2347553e8c070f30b7d5717d10ddcccb67db4e85a88",
+  "tools/runic/junction_order.py": "fe8bf00a0793906030a4865942c0e48e7b1c1993b57ce86225ddf304647e880e",
+  "tools/runic/scale_geometry.py": "5458da8b83c689ba3c4d2e0d15fb622b0e6b472ac762c2786d98c74e28f71252"
+}

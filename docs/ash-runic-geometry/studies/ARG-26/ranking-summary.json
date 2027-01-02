@@ -1,0 +1,1060 @@
+{
+  "train_sources": 25,
+  "train_renders": 100,
+  "prior_scale": 7.6356428e-05,
+  "evaluation": {
+    "mesh": {
+      "sources": 12,
+      "renders": 48,
+      "methods": {
+        "default": {
+          "mean_mse": 0.023020320468,
+          "oracle_gap": 0.00109429511,
+          "covered": 48,
+          "versus": {
+            "default": {
+              "wins": 0,
+              "ties": 12,
+              "losses": 0
+            },
+            "fixed": {
+              "wins": 0,
+              "ties": 0,
+              "losses": 12
+            },
+            "edge": {
+              "wins": 0,
+              "ties": 0,
+              "losses": 12
+            },
+            "geometry": {
+              "wins": 0,
+              "ties": 0,
+              "losses": 12
+            },
+            "mean": {
+              "wins": 0,
+              "ties": 0,
+              "losses": 12
+            }
+          }
+        },
+        "fixed": {
+          "mean_mse": 0.021927269884,
+          "oracle_gap": 1.244525e-06,
+          "covered": 48,
+          "versus": {
+            "default": {
+              "wins": 12,
+              "ties": 0,
+              "losses": 0
+            },
+            "fixed": {
+              "wins": 0,
+              "ties": 12,
+              "losses": 0
+            },
+            "edge": {
+              "wins": 0,
+              "ties": 12,
+              "losses": 0
+            },
+            "geometry": {
+              "wins": 0,
+              "ties": 12,
+              "losses": 0
+            },
+            "mean": {
+              "wins": 0,
+              "ties": 12,
+              "losses": 0
+            }
+          }
+        },
+        "edge": {
+          "mean_mse": 0.021927269884,
+          "oracle_gap": 1.244525e-06,
+          "covered": 48,
+          "versus": {
+            "default": {
+              "wins": 12,
+              "ties": 0,
+              "losses": 0
+            },
+            "fixed": {
+              "wins": 0,
+              "ties": 12,
+              "losses": 0
+            },
+            "edge": {
+              "wins": 0,
+              "ties": 12,
+              "losses": 0
+            },
+            "geometry": {
+              "wins": 0,
+              "ties": 12,
+              "losses": 0
+            },
+            "mean": {
+              "wins": 0,
+              "ties": 12,
+              "losses": 0
+            }
+          }
+        },
+        "geometry": {
+          "mean_mse": 0.021927269884,
+          "oracle_gap": 1.244525e-06,
+          "covered": 48,
+          "versus": {
+            "default": {
+              "wins": 12,
+              "ties": 0,
+              "losses": 0
+            },
+            "fixed": {
+              "wins": 0,
+              "ties": 12,
+              "losses": 0
+            },
+            "edge": {
+              "wins": 0,
+              "ties": 12,
+              "losses": 0
+            },
+            "geometry": {
+              "wins": 0,
+              "ties": 12,
+              "losses": 0
+            },
+            "mean": {
+              "wins": 0,
+              "ties": 12,
+              "losses": 0
+            }
+          }
+        },
+        "weighted": {
+          "mean_mse": 0.021927269884,
+          "oracle_gap": 1.244525e-06,
+          "covered": 48,
+          "versus": {
+            "default": {
+              "wins": 12,
+              "ties": 0,
+              "losses": 0
+            },
+            "fixed": {
+              "wins": 0,
+              "ties": 12,
+              "losses": 0
+            },
+            "edge": {
+              "wins": 0,
+              "ties": 12,
+              "losses": 0
+            },
+            "geometry": {
+              "wins": 0,
+              "ties": 12,
+              "losses": 0
+            },
+            "mean": {
+              "wins": 0,
+              "ties": 12,
+              "losses": 0
+            }
+          }
+        },
+        "mean": {
+          "mean_mse": 0.021927269884,
+          "oracle_gap": 1.244525e-06,
+          "covered": 48,
+          "versus": {
+            "default": {
+              "wins": 12,
+              "ties": 0,
+              "losses": 0
+            },
+            "fixed": {
+              "wins": 0,
+              "ties": 12,
+              "losses": 0
+            },
+            "edge": {
+              "wins": 0,
+              "ties": 12,
+              "losses": 0
+            },
+            "geometry": {
+              "wins": 0,
+              "ties": 12,
+              "losses": 0
+            },
+            "mean": {
+              "wins": 0,
+              "ties": 12,
+              "losses": 0
+            }
+          }
+        },
+        "ordered": {
+          "mean_mse": 0.021927269884,
+          "oracle_gap": 1.244525e-06,
+          "covered": 48,
+          "versus": {
+            "default": {
+              "wins": 12,
+              "ties": 0,
+              "losses": 0
+            },
+            "fixed": {
+              "wins": 0,
+              "ties": 12,
+              "losses": 0
+            },
+            "edge": {
+              "wins": 0,
+              "ties": 12,
+              "losses": 0
+            },
+            "geometry": {
+              "wins": 0,
+              "ties": 12,
+              "losses": 0
+            },
+            "mean": {
+              "wins": 0,
+              "ties": 12,
+              "losses": 0
+            }
+          }
+        },
+        "oracle": {
+          "mean_mse": 0.021926025359,
+          "oracle_gap": 0.0,
+          "covered": 48,
+          "versus": {
+            "default": {
+              "wins": 12,
+              "ties": 0,
+              "losses": 0
+            },
+            "fixed": {
+              "wins": 3,
+              "ties": 9,
+              "losses": 0
+            },
+            "edge": {
+              "wins": 3,
+              "ties": 9,
+              "losses": 0
+            },
+            "geometry": {
+              "wins": 3,
+              "ties": 9,
+              "losses": 0
+            },
+            "mean": {
+              "wins": 3,
+              "ties": 9,
+              "losses": 0
+            }
+          }
+        }
+      }
+    },
+    "stairs": {
+      "sources": 12,
+      "renders": 48,
+      "methods": {
+        "default": {
+          "mean_mse": 0.010715537601,
+          "oracle_gap": 0.000532736066,
+          "covered": 48,
+          "versus": {
+            "default": {
+              "wins": 0,
+              "ties": 12,
+              "losses": 0
+            },
+            "fixed": {
+              "wins": 0,
+              "ties": 0,
+              "losses": 12
+            },
+            "edge": {
+              "wins": 0,
+              "ties": 0,
+              "losses": 12
+            },
+            "geometry": {
+              "wins": 0,
+              "ties": 0,
+              "losses": 12
+            },
+            "mean": {
+              "wins": 0,
+              "ties": 0,
+              "losses": 12
+            }
+          }
+        },
+        "fixed": {
+          "mean_mse": 0.010183463703,
+          "oracle_gap": 6.62168e-07,
+          "covered": 48,
+          "versus": {
+            "default": {
+              "wins": 12,
+              "ties": 0,
+              "losses": 0
+            },
+            "fixed": {
+              "wins": 0,
+              "ties": 12,
+              "losses": 0
+            },
+            "edge": {
+              "wins": 0,
+              "ties": 12,
+              "losses": 0
+            },
+            "geometry": {
+              "wins": 0,
+              "ties": 12,
+              "losses": 0
+            },
+            "mean": {
+              "wins": 0,
+              "ties": 12,
+              "losses": 0
+            }
+          }
+        },
+        "edge": {
+          "mean_mse": 0.010183463703,
+          "oracle_gap": 6.62168e-07,
+          "covered": 48,
+          "versus": {
+            "default": {
+              "wins": 12,
+              "ties": 0,
+              "losses": 0
+            },
+            "fixed": {
+              "wins": 0,
+              "ties": 12,
+              "losses": 0
+            },
+            "edge": {
+              "wins": 0,
+              "ties": 12,
+              "losses": 0
+            },
+            "geometry": {
+              "wins": 0,
+              "ties": 12,
+              "losses": 0
+            },
+            "mean": {
+              "wins": 0,
+              "ties": 12,
+              "losses": 0
+            }
+          }
+        },
+        "geometry": {
+          "mean_mse": 0.010183463703,
+          "oracle_gap": 6.62168e-07,
+          "covered": 48,
+          "versus": {
+            "default": {
+              "wins": 12,
+              "ties": 0,
+              "losses": 0
+            },
+            "fixed": {
+              "wins": 0,
+              "ties": 12,
+              "losses": 0
+            },
+            "edge": {
+              "wins": 0,
+              "ties": 12,
+              "losses": 0
+            },
+            "geometry": {
+              "wins": 0,
+              "ties": 12,
+              "losses": 0
+            },
+            "mean": {
+              "wins": 0,
+              "ties": 12,
+              "losses": 0
+            }
+          }
+        },
+        "weighted": {
+          "mean_mse": 0.010183463703,
+          "oracle_gap": 6.62168e-07,
+          "covered": 48,
+          "versus": {
+            "default": {
+              "wins": 12,
+              "ties": 0,
+              "losses": 0
+            },
+            "fixed": {
+              "wins": 0,
+              "ties": 12,
+              "losses": 0
+            },
+            "edge": {
+              "wins": 0,
+              "ties": 12,
+              "losses": 0
+            },
+            "geometry": {
+              "wins": 0,
+              "ties": 12,
+              "losses": 0
+            },
+            "mean": {
+              "wins": 0,
+              "ties": 12,
+              "losses": 0
+            }
+          }
+        },
+        "mean": {
+          "mean_mse": 0.010183463703,
+          "oracle_gap": 6.62168e-07,
+          "covered": 48,
+          "versus": {
+            "default": {
+              "wins": 12,
+              "ties": 0,
+              "losses": 0
+            },
+            "fixed": {
+              "wins": 0,
+              "ties": 12,
+              "losses": 0
+            },
+            "edge": {
+              "wins": 0,
+              "ties": 12,
+              "losses": 0
+            },
+            "geometry": {
+              "wins": 0,
+              "ties": 12,
+              "losses": 0
+            },
+            "mean": {
+              "wins": 0,
+              "ties": 12,
+              "losses": 0
+            }
+          }
+        },
+        "ordered": {
+          "mean_mse": 0.010183463703,
+          "oracle_gap": 6.62168e-07,
+          "covered": 48,
+          "versus": {
+            "default": {
+              "wins": 12,
+              "ties": 0,
+              "losses": 0
+            },
+            "fixed": {
+              "wins": 0,
+              "ties": 12,
+              "losses": 0
+            },
+            "edge": {
+              "wins": 0,
+              "ties": 12,
+              "losses": 0
+            },
+            "geometry": {
+              "wins": 0,
+              "ties": 12,
+              "losses": 0
+            },
+            "mean": {
+              "wins": 0,
+              "ties": 12,
+              "losses": 0
+            }
+          }
+        },
+        "oracle": {
+          "mean_mse": 0.010182801535,
+          "oracle_gap": 0.0,
+          "covered": 48,
+          "versus": {
+            "default": {
+              "wins": 12,
+              "ties": 0,
+              "losses": 0
+            },
+            "fixed": {
+              "wins": 2,
+              "ties": 10,
+              "losses": 0
+            },
+            "edge": {
+              "wins": 2,
+              "ties": 10,
+              "losses": 0
+            },
+            "geometry": {
+              "wins": 2,
+              "ties": 10,
+              "losses": 0
+            },
+            "mean": {
+              "wins": 2,
+              "ties": 10,
+              "losses": 0
+            }
+          }
+        }
+      }
+    },
+    "tree": {
+      "sources": 12,
+      "renders": 48,
+      "methods": {
+        "default": {
+          "mean_mse": 0.014156323892,
+          "oracle_gap": 0.000820510621,
+          "covered": 48,
+          "versus": {
+            "default": {
+              "wins": 0,
+              "ties": 12,
+              "losses": 0
+            },
+            "fixed": {
+              "wins": 0,
+              "ties": 0,
+              "losses": 12
+            },
+            "edge": {
+              "wins": 0,
+              "ties": 0,
+              "losses": 12
+            },
+            "geometry": {
+              "wins": 0,
+              "ties": 0,
+              "losses": 12
+            },
+            "mean": {
+              "wins": 0,
+              "ties": 0,
+              "losses": 12
+            }
+          }
+        },
+        "fixed": {
+          "mean_mse": 0.013335813271,
+          "oracle_gap": 0.0,
+          "covered": 48,
+          "versus": {
+            "default": {
+              "wins": 12,
+              "ties": 0,
+              "losses": 0
+            },
+            "fixed": {
+              "wins": 0,
+              "ties": 12,
+              "losses": 0
+            },
+            "edge": {
+              "wins": 0,
+              "ties": 12,
+              "losses": 0
+            },
+            "geometry": {
+              "wins": 0,
+              "ties": 12,
+              "losses": 0
+            },
+            "mean": {
+              "wins": 0,
+              "ties": 12,
+              "losses": 0
+            }
+          }
+        },
+        "edge": {
+          "mean_mse": 0.013335813271,
+          "oracle_gap": 0.0,
+          "covered": 48,
+          "versus": {
+            "default": {
+              "wins": 12,
+              "ties": 0,
+              "losses": 0
+            },
+            "fixed": {
+              "wins": 0,
+              "ties": 12,
+              "losses": 0
+            },
+            "edge": {
+              "wins": 0,
+              "ties": 12,
+              "losses": 0
+            },
+            "geometry": {
+              "wins": 0,
+              "ties": 12,
+              "losses": 0
+            },
+            "mean": {
+              "wins": 0,
+              "ties": 12,
+              "losses": 0
+            }
+          }
+        },
+        "geometry": {
+          "mean_mse": 0.013335813271,
+          "oracle_gap": 0.0,
+          "covered": 48,
+          "versus": {
+            "default": {
+              "wins": 12,
+              "ties": 0,
+              "losses": 0
+            },
+            "fixed": {
+              "wins": 0,
+              "ties": 12,
+              "losses": 0
+            },
+            "edge": {
+              "wins": 0,
+              "ties": 12,
+              "losses": 0
+            },
+            "geometry": {
+              "wins": 0,
+              "ties": 12,
+              "losses": 0
+            },
+            "mean": {
+              "wins": 0,
+              "ties": 12,
+              "losses": 0
+            }
+          }
+        },
+        "weighted": {
+          "mean_mse": 0.013335813271,
+          "oracle_gap": 0.0,
+          "covered": 48,
+          "versus": {
+            "default": {
+              "wins": 12,
+              "ties": 0,
+              "losses": 0
+            },
+            "fixed": {
+              "wins": 0,
+              "ties": 12,
+              "losses": 0
+            },
+            "edge": {
+              "wins": 0,
+              "ties": 12,
+              "losses": 0
+            },
+            "geometry": {
+              "wins": 0,
+              "ties": 12,
+              "losses": 0
+            },
+            "mean": {
+              "wins": 0,
+              "ties": 12,
+              "losses": 0
+            }
+          }
+        },
+        "mean": {
+          "mean_mse": 0.013335813271,
+          "oracle_gap": 0.0,
+          "covered": 48,
+          "versus": {
+            "default": {
+              "wins": 12,
+              "ties": 0,
+              "losses": 0
+            },
+            "fixed": {
+              "wins": 0,
+              "ties": 12,
+              "losses": 0
+            },
+            "edge": {
+              "wins": 0,
+              "ties": 12,
+              "losses": 0
+            },
+            "geometry": {
+              "wins": 0,
+              "ties": 12,
+              "losses": 0
+            },
+            "mean": {
+              "wins": 0,
+              "ties": 12,
+              "losses": 0
+            }
+          }
+        },
+        "ordered": {
+          "mean_mse": 0.013335813271,
+          "oracle_gap": 0.0,
+          "covered": 48,
+          "versus": {
+            "default": {
+              "wins": 12,
+              "ties": 0,
+              "losses": 0
+            },
+            "fixed": {
+              "wins": 0,
+              "ties": 12,
+              "losses": 0
+            },
+            "edge": {
+              "wins": 0,
+              "ties": 12,
+              "losses": 0
+            },
+            "geometry": {
+              "wins": 0,
+              "ties": 12,
+              "losses": 0
+            },
+            "mean": {
+              "wins": 0,
+              "ties": 12,
+              "losses": 0
+            }
+          }
+        },
+        "oracle": {
+          "mean_mse": 0.013335813271,
+          "oracle_gap": 0.0,
+          "covered": 48,
+          "versus": {
+            "default": {
+              "wins": 12,
+              "ties": 0,
+              "losses": 0
+            },
+            "fixed": {
+              "wins": 0,
+              "ties": 12,
+              "losses": 0
+            },
+            "edge": {
+              "wins": 0,
+              "ties": 12,
+              "losses": 0
+            },
+            "geometry": {
+              "wins": 0,
+              "ties": 12,
+              "losses": 0
+            },
+            "mean": {
+              "wins": 0,
+              "ties": 12,
+              "losses": 0
+            }
+          }
+        }
+      }
+    },
+    "all": {
+      "sources": 36,
+      "renders": 144,
+      "methods": {
+        "default": {
+          "mean_mse": 0.015964060654,
+          "oracle_gap": 0.000815847265,
+          "covered": 144,
+          "versus": {
+            "default": {
+              "wins": 0,
+              "ties": 36,
+              "losses": 0
+            },
+            "fixed": {
+              "wins": 0,
+              "ties": 0,
+              "losses": 36
+            },
+            "edge": {
+              "wins": 0,
+              "ties": 0,
+              "losses": 36
+            },
+            "geometry": {
+              "wins": 0,
+              "ties": 0,
+              "losses": 36
+            },
+            "mean": {
+              "wins": 0,
+              "ties": 0,
+              "losses": 36
+            }
+          }
+        },
+        "fixed": {
+          "mean_mse": 0.015148848953,
+          "oracle_gap": 6.35564e-07,
+          "covered": 144,
+          "versus": {
+            "default": {
+              "wins": 36,
+              "ties": 0,
+              "losses": 0
+            },
+            "fixed": {
+              "wins": 0,
+              "ties": 36,
+              "losses": 0
+            },
+            "edge": {
+              "wins": 0,
+              "ties": 36,
+              "losses": 0
+            },
+            "geometry": {
+              "wins": 0,
+              "ties": 36,
+              "losses": 0
+            },
+            "mean": {
+              "wins": 0,
+              "ties": 36,
+              "losses": 0
+            }
+          }
+        },
+        "edge": {
+          "mean_mse": 0.015148848953,
+          "oracle_gap": 6.35564e-07,
+          "covered": 144,
+          "versus": {
+            "default": {
+              "wins": 36,
+              "ties": 0,
+              "losses": 0
+            },
+            "fixed": {
+              "wins": 0,
+              "ties": 36,
+              "losses": 0
+            },
+            "edge": {
+              "wins": 0,
+              "ties": 36,
+              "losses": 0
+            },
+            "geometry": {
+              "wins": 0,
+              "ties": 36,
+              "losses": 0
+            },
+            "mean": {
+              "wins": 0,
+              "ties": 36,
+              "losses": 0
+            }
+          }
+        },
+        "geometry": {
+          "mean_mse": 0.015148848953,
+          "oracle_gap": 6.35564e-07,
+          "covered": 144,
+          "versus": {
+            "default": {
+              "wins": 36,
+              "ties": 0,
+              "losses": 0
+            },
+            "fixed": {
+              "wins": 0,
+              "ties": 36,
+              "losses": 0
+            },
+            "edge": {
+              "wins": 0,
+              "ties": 36,
+              "losses": 0
+            },
+            "geometry": {
+              "wins": 0,
+              "ties": 36,
+              "losses": 0
+            },
+            "mean": {
+              "wins": 0,
+              "ties": 36,
+              "losses": 0
+            }
+          }
+        },
+        "weighted": {
+          "mean_mse": 0.015148848953,
+          "oracle_gap": 6.35564e-07,
+          "covered": 144,
+          "versus": {
+            "default": {
+              "wins": 36,
+              "ties": 0,
+              "losses": 0
+            },
+            "fixed": {
+              "wins": 0,
+              "ties": 36,
+              "losses": 0
+            },
+            "edge": {
+              "wins": 0,
+              "ties": 36,
+              "losses": 0
+            },
+            "geometry": {
+              "wins": 0,
+              "ties": 36,
+              "losses": 0
+            },
+            "mean": {
+              "wins": 0,
+              "ties": 36,
+              "losses": 0
+            }
+          }
+        },
+        "mean": {
+          "mean_mse": 0.015148848953,
+          "oracle_gap": 6.35564e-07,
+          "covered": 144,
+          "versus": {
+            "default": {
+              "wins": 36,
+              "ties": 0,
+              "losses": 0
+            },
+            "fixed": {
+              "wins": 0,
+              "ties": 36,
+              "losses": 0
+            },
+            "edge": {
+              "wins": 0,
+              "ties": 36,
+              "losses": 0
+            },
+            "geometry": {
+              "wins": 0,
+              "ties": 36,
+              "losses": 0
+            },
+            "mean": {
+              "wins": 0,
+              "ties": 36,
+              "losses": 0
+            }
+          }
+        },
+        "ordered": {
+          "mean_mse": 0.015148848953,
+          "oracle_gap": 6.35564e-07,
+          "covered": 144,
+          "versus": {
+            "default": {
+              "wins": 36,
+              "ties": 0,
+              "losses": 0
+            },
+            "fixed": {
+              "wins": 0,
+              "ties": 36,
+              "losses": 0
+            },
+            "edge": {
+              "wins": 0,
+              "ties": 36,
+              "losses": 0
+            },
+            "geometry": {
+              "wins": 0,
+              "ties": 36,
+              "losses": 0
+            },
+            "mean": {
+              "wins": 0,
+              "ties": 36,
+              "losses": 0
+            }
+          }
+        },
+        "oracle": {
+          "mean_mse": 0.015148213389,
+          "oracle_gap": 0.0,
+          "covered": 144,
+          "versus": {
+            "default": {
+              "wins": 36,
+              "ties": 0,
+              "losses": 0
+            },
+            "fixed": {
+              "wins": 5,
+              "ties": 31,
+              "losses": 0
+            },
+            "edge": {
+              "wins": 5,
+              "ties": 31,
+              "losses": 0
+            },
+            "geometry": {
+              "wins": 5,
+              "ties": 31,
+              "losses": 0
+            },
+            "mean": {
+              "wins": 5,
+              "ties": 31,
+              "losses": 0
+            }
+          }
+        }
+      }
+    }
+  },
+  "distinct_image_counts": [
+    12
+  ],
+  "ordered_scores_changed": 70,
+  "geometry_scores_changed": 144
+}

@@ -1,0 +1,59 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1040" height="554" viewBox="0 0 1040 554" role="img"><title>Same features, different roles, and the effect of contact order on retrieval</title><rect width="1040" height="554" fill="#f7f9f7" rx="14"/>
+<text x="34" y="40" text-anchor="start" fill="#006a68" font-family="DejaVu Sans, sans-serif" font-size="16" font-weight="700">01    /    THE SAME STATE CAN DESCRIBE DIFFERENT CONTACTS</text>
+<path d="M 97 83 L 97 217.4" fill="none" stroke="#192c3e" stroke-width="4" stroke-linecap="round"/>
+<path d="M 97 121.4 L 135.4 83" fill="none" stroke="#192c3e" stroke-width="4" stroke-linecap="round"/>
+<path d="M 97 157.4 L 169 85.4" fill="none" stroke="#192c3e" stroke-width="4" stroke-linecap="round"/>
+<path d="M 97 121.4 L 97 157.4" fill="none" stroke="#b74422" stroke-width="6" stroke-linecap="round"/>
+<text x="220" y="107" text-anchor="start" fill="#192c3e" font-family="DejaVu Sans, sans-serif" font-size="24" font-weight="700">Fehu</text>
+<text x="220" y="141" text-anchor="start" fill="#455869" font-family="DejaVu Sans Mono, monospace" font-size="21" font-weight="400">000100100</text>
+<text x="220" y="176" text-anchor="start" fill="#006a68" font-family="DejaVu Sans, sans-serif" font-size="19" font-weight="700">Contact bit  1</text>
+<text x="220" y="209" text-anchor="start" fill="#455869" font-family="DejaVu Sans, sans-serif" font-size="17" font-weight="400">Continues at both ends</text>
+<path d="M 585 83 L 585 217.4" fill="none" stroke="#192c3e" stroke-width="4" stroke-linecap="round"/>
+<path d="M 647.4 83 L 647.4 217.4" fill="none" stroke="#192c3e" stroke-width="4" stroke-linecap="round"/>
+<path d="M 585 117.8 L 647.4 180.2" fill="none" stroke="#192c3e" stroke-width="4" stroke-linecap="round"/>
+<path d="M 585 117.8 L 647.4 180.2" fill="none" stroke="#b74422" stroke-width="6" stroke-linecap="round"/>
+<text x="708" y="107" text-anchor="start" fill="#192c3e" font-family="DejaVu Sans, sans-serif" font-size="24" font-weight="700">Hagalaz</text>
+<text x="708" y="141" text-anchor="start" fill="#455869" font-family="DejaVu Sans Mono, monospace" font-size="21" font-weight="400">000100100</text>
+<text x="708" y="176" text-anchor="start" fill="#006a68" font-family="DejaVu Sans, sans-serif" font-size="19" font-weight="700">Contact bit  0</text>
+<text x="708" y="209" text-anchor="start" fill="#455869" font-family="DejaVu Sans, sans-serif" font-size="17" font-weight="400">Stops at both ends</text>
+<path d="M 34 250 L 1006 250" fill="none" stroke="#d3dfde" stroke-width="1.5" stroke-linecap="round"/>
+<text x="34" y="288" text-anchor="start" fill="#006a68" font-family="DejaVu Sans, sans-serif" font-size="16" font-weight="700">02    /    RETRIEVAL BY ORDERED CONTACTS</text>
+<text x="34" y="324" text-anchor="start" fill="#192c3e" font-family="DejaVu Sans, sans-serif" font-size="21" font-weight="600">Both stored records answer the same query, despite different tooth angles.</text>
+<text x="195" y="367" text-anchor="middle" fill="#455869" font-family="DejaVu Sans, sans-serif" font-size="19" font-weight="700">Stored A</text>
+<path d="M 63 423 L 327 423" fill="none" stroke="#192c3e" stroke-width="4" stroke-linecap="round"/>
+<path d="M 107 423 L 107 401" fill="none" stroke="#192c3e" stroke-width="4" stroke-linecap="round"/>
+<path d="M 151 423 L 151 401" fill="none" stroke="#192c3e" stroke-width="4" stroke-linecap="round"/>
+<path d="M 195 445 L 195 401" fill="none" stroke="#192c3e" stroke-width="4" stroke-linecap="round"/>
+<path d="M 239 423 L 239 401" fill="none" stroke="#192c3e" stroke-width="4" stroke-linecap="round"/>
+<path d="M 283 445 L 283 401" fill="none" stroke="#192c3e" stroke-width="4" stroke-linecap="round"/>
+<text x="107" y="478" text-anchor="middle" fill="#192c3e" font-family="DejaVu Sans Mono, monospace" font-size="18" font-weight="700">T</text>
+<text x="151" y="478" text-anchor="middle" fill="#192c3e" font-family="DejaVu Sans Mono, monospace" font-size="18" font-weight="700">T</text>
+<text x="195" y="478" text-anchor="middle" fill="#192c3e" font-family="DejaVu Sans Mono, monospace" font-size="18" font-weight="700">X</text>
+<text x="239" y="478" text-anchor="middle" fill="#192c3e" font-family="DejaVu Sans Mono, monospace" font-size="18" font-weight="700">T</text>
+<text x="283" y="478" text-anchor="middle" fill="#192c3e" font-family="DejaVu Sans Mono, monospace" font-size="18" font-weight="700">X</text>
+<text x="519" y="367" text-anchor="middle" fill="#455869" font-family="DejaVu Sans, sans-serif" font-size="19" font-weight="700">Stored B</text>
+<path d="M 387 423 L 651 423" fill="none" stroke="#192c3e" stroke-width="4" stroke-linecap="round"/>
+<path d="M 431 423 L 442 401" fill="none" stroke="#192c3e" stroke-width="4" stroke-linecap="round"/>
+<path d="M 475 423 L 486 401" fill="none" stroke="#192c3e" stroke-width="4" stroke-linecap="round"/>
+<path d="M 508 445 L 530 401" fill="none" stroke="#192c3e" stroke-width="4" stroke-linecap="round"/>
+<path d="M 563 423 L 574 401" fill="none" stroke="#192c3e" stroke-width="4" stroke-linecap="round"/>
+<path d="M 596 445 L 618 401" fill="none" stroke="#192c3e" stroke-width="4" stroke-linecap="round"/>
+<text x="431" y="478" text-anchor="middle" fill="#192c3e" font-family="DejaVu Sans Mono, monospace" font-size="18" font-weight="700">T</text>
+<text x="475" y="478" text-anchor="middle" fill="#192c3e" font-family="DejaVu Sans Mono, monospace" font-size="18" font-weight="700">T</text>
+<text x="519" y="478" text-anchor="middle" fill="#192c3e" font-family="DejaVu Sans Mono, monospace" font-size="18" font-weight="700">X</text>
+<text x="563" y="478" text-anchor="middle" fill="#192c3e" font-family="DejaVu Sans Mono, monospace" font-size="18" font-weight="700">T</text>
+<text x="607" y="478" text-anchor="middle" fill="#192c3e" font-family="DejaVu Sans Mono, monospace" font-size="18" font-weight="700">X</text>
+<text x="843" y="367" text-anchor="middle" fill="#455869" font-family="DejaVu Sans, sans-serif" font-size="19" font-weight="700">Reversed query</text>
+<path d="M 711 423 L 975 423" fill="none" stroke="#006a68" stroke-width="4" stroke-linecap="round"/>
+<path d="M 766 445 L 744 401" fill="none" stroke="#006a68" stroke-width="4" stroke-linecap="round"/>
+<path d="M 799 423 L 799 401" fill="none" stroke="#006a68" stroke-width="4" stroke-linecap="round"/>
+<path d="M 854 445 L 832 401" fill="none" stroke="#006a68" stroke-width="4" stroke-linecap="round"/>
+<path d="M 887 423 L 887 401" fill="none" stroke="#006a68" stroke-width="4" stroke-linecap="round"/>
+<path d="M 931 423 L 920 401" fill="none" stroke="#006a68" stroke-width="4" stroke-linecap="round"/>
+<text x="755" y="478" text-anchor="middle" fill="#192c3e" font-family="DejaVu Sans Mono, monospace" font-size="18" font-weight="700">X</text>
+<text x="799" y="478" text-anchor="middle" fill="#192c3e" font-family="DejaVu Sans Mono, monospace" font-size="18" font-weight="700">T</text>
+<text x="843" y="478" text-anchor="middle" fill="#192c3e" font-family="DejaVu Sans Mono, monospace" font-size="18" font-weight="700">X</text>
+<text x="887" y="478" text-anchor="middle" fill="#192c3e" font-family="DejaVu Sans Mono, monospace" font-size="18" font-weight="700">T</text>
+<text x="931" y="478" text-anchor="middle" fill="#192c3e" font-family="DejaVu Sans Mono, monospace" font-size="18" font-weight="700">T</text>
+<text x="520" y="529" text-anchor="middle" fill="#455869" font-family="DejaVu Sans, sans-serif" font-size="18" font-weight="400">The verifier accepts either direction along the spine. T stops and X crosses.</text>
+</svg>

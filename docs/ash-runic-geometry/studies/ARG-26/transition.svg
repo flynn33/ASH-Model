@@ -1,0 +1,68 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1040" height="626" viewBox="0 0 1040 626" role="img"><title>F118 and an engineered ASH instruction using the same codeword</title><rect width="1040" height="626" fill="#f7f9f7" rx="14"/>
+<text x="34" y="41" text-anchor="start" fill="#006a68" font-family="DejaVu Sans, sans-serif" font-size="16" font-weight="700">01    /    ONE CONNECTOR ON THREE SEPARATE LINES</text>
+<text x="34" y="77" text-anchor="start" fill="#192c3e" font-family="DejaVu Sans, sans-serif" font-size="22" font-weight="600">The new line creates an acute bend, an obtuse bend and a parallel pair.</text>
+<path d="M 150 155 L 170 115" fill="none" stroke="#192c3e" stroke-width="4" stroke-linecap="round"/>
+<path d="M 270 155 L 290 135" fill="none" stroke="#192c3e" stroke-width="4" stroke-linecap="round"/>
+<path d="M 210 255 L 230 255" fill="none" stroke="#192c3e" stroke-width="4" stroke-linecap="round"/>
+<text x="220" y="301" text-anchor="middle" fill="#192c3e" font-family="DejaVu Sans Mono, monospace" font-size="23" font-weight="600">000000000</text>
+<path d="M 750 155 L 770 115" fill="none" stroke="#192c3e" stroke-width="4" stroke-linecap="round"/>
+<path d="M 870 155 L 890 135" fill="none" stroke="#192c3e" stroke-width="4" stroke-linecap="round"/>
+<path d="M 810 255 L 830 255" fill="none" stroke="#192c3e" stroke-width="4" stroke-linecap="round"/>
+<path d="M 750 155 L 870 155" fill="none" stroke="#b74422" stroke-width="5" stroke-linecap="round"/>
+<text x="820" y="301" text-anchor="middle" fill="#192c3e" font-family="DejaVu Sans Mono, monospace" font-size="23" font-weight="600">110000101</text>
+<text x="520" y="171" text-anchor="middle" fill="#b74422" font-family="DejaVu Sans, sans-serif" font-size="21" font-weight="700">Add one line</text>
+<text x="520" y="200" text-anchor="middle" fill="#455869" font-family="DejaVu Sans Mono, monospace" font-size="16" font-weight="400">F118</text>
+<path d="M 439 230 L 594 230" fill="none" stroke="#b74422" stroke-width="3" stroke-linecap="round"/>
+<path d="M 584 220 L 596 230" fill="none" stroke="#b74422" stroke-width="3" stroke-linecap="round"/>
+<path d="M 584 240 L 596 230" fill="none" stroke="#b74422" stroke-width="3" stroke-linecap="round"/>
+<path d="M 34 330 L 1006 330" fill="none" stroke="#d3dfde" stroke-width="1.5" stroke-linecap="round"/>
+<text x="34" y="368" text-anchor="start" fill="#006a68" font-family="DejaVu Sans, sans-serif" font-size="16" font-weight="700">02    /    A DESIGNED NOTATION FOR THE SAME STATE CHANGE</text>
+<text x="34" y="404" text-anchor="start" fill="#192c3e" font-family="DejaVu Sans, sans-serif" font-size="22" font-weight="600">Message 1011 changes contacts 1, 2, 7 and 9.</text>
+<path d="M 55 489 L 385 489" fill="none" stroke="#192c3e" stroke-width="4" stroke-linecap="round"/>
+<path d="M 85 459 L 85 489" fill="none" stroke="#192c3e" stroke-width="4" stroke-linecap="round"/>
+<path d="M 115 459 L 115 489" fill="none" stroke="#192c3e" stroke-width="4" stroke-linecap="round"/>
+<path d="M 145 459 L 145 489" fill="none" stroke="#192c3e" stroke-width="4" stroke-linecap="round"/>
+<path d="M 175 459 L 175 489" fill="none" stroke="#192c3e" stroke-width="4" stroke-linecap="round"/>
+<path d="M 205 459 L 205 489" fill="none" stroke="#192c3e" stroke-width="4" stroke-linecap="round"/>
+<path d="M 235 459 L 235 489" fill="none" stroke="#192c3e" stroke-width="4" stroke-linecap="round"/>
+<path d="M 265 459 L 265 489" fill="none" stroke="#192c3e" stroke-width="4" stroke-linecap="round"/>
+<path d="M 295 459 L 295 489" fill="none" stroke="#192c3e" stroke-width="4" stroke-linecap="round"/>
+<path d="M 325 459 L 325 489" fill="none" stroke="#192c3e" stroke-width="4" stroke-linecap="round"/>
+<text x="85" y="551" text-anchor="middle" fill="#192c3e" font-family="DejaVu Sans Mono, monospace" font-size="20" font-weight="700">0</text>
+<text x="115" y="551" text-anchor="middle" fill="#192c3e" font-family="DejaVu Sans Mono, monospace" font-size="20" font-weight="700">0</text>
+<text x="145" y="551" text-anchor="middle" fill="#192c3e" font-family="DejaVu Sans Mono, monospace" font-size="20" font-weight="700">0</text>
+<text x="175" y="551" text-anchor="middle" fill="#192c3e" font-family="DejaVu Sans Mono, monospace" font-size="20" font-weight="700">0</text>
+<text x="205" y="551" text-anchor="middle" fill="#192c3e" font-family="DejaVu Sans Mono, monospace" font-size="20" font-weight="700">0</text>
+<text x="235" y="551" text-anchor="middle" fill="#192c3e" font-family="DejaVu Sans Mono, monospace" font-size="20" font-weight="700">0</text>
+<text x="265" y="551" text-anchor="middle" fill="#192c3e" font-family="DejaVu Sans Mono, monospace" font-size="20" font-weight="700">0</text>
+<text x="295" y="551" text-anchor="middle" fill="#192c3e" font-family="DejaVu Sans Mono, monospace" font-size="20" font-weight="700">0</text>
+<text x="325" y="551" text-anchor="middle" fill="#192c3e" font-family="DejaVu Sans Mono, monospace" font-size="20" font-weight="700">0</text>
+<path d="M 655 489 L 985 489" fill="none" stroke="#192c3e" stroke-width="4" stroke-linecap="round"/>
+<path d="M 685 459 L 685 519" fill="none" stroke="#192c3e" stroke-width="4" stroke-linecap="round"/>
+<path d="M 715 459 L 715 519" fill="none" stroke="#192c3e" stroke-width="4" stroke-linecap="round"/>
+<path d="M 745 459 L 745 489" fill="none" stroke="#192c3e" stroke-width="4" stroke-linecap="round"/>
+<path d="M 775 459 L 775 489" fill="none" stroke="#192c3e" stroke-width="4" stroke-linecap="round"/>
+<path d="M 805 459 L 805 489" fill="none" stroke="#192c3e" stroke-width="4" stroke-linecap="round"/>
+<path d="M 835 459 L 835 489" fill="none" stroke="#192c3e" stroke-width="4" stroke-linecap="round"/>
+<path d="M 865 459 L 865 519" fill="none" stroke="#192c3e" stroke-width="4" stroke-linecap="round"/>
+<path d="M 895 459 L 895 489" fill="none" stroke="#192c3e" stroke-width="4" stroke-linecap="round"/>
+<path d="M 925 459 L 925 519" fill="none" stroke="#192c3e" stroke-width="4" stroke-linecap="round"/>
+<path d="M 685 489 L 685 519" fill="none" stroke="#b74422" stroke-width="5" stroke-linecap="round"/>
+<text x="685" y="551" text-anchor="middle" fill="#b74422" font-family="DejaVu Sans Mono, monospace" font-size="20" font-weight="700">1</text>
+<path d="M 715 489 L 715 519" fill="none" stroke="#b74422" stroke-width="5" stroke-linecap="round"/>
+<text x="715" y="551" text-anchor="middle" fill="#b74422" font-family="DejaVu Sans Mono, monospace" font-size="20" font-weight="700">1</text>
+<text x="745" y="551" text-anchor="middle" fill="#192c3e" font-family="DejaVu Sans Mono, monospace" font-size="20" font-weight="700">0</text>
+<text x="775" y="551" text-anchor="middle" fill="#192c3e" font-family="DejaVu Sans Mono, monospace" font-size="20" font-weight="700">0</text>
+<text x="805" y="551" text-anchor="middle" fill="#192c3e" font-family="DejaVu Sans Mono, monospace" font-size="20" font-weight="700">0</text>
+<text x="835" y="551" text-anchor="middle" fill="#192c3e" font-family="DejaVu Sans Mono, monospace" font-size="20" font-weight="700">0</text>
+<path d="M 865 489 L 865 519" fill="none" stroke="#b74422" stroke-width="5" stroke-linecap="round"/>
+<text x="865" y="551" text-anchor="middle" fill="#b74422" font-family="DejaVu Sans Mono, monospace" font-size="20" font-weight="700">1</text>
+<text x="895" y="551" text-anchor="middle" fill="#192c3e" font-family="DejaVu Sans Mono, monospace" font-size="20" font-weight="700">0</text>
+<path d="M 925 489 L 925 519" fill="none" stroke="#b74422" stroke-width="5" stroke-linecap="round"/>
+<text x="925" y="551" text-anchor="middle" fill="#b74422" font-family="DejaVu Sans Mono, monospace" font-size="20" font-weight="700">1</text>
+<text x="520" y="480" text-anchor="middle" fill="#b74422" font-family="DejaVu Sans Mono, monospace" font-size="24" font-weight="700">1011</text>
+<path d="M 454 500 L 584 500" fill="none" stroke="#b74422" stroke-width="3" stroke-linecap="round"/>
+<path d="M 574 490 L 586 500" fill="none" stroke="#b74422" stroke-width="3" stroke-linecap="round"/>
+<path d="M 574 510 L 586 500" fill="none" stroke="#b74422" stroke-width="3" stroke-linecap="round"/>
+<text x="520" y="600" text-anchor="middle" fill="#455869" font-family="DejaVu Sans, sans-serif" font-size="19" font-weight="400">Read from the shorter margin. A tooth that stops is 0. A tooth that crosses is 1.</text>
+</svg>

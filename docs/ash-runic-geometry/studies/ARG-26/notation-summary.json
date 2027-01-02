@@ -1,0 +1,45 @@
+{
+  "raw_words": 512,
+  "transformed_words": 512,
+  "admissible": 256,
+  "translations": 4096,
+  "compositions": 65536,
+  "rejected": {
+    "missing": "expected a spine and nine nonempty teeth",
+    "extra": "expected a spine and nine nonempty teeth",
+    "duplicate": "skew tooth or duplicate station",
+    "zero length": "expected a spine and nine nonempty teeth",
+    "equal margins": "invalid station spacing or end margins",
+    "skew": "skew tooth or duplicate station",
+    "short gap": "unsupported tooth length or placement",
+    "unequal arms": "unsupported tooth length or placement",
+    "inconsistent side": "one-sided teeth must share a side"
+  },
+  "anchors": 16,
+  "recovery_by_flips": {
+    "0": {
+      "cases": 256,
+      "parity_rejected": 0,
+      "exact": 256,
+      "corrected": 0,
+      "uncorrectable": 0,
+      "unknown_anchor_abstained": 256
+    },
+    "1": {
+      "cases": 2304,
+      "parity_rejected": 2304,
+      "exact": 0,
+      "corrected": 2304,
+      "uncorrectable": 0,
+      "unknown_anchor_abstained": 2304
+    },
+    "2": {
+      "cases": 9216,
+      "parity_rejected": 0,
+      "exact": 0,
+      "corrected": 0,
+      "uncorrectable": 9216,
+      "unknown_anchor_abstained": 9216
+    }
+  }
+}

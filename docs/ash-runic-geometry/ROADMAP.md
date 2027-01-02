@@ -1,6 +1,6 @@
 # ASH Runic Geometry roadmap
 
-**2 January 2027 · ASH applications · ARG-26 open**
+**2 January 2027 · ASH applications · ARG-26 complete**
 
 [Phase plans](plans/README.md) · [Fixed inputs](plans/geometry-inputs.json) · [Results to date](studies/progress.md) · [ASH mathematics](MATHEMATICS.md) · [Repository tracker](../../ROADMAP.md)
 
@@ -8,11 +8,16 @@
 
 ## Next research phases
 
-[ARG-26 · Geometric information for ASH](ASH-APPLICATIONS.md) is open. The first decision is which distinctions a task needs. Two paths that lead to the same operator can safely share a message when only that operator matters.
+[ARG-26 · Four completed experiments](studies/ARG-26/README.md) tested the [original proposal](ASH-APPLICATIONS.md) under a [fixed plan](studies/ARG-26/protocol.md). No production change is scheduled.
 
-1. **Test the mathematical connection.** Check whether a change defined on a drawing produces [one consistent ASH operation](ASH-APPLICATIONS.md#when-can-geometry-represent-an-ash-operation) across inputs. The [starting counts](ASH-APPLICATIONS.md#what-ash-keeps) show what the existing representations retain.
-2. **Test a practical use.** Start with structural retrieval. Compare contact information against simpler indexes with the same storage and query budgets. Branch selection is a separate candidate application.
-3. **Decide whether to integrate.** Require a measurable benefit on unseen examples, including non-runic structures. Record a negative result or a useful geometry-only method if that is what the comparison supports. No change to the ASH core is scheduled.
+| Area | Decision | Useful next test |
+|---|---|---|
+| Geometric operations | One restricted connector can express message `1011`. The 25 inputs gave no nonzero message in the eligible edits. | Define a reversible physical edit and test both directions on previously unseen graphs. |
+| State representation | Keep the [nine-contact notation](studies/ARG-26/operators.svg) for exact display and testing. | Evaluate reading errors on independently produced drawings. |
+| Branch geometry | Retain the fixed training choice as a comparator. Geometric scoring never improved on it. | Require varied best operators before testing another selector. |
+| Structural retrieval | Ordered contacts worked on a family with a single backbone. | Test graphs with multiple candidate backbones, loops and ambiguous crossings against equal-cost ordinary keys. |
+
+These are possible follow-ups. A result on new families would be needed before changing the ASH reference pipeline or integrating a memory index.
 
 ## Saved for later
 

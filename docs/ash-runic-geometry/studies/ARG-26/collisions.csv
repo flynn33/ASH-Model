@@ -1,0 +1,14 @@
+rule,a,b,state,contact_separates,count_separates
+through,Fehu,Hagalaz,000100100,True,False
+through,Raidho,Berkano,101000110,False,True
+through,Kenaz,Algiz,001000001,False,True
+through,Gebo,Nauthiz,000001001,False,False
+through,Jera,Sowilo,001000100,False,True
+through,Perthro,Ehwaz,101000101,False,True
+through,Othala,Swastika,001001101,False,False
+joined,Fehu,Hagalaz,000100100,True,False
+joined,Raidho,Berkano,101000110,False,True
+joined,Kenaz,Algiz,001000001,False,True
+joined,Gebo,Nauthiz,000001001,False,False
+joined,Jera,Sowilo,001000100,False,True
+joined,Perthro,Ehwaz,101000101,False,True

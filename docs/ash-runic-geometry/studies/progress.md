@@ -2,6 +2,8 @@
 
 **2 January 2027 · [Roadmap](../ROADMAP.md) · [Phase plans](../plans/README.md) · [Constructed controls](controls/README.md)**
 
+**[ARG-26 is complete](ARG-26/README.md).** A nine-contact notation implements all 16 messages. The tested edits on the 25 inputs gave no nonzero ASH translation. The retrieval gain came from ordered contacts, and branch geometry tied a fixed choice. [Reproduce all four experiments](ARG-26/README.md#replay).
+
 **[ARG-21 through ARG-25 are complete](findings.md).** Exact angles with contact order recovered all relative directions in the 17 complete assignments. The seven unresolved graph choices remain open. The tested ASH rule supplied no unique prediction. [Replay all five studies](findings.md#reproduce-the-five-studies).
 
 ## What changed
