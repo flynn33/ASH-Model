@@ -99,7 +99,7 @@ For a concrete example, move the shared junction at Kylver 17 four units left, k
 | (43, 22) | 4808/19199 | 2084/8535 |
 | (39, 22) | 968/3827 | 6276/25477 |
 
-**Next test.** Bound both scores over the permitted endpoint movements, keeping shared points together. Compare the bounds within each reader pair and separate genuine conflicts from unresolved cases. Define that decision rule before considering a binary feature. ARG-01 remains open. This study selects no ASH bit, threshold or orbit and makes no change to the [historical acceptance criteria](transcription.md#reconciliation-and-export).
+**Follow-up.** The [endpoint study](bounds.md) bounds both scores under the permitted movements, keeps shared junctions together and distinguishes attainable agreement from separation and uncertainty. ARG-01 remains open. This study selects no ASH bit, threshold or orbit and makes no change to the [historical acceptance criteria](transcription.md#reconciliation-and-export).
 
 ## Replay
 

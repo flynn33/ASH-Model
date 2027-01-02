@@ -30,6 +30,8 @@ The [fixed-scale sensitivity study](studies/ARG-01/sensitivity.md) shows which m
 
 The [orientation study](studies/ARG-01/invariance.md) finds that 11 of 52 readings can give opposite definite answers about slant under rotation. It derives two ratios that survive turning, mirroring, resizing and subdividing the same straight lines. Both change under an allowed movement of the Kylver 17 junction.
 
+The [endpoint study](studies/ARG-01/bounds.md) finds a common pair of scores in 12 of 26 reader pairs. All four readings of Kylver 07 can reach the same geometry. The comparison between objects remains limited by missing or uncertain segments.
+
 ### Check the mathematics
 
 From the research branch root, run these standard-library checks with Python 3.12.
@@ -38,9 +40,10 @@ From the research branch root, run these standard-library checks with Python 3.1
 python3 tools/runic/arg01.py --correction
 python3 docs/ash-runic-geometry/studies/ARG-01/verify_correction.py
 python3 docs/ash-runic-geometry/verify_baseline.py
+python3 -m tools.runic.score_bounds --check
 ```
 
-The first command [recomputes the Kylver example](studies/ARG-01/correction.md#reproduce-the-calculation) from the published numeric input. The second checks the same data with exact fractions. The third verifies the finite ASH reference. Rune classification remains open.
+The first command [recomputes the Kylver example](studies/ARG-01/correction.md#reproduce-the-calculation) from the published numeric input. The second checks the same data with exact fractions. The third verifies the finite ASH reference. The fourth checks the endpoint bounds and all 82 comparisons. Rune classification remains open.
 
 ## What the first experiment teaches us
 

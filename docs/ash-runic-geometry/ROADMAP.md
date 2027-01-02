@@ -1,6 +1,6 @@
 # ASH Runic Geometry roadmap
 
-**Last updated 2027-01-01 · Roadmap v0.2.0 · Finite baseline v0.1.0**
+**Last updated 2027-01-02 · Roadmap v0.2.0 · Finite baseline v0.1.0**
 
 [Phase plans](plans/README.md) · [Purpose and scope](README.md) · [Mathematical basis](MATHEMATICS.md) · [Repository tracker](../../ROADMAP.md)
 
@@ -42,7 +42,7 @@ Run `python3 docs/ash-runic-geometry/verify_baseline.py` from the repository roo
 
 The [Kylver and Grumpan comparison](studies/ARG-01/comparison.md) reserves STONE-G88 and DIE-260 for development. The [second exposure and Arlon review](studies/ARG-01/second-view.md) preserves all exclusions. The historical accounts disagree on continuity. The pilot still requires an explicit crossing versus junction dispute.
 
-**Geometry work can proceed from corrected coordinates alone.** The [scale study](studies/ARG-01/scaling.md) verifies the same normalized segments at every tested size. The [fixed-scale study](studies/ARG-01/sensitivity.md) checks endpoint uncertainty and all recorded contact choices. The [orientation study](studies/ARG-01/invariance.md) rules out both slants as an orientation-independent test. Exact subdivision preserves the original decisions. Next, bound direction spread and hull ratio under endpoint uncertainty and compare matched readings. No ASH feature is fixed. The separate historical pilot retains its existing review criteria.
+**Geometry work can proceed from corrected coordinates alone.** The [scale study](studies/ARG-01/scaling.md) verifies the same normalized segments at every tested size. The [fixed-scale study](studies/ARG-01/sensitivity.md) checks endpoint uncertainty and all recorded contact choices. The [orientation study](studies/ARG-01/invariance.md) rules out both slants as an orientation-independent test. Exact subdivision preserves the original decisions. The [endpoint bounds](studies/ARG-01/bounds.md) show that 12 of 26 paired readings admit agreement on both scores together, one pair is separated and 13 remain unresolved. Next, check whether the scores can distinguish different positions in Kylver while keeping repeat readings together. No ASH feature is fixed. The separate historical pilot retains its existing review criteria.
 
 **First work package.** Build `atlas.json` and a transcription guide. Start with 24 Elder Futhark identities. Assign a separate record to every variant. Prefer dated inscriptions, museum catalogues and scholarly editions with stable identifiers. Retain source links where reproduction rights are unclear.
 

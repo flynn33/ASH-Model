@@ -2,9 +2,9 @@
 
 [Roadmap](../../ROADMAP.md) · [Phase plan](../../plans/ARG-01.md) · [Transcription pilot](transcription.md)
 
-**2027-01-01 · Stage 1 complete · Stage 2 in progress**
+**2027-01-02 · Stage 1 complete · Stage 2 in progress**
 
-[Test rotation, reflection and subdivision](invariance.md) · [Check endpoint and contact sensitivity](sensitivity.md) · [Scale the corrected geometry directly](scaling.md) · [Two blind machine readings and the scale test](machine.md) · [Drawing, museum photograph and RuneS observations](history.md)
+[Compare scores under endpoint uncertainty](bounds.md) · [Test rotation, reflection and subdivision](invariance.md) · [Check endpoint and contact sensitivity](sensitivity.md) · [Scale the corrected geometry directly](scaling.md) · [Two blind machine readings and the scale test](machine.md) · [Drawing, museum photograph and RuneS observations](history.md)
 
 The first inventory covers 24 identities in four published rows. Each identity has at least one unmarked catalogue reading. **No stroke geometry has been accepted.** The 96 positions include damage, unidentified marks and editorial reconstructions. They cannot be treated as 96 independent samples.
 

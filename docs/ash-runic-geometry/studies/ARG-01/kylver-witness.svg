@@ -1,0 +1,101 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1120" height="810" viewBox="0 0 1120 810" role="img" aria-labelledby="title desc">
+<title id="title">Four machine readings of Kylver 07 admit one common placement</title>
+<desc id="desc">Each endpoint can reach reader A’s corresponding position inside its uncertainty disk. B and C retain their extra points at one fifth and one third along the upper-right arm. Both scores can agree while the center remains unresolved.</desc>
+<rect width="1120" height="810" fill="#f0f5f5"/>
+<g font-family="Arial, Helvetica, sans-serif">
+<text x="28" y="34" text-anchor="start" fill="#405d68" font-weight="700" font-size="15">ARG-01    /    KYLVER 07    /    FOUR MACHINE READINGS    /    ONE SOURCE</text>
+<text x="28" y="77" text-anchor="start" fill="#153440" font-weight="700" font-size="34">Four readings can share one geometry</text>
+<circle cx="848.000" cy="68.000" r="10.000" fill="#e5effc" stroke="#5376a0" stroke-width="1.4"/>
+<text x="869" y="74" text-anchor="start" fill="#405d68" font-weight="400" font-size="18">Endpoint uncertainty</text>
+<rect x="28" y="102" rx="10" width="200" height="436" fill="#fff"/>
+<text x="128" y="138" text-anchor="middle" fill="#153440" font-weight="700" font-size="21">Reader A</text>
+<circle cx="75.800" cy="167.000" r="3.600" fill="#e5effc" stroke="#5376a0" stroke-width="1.4"/>
+<circle cx="75.800" cy="471.200" r="3.600" fill="#e5effc" stroke="#5376a0" stroke-width="1.4"/>
+<circle cx="117.200" cy="325.400" r="9.000" fill="#e5effc" stroke="#5376a0" stroke-width="1.4"/>
+<circle cx="174.800" cy="476.600" r="3.600" fill="#e5effc" stroke="#5376a0" stroke-width="1.4"/>
+<circle cx="180.200" cy="179.600" r="3.600" fill="#e5effc" stroke="#5376a0" stroke-width="1.4"/>
+<path d="M75.800 167.000 L117.200 325.400" stroke="#153440" stroke-width="3.5" stroke-linecap="round"/>
+<path d="M180.200 179.600 L117.200 325.400" stroke="#153440" stroke-width="3.5" stroke-linecap="round"/>
+<path d="M117.200 325.400 L75.800 471.200" stroke="#153440" stroke-width="3.5" stroke-linecap="round"/>
+<path d="M117.200 325.400 L174.800 476.600" stroke="#153440" stroke-width="3.5" stroke-linecap="round"/>
+<text x="128" y="516" text-anchor="middle" fill="#405d68" font-weight="400" font-size="17">4 segments</text>
+<rect x="244" y="102" rx="10" width="200" height="436" fill="#fff"/>
+<text x="344" y="138" text-anchor="middle" fill="#153440" font-weight="700" font-size="21">Reader B</text>
+<circle cx="290.000" cy="471.200" r="3.600" fill="#e5effc" stroke="#5376a0" stroke-width="1.4"/>
+<circle cx="291.800" cy="165.200" r="3.600" fill="#e5effc" stroke="#5376a0" stroke-width="1.4"/>
+<circle cx="335.000" cy="327.200" r="5.400" fill="#e5effc" stroke="#5376a0" stroke-width="1.4"/>
+<circle cx="380.000" cy="206.600" r="9.000" fill="#e5effc" stroke="#5376a0" stroke-width="1.4"/>
+<circle cx="390.800" cy="474.800" r="3.600" fill="#e5effc" stroke="#5376a0" stroke-width="1.4"/>
+<circle cx="396.200" cy="179.600" r="3.600" fill="#e5effc" stroke="#5376a0" stroke-width="1.4"/>
+<path d="M291.800 165.200 L335.000 327.200" stroke="#153440" stroke-width="3.5" stroke-linecap="round"/>
+<path d="M335.000 327.200 L390.800 474.800" stroke="#153440" stroke-width="3.5" stroke-linecap="round"/>
+<path d="M396.200 179.600 L380.000 206.600" stroke="#153440" stroke-width="3.5" stroke-linecap="round"/>
+<path d="M380.000 206.600 L335.000 327.200" stroke="#153440" stroke-width="3.5" stroke-linecap="round"/>
+<path d="M335.000 327.200 L290.000 471.200" stroke="#153440" stroke-width="3.5" stroke-linecap="round"/>
+<circle cx="380.000" cy="206.600" r="4" fill="#ae4415" stroke="#fff" stroke-width="1.5"/>
+<text x="344" y="516" text-anchor="middle" fill="#405d68" font-weight="400" font-size="17">5 segments</text>
+<rect x="460" y="102" rx="10" width="200" height="436" fill="#fff"/>
+<text x="560" y="138" text-anchor="middle" fill="#153440" font-weight="700" font-size="21">Reader C</text>
+<circle cx="507.800" cy="167.000" r="5.400" fill="#e5effc" stroke="#5376a0" stroke-width="1.4"/>
+<circle cx="507.800" cy="471.200" r="5.400" fill="#e5effc" stroke="#5376a0" stroke-width="1.4"/>
+<circle cx="551.000" cy="325.400" r="9.000" fill="#e5effc" stroke="#5376a0" stroke-width="1.4"/>
+<circle cx="587.000" cy="226.400" r="10.800" fill="#e5effc" stroke="#5376a0" stroke-width="1.4"/>
+<circle cx="608.600" cy="476.600" r="5.400" fill="#e5effc" stroke="#5376a0" stroke-width="1.4"/>
+<circle cx="612.200" cy="181.400" r="5.400" fill="#e5effc" stroke="#5376a0" stroke-width="1.4"/>
+<path d="M507.800 167.000 L551.000 325.400" stroke="#153440" stroke-width="3.5" stroke-linecap="round"/>
+<path d="M551.000 325.400 L608.600 476.600" stroke="#153440" stroke-width="3.5" stroke-linecap="round"/>
+<path d="M612.200 181.400 L587.000 226.400" stroke="#153440" stroke-width="3.5" stroke-linecap="round"/>
+<path d="M587.000 226.400 L551.000 325.400" stroke="#153440" stroke-width="3.5" stroke-linecap="round"/>
+<path d="M551.000 325.400 L507.800 471.200" stroke="#153440" stroke-width="3.5" stroke-linecap="round"/>
+<circle cx="587.000" cy="226.400" r="4" fill="#ae4415" stroke="#fff" stroke-width="1.5"/>
+<text x="560" y="516" text-anchor="middle" fill="#405d68" font-weight="400" font-size="17">5 segments</text>
+<rect x="676" y="102" rx="10" width="200" height="436" fill="#fff"/>
+<text x="776" y="138" text-anchor="middle" fill="#153440" font-weight="700" font-size="21">Reader D</text>
+<circle cx="723.800" cy="165.200" r="5.400" fill="#e5effc" stroke="#5376a0" stroke-width="1.4"/>
+<circle cx="723.800" cy="471.200" r="5.400" fill="#e5effc" stroke="#5376a0" stroke-width="1.4"/>
+<circle cx="767.000" cy="325.400" r="9.000" fill="#e5effc" stroke="#5376a0" stroke-width="1.4"/>
+<circle cx="822.800" cy="476.600" r="5.400" fill="#e5effc" stroke="#5376a0" stroke-width="1.4"/>
+<circle cx="828.200" cy="179.600" r="5.400" fill="#e5effc" stroke="#5376a0" stroke-width="1.4"/>
+<path d="M723.800 165.200 L767.000 325.400" stroke="#153440" stroke-width="3.5" stroke-linecap="round"/>
+<path d="M767.000 325.400 L822.800 476.600" stroke="#153440" stroke-width="3.5" stroke-linecap="round"/>
+<path d="M828.200 179.600 L767.000 325.400" stroke="#153440" stroke-width="3.5" stroke-linecap="round"/>
+<path d="M767.000 325.400 L723.800 471.200" stroke="#153440" stroke-width="3.5" stroke-linecap="round"/>
+<text x="776" y="516" text-anchor="middle" fill="#405d68" font-weight="400" font-size="17">4 segments</text>
+<rect x="892" y="102" rx="10" width="200" height="436" fill="#e0f2ee"/>
+<text x="992" y="138" text-anchor="middle" fill="#00746a" font-weight="700" font-size="21">One target</text>
+<path d="M939.800 167.000 L981.200 325.400" stroke="#00746a" stroke-width="3.5" stroke-linecap="round"/>
+<path d="M1044.200 179.600 L981.200 325.400" stroke="#00746a" stroke-width="3.5" stroke-linecap="round"/>
+<path d="M981.200 325.400 L939.800 471.200" stroke="#00746a" stroke-width="3.5" stroke-linecap="round"/>
+<path d="M981.200 325.400 L1038.800 476.600" stroke="#00746a" stroke-width="3.5" stroke-linecap="round"/>
+<circle cx="1031.600" cy="208.760" r="5" fill="#00746a" stroke="#fff" stroke-width="1.5"/>
+<circle cx="1023.200" cy="228.200" r="5" fill="#00746a" stroke="#fff" stroke-width="1.5"/>
+<text x="992" y="516" text-anchor="middle" fill="#405d68" font-weight="400" font-size="17">A’s four arms</text>
+<text x="28" y="577" text-anchor="start" fill="#153440" font-weight="700" font-size="20">Extra points on the upper-right arm</text>
+<text x="399" y="577" text-anchor="start" fill="#405d68" font-weight="400" font-size="17">5× detail</text>
+<circle cx="724.000" cy="571.000" r="6" fill="#ae4415" stroke="#fff" stroke-width="1.5"/>
+<text x="739" y="577" text-anchor="start" fill="#405d68" font-weight="400" font-size="17">Recorded</text>
+<circle cx="889.000" cy="571.000" r="6" fill="#00746a" stroke="#fff" stroke-width="1.5"/>
+<text x="904" y="577" text-anchor="start" fill="#405d68" font-weight="400" font-size="17">On the target</text>
+<rect x="28" y="598" width="346" height="148" rx="10" fill="#fff"/>
+<circle cx="104.000" cy="673.000" r="45.000" fill="#e5effc" stroke="#5376a0" stroke-width="1.4"/>
+<circle cx="104.000" cy="673.000" r="5" fill="#ae4415" stroke="#fff" stroke-width="1.5"/>
+<circle cx="122.000" cy="683.800" r="5" fill="#00746a" stroke="#fff" stroke-width="1.5"/>
+<text x="175" y="639" text-anchor="start" fill="#153440" font-weight="700" font-size="19">Reader B</text>
+<text x="175" y="676" text-anchor="start" fill="#405d68" font-weight="400" font-size="17">Move 2.33 units</text>
+<text x="175" y="708" text-anchor="start" fill="#405d68" font-weight="400" font-size="17">Radius 5 units</text>
+<rect x="390" y="598" width="346" height="148" rx="10" fill="#fff"/>
+<circle cx="466.000" cy="673.000" r="54.000" fill="#e5effc" stroke="#5376a0" stroke-width="1.4"/>
+<circle cx="466.000" cy="673.000" r="5" fill="#ae4415" stroke="#fff" stroke-width="1.5"/>
+<circle cx="487.000" cy="682.000" r="5" fill="#00746a" stroke="#fff" stroke-width="1.5"/>
+<text x="537" y="639" text-anchor="start" fill="#153440" font-weight="700" font-size="19">Reader C</text>
+<text x="537" y="676" text-anchor="start" fill="#405d68" font-weight="400" font-size="17">Move 2.54 units</text>
+<text x="537" y="708" text-anchor="start" fill="#405d68" font-weight="400" font-size="17">Radius 6 units</text>
+<rect x="752" y="598" width="340" height="148" rx="10" fill="#e0f2ee"/>
+<text x="922" y="639" text-anchor="middle" fill="#00746a" font-weight="700" font-size="19">Attainable together</text>
+<text x="780" y="676" text-anchor="start" fill="#405d68" font-weight="400" font-size="17">Direction</text>
+<text x="1064" y="676" text-anchor="end" fill="#153440" font-weight="700" font-size="19">41484/153049</text>
+<text x="780" y="708" text-anchor="start" fill="#405d68" font-weight="400" font-size="17">Hull</text>
+<text x="1064" y="708" text-anchor="end" fill="#153440" font-weight="700" font-size="19">18886/32609</text>
+<text x="560" y="785" text-anchor="middle" fill="#405d68" font-weight="400" font-size="18">Both extra points can lie on the same straight arm. The center contact remains unresolved.</text>
+</g>
+</svg>
