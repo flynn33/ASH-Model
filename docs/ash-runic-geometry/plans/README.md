@@ -4,7 +4,7 @@
 
 [Research roadmap](../ROADMAP.md) · [Mathematical conventions](../MATHEMATICS.md)
 
-The [current evidence review](../studies/progress.md) lists the historical requirements and the completed synthetic method checks separately.
+The [current evidence review](../studies/progress.md) lists the historical requirements and the completed synthetic method checks separately. Roadmap v0.3.0 adds [five follow-up studies](#follow-up-studies). The [v0.2.0 archive](ASH-Runic-Geometry-Master-Plans.zip) preserves the original 15 plans and their ledgers.
 
 ## Sequence and dependencies
 
@@ -26,6 +26,22 @@ The [current evidence review](../studies/progress.md) lists the historical requi
 | [ARG-13](ARG-13.md) | Adinkra correspondence | [ARG-03](ARG-03.md) | open |
 | [ARG-14](ARG-14.md) | Predictive reconstruction | [ARG-02](ARG-02.md) and the selected model | open |
 
+## Follow-up studies
+
+| Plan | Question | First permitted work | Status |
+|---|---|---|---|
+| [ARG-15](ARG-15.md) | Does junction order distinguish otherwise equal measurements? | Corrected development segments and constructed controls | open |
+| [ARG-16](ARG-16.md) | Can an unseen form be matched to the right identity? | Audit existing identities now. Score new families after [ARG-01](ARG-01.md). | open |
+| [ARG-17](ARG-17.md) | Can supported endpoint or graph choices change a bit? | Register with [ARG-02](ARG-02.md). Use its frozen map before orbit access. | open |
+| [ARG-18](ARG-18.md) | Which constraints change connected paths? | Constructed paths and independent planar replay | open |
+| [ARG-19](ARG-19.md) | Does an ASH rule improve masked prediction? | Lock the model and paired comparison before [ARG-14](ARG-14.md) disclosure. | open |
+
+These are proposed tests. Each plan names its future evidence files relative to `studies/ARG-NN/`. Use the execution and review rules below. Keep future ledgers separate from the archived package. Each empirical protocol still requires a dated registration.
+
+Before scoring, publish a dated protocol with input digests, units, allowed transformations, failure cases and an independent replay procedure. For empirical comparisons also fix the sampling unit, eligible families, minimum coverage, useful effect, uncertainty method, multiplicity correction and decision thresholds with justification. Check attainable resolution before opening the targets. Keep a null estimate distinct from a test too small to resolve the question.
+
+Use corrected straight segments and transform the uncertainty regions with them. Preserve missing segments and competing graphs. A repeat reading, rescaling or derivative drawing adds no independent object. Log which data informed the design. Publish all eligible cases, exclusions, negative results and remaining ambiguities alongside the Python checks.
+
 ## Decisions to make before data collection
 
 1. **Protect independent evidence.** The atlas curator assigns each object and its derivatives to one source family. Keep control symbols, development objects, replication material and prediction targets identifiable. Seal the answer key separately. If the evidence cannot support independent tests, give the primary study priority.
@@ -34,7 +50,7 @@ The [current evidence review](../studies/progress.md) lists the historical requi
 
 ## Execution contract
 
-The plans refer to a workspace containing a checkout named `repo/` and a sibling `.master-plan/` directory. Keeping the ledger outside the checkout prevents its changing timestamps from entering the repository proof manifest. Use a clean checkout of the research branch for each phase. Pin prerequisite releases by revision and record the input digests. Run commands from the workspace root with Python 3.12 and the repository test environment. On Windows use the installed Python 3.12 launcher in the ledger before validation.
+The original plans refer to a workspace containing a checkout named `repo/` and a sibling `.master-plan/` directory. Keeping the ledger outside the checkout prevents its changing timestamps from entering the repository proof manifest. Use a clean checkout of the research branch for each phase. Pin prerequisite releases by revision and record the input digests. Run commands from the workspace root with Python 3.12 and the repository test environment. On Windows use the installed Python 3.12 launcher in the ledger before validation.
 
 Each future phase owns one analysis and verification tool, one test module and a directory of evidence. These are proposed deliverables. The tool is for research automation and replay. Keep the canonical ASH implementation unchanged. Build the named test with each stage, include both a valid fixture and an intentional failure, then run the recorded check in the ledger. Validate saved outputs independently of the producing routine. A passing schema check alone cannot validate a transcription, scholarly interpretation or scientific conclusion.
 

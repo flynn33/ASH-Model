@@ -137,6 +137,7 @@ Primary roadmap sources:
 | ARG-01 | Source atlas and independent transcription | `active` | 2027-01-02 | [Catalogue and verification commands](docs/ash-runic-geometry/studies/ARG-01/README.md), [pilot protocol](docs/ash-runic-geometry/studies/ARG-01/transcription.md), [corrected geometry example](docs/ash-runic-geometry/studies/ARG-01/correction.md), [measurement review and scaling](docs/ash-runic-geometry/studies/ARG-01/reconciliation.md), [Kylver and Grumpan comparison](docs/ash-runic-geometry/studies/ARG-01/comparison.md), [second photograph and Arlon review](docs/ash-runic-geometry/studies/ARG-01/second-view.md), [scaling corrected geometry](docs/ash-runic-geometry/studies/ARG-01/scaling.md), [endpoint and contact sensitivity](docs/ash-runic-geometry/studies/ARG-01/sensitivity.md), [rotation, reflection and subdivision](docs/ash-runic-geometry/studies/ARG-01/invariance.md), [endpoint bounds and paired scores](docs/ash-runic-geometry/studies/ARG-01/bounds.md), [Kylver position comparisons](docs/ash-runic-geometry/studies/ARG-01/positions.md), [length and three-score separation](docs/ash-runic-geometry/studies/ARG-01/length.md), [all-phase evidence review](docs/ash-runic-geometry/studies/progress.md) |
 | ARG-02–06 | Measurement, classification, controls, construction and replication | `open` | 2027-01-01 | [Runic Geometry roadmap](docs/ash-runic-geometry/ROADMAP.md) |
 | ARG-07–14 | Projections, ætt algebra, Fano incidence, operators, semantics, dimensional controls, Adinkra graphs and prediction | `open` | 2027-01-01 | [Additional studies](docs/ash-runic-geometry/ROADMAP.md#additional-studies) |
+| ARG-15–19 | Junction order, identity across inscriptions, bit stability, connected paths and predictive value | `open` | 2027-01-02 | [Roadmap v0.3.0](docs/ash-runic-geometry/ROADMAP.md#next-research-phases), [five follow-up plans](docs/ash-runic-geometry/plans/README.md#follow-up-studies), [existing evidence and checks](docs/ash-runic-geometry/studies/progress.md) |
 
 Supplemental R012-R016 science-remediation evidence:
 
@@ -151,7 +152,14 @@ Supplemental R012-R016 science-remediation evidence:
 | Priority | Roadmap item | Required closure evidence |
 |---:|---|---|
 | 1 | ARG-01 · [Source atlas](docs/ash-runic-geometry/studies/ARG-01/README.md) | Resolve the pilot evidence gaps, document context, partition source families and replay the release |
+| 2 | ARG-15 · [Junction position and order](docs/ash-runic-geometry/plans/ARG-15.md) | Test ordered contacts on corrected geometry and report collisions and repeatability |
+| 3 | ARG-18 · [Connected paths](docs/ash-runic-geometry/plans/ARG-18.md) | Check the equivalent planar implementation and identify which path constraints change predictions |
 | - | No active R-001 through R-016 integration item | Remaining work is scientific external validation, reviewed physical calibration, and independent replication rather than an open package in this tracker. |
+
+For the 2027-01-02 runic roadmap update, run `python3.12 tools/run_proof_suite.py`
+and `python3.12 -m pytest tests/runic tests/test_local_verification.py` from the
+repository root. These checks cover the current evidence and repository integrity.
+ARG-15 through ARG-19 remain open.
 
 Priority interpretation:
 

@@ -1,6 +1,6 @@
 # ASH Runic Geometry roadmap
 
-**Last updated 2027-01-02 · Roadmap v0.2.0 · Finite baseline v0.1.0**
+**Last updated 2027-01-02 · Roadmap v0.3.0 · Finite baseline v0.1.0**
 
 [Evidence by study](studies/progress.md) · [Phase plans](plans/README.md) · [Purpose and scope](README.md) · [Mathematical basis](MATHEMATICS.md) · [Repository tracker](../../ROADMAP.md)
 
@@ -8,7 +8,9 @@ The first study asks whether a mapping fixed on geometric grounds produces more 
 
 **ARG-01 is active.** The [source catalogue](studies/ARG-01/README.md) covers 24 identities. The [measurement review](studies/ARG-01/reconciliation.md) compares 28 machine readings across 11 positions on one stone. No primary geometry has been approved. ARG-00 establishes properties of the code. The correspondence between that code and the Elder Futhark remains an open question.
 
-ARG-00 through ARG-06 retain the original study and its reporting schedule. [Eight additional studies](#additional-studies) share its observations. Their numbers identify questions, not execution order. Plan their measurements now and run each study once its inputs are available.
+**[Next research phases](#next-research-phases)** · Start by measuring where branches meet a straight run (ARG-15). Continue the search for a documented disagreement under ARG-01 in parallel. Connected paths and cycles (ARG-18) can also be tested on constructed drawings now.
+
+ARG-00 through ARG-06 retain the original study and its reporting schedule. [Eight additional studies](#additional-studies) share its observations. The five follow-ups below address limits exposed by the [first measurements and controls](studies/progress.md). Study numbers identify questions. The prerequisites govern execution.
 
 | ID | Deliverable | Depends on | Status |
 |---|---|---|---|
@@ -27,6 +29,28 @@ ARG-00 through ARG-06 retain the original study and its reporting schedule. [Eig
 | ARG-12 | Dimensional comparison | ARG-07 | open |
 | ARG-13 | Adinkra correspondence | ARG-03 | open |
 | ARG-14 | Predictive reconstruction | ARG-02 and the selected model | open |
+| [ARG-15](plans/ARG-15.md) | Junction position and order | ARG-00 and published development geometry | open |
+| [ARG-16](plans/ARG-16.md) | Identification across inscriptions | ARG-01 release and unused source families | open |
+| [ARG-17](plans/ARG-17.md) | Stability of the eight geometric bits | ARG-02 frozen map, before ARG-03 outcomes | open |
+| [ARG-18](plans/ARG-18.md) | Connected paths and projection equivalence | ARG-00 and constructed projection controls | open |
+| [ARG-19](plans/ARG-19.md) | Predictive value of the ASH constraint | ARG-02, a frozen model and an unopened ARG-14 challenge | open |
+
+## Next research phases
+
+**First decision.** The [three scores](studies/ARG-01/length.md) distinguish every pair of eight selected Kylver positions. The [moving crossbar](studies/ARG-01/source-review.md) shows what they miss. Can we recover the relative placement of branches while preserving agreement when two readers split the same straight line differently?
+
+| When | Experiment | Decision and record |
+|---|---|---|
+| Now · [15](plans/ARG-15.md) | Compare the three scores, connectivity and ordered junction positions on corrected segments. | Publish which collisions disappear, which remain and where the readers lose agreement. Include a two-bar example that defeats individual junction ratios. |
+| In parallel · [01](studies/ARG-01/junction-review.md) | Register the lower branch at Stetten STE 133/21 and identify the exact element it meets. Check Hole 2 and Arlon if needed. | Preserve two blind machine readings of the same contact. Only opposing exclusive crossing and junction decisions qualify. Replay the intact, damaged and disputed cases before expanding the atlas. |
+| Now · [18](plans/ARG-18.md) | Compare connected projected edges with two planar models, one with and one without the same vertex constraints. | Verify the exact equivalence first. Isolate a constraint that can change a prediction before testing dimensions in ARG-07 and ARG-12. |
+| After atlas review · [16](plans/ARG-16.md) | Compare an unseen mark with its own identity and matched alternatives from other objects. | Report robust wins, misses, ties and uncertainty by source family. Match by documented identity. At position 24 the two development rows contain different identities. |
+| After the map is frozen · [17](plans/ARG-17.md) | Vary the allowed endpoints and contact decisions jointly. Keep identity labels and orbit results hidden. | Report which bits can change, how often the map rejects a form and which states are certified stable. Apply the registered ARG-02 limits. |
+| Before any answer is revealed · [19](plans/ARG-19.md) | Commit two otherwise identical predictors with the ASH constraint enabled and disabled. | Score both against the same hidden strokes and nearest-form baseline. Measure incremental predictive value, including failures and abstentions. |
+
+**Protect independent evidence.** Keep STONE-G88 and DIE-260 in development. Keep DIE-377 sealed pending allocation. Prioritize ARG-04 replication if independent families are scarce. The new comparisons are secondary. They leave the original 5,040-permutation test, the ARG-06 release conditions and every historical acceptance criterion intact. [Registration and replay rules](plans/README.md#follow-up-studies) apply to all five plans.
+
+**Original pair leads.** Keep [Othala–Mannaz](MATHEMATICS.md#worked-controls) as a negative test for its provisional encoding. Its difference changes bit 8. Keep the proposed skill-to-wealth relation unverified pending independent support for both labels and their relationship in a specified tradition. The [later lexical entries](studies/ARG-01/relations.csv) alone do not supply it. Exclude both motivating examples from feature selection and independent confirmation. Use [ARG-10](plans/ARG-10.md) for transfer to new pairs and [ARG-11](plans/ARG-11.md) for separately documented meanings.
 
 ## Reproducible calculations
 

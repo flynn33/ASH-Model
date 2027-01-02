@@ -33,9 +33,21 @@ The status column tracks the original study. A control test never satisfies an e
 | [13 · Adinkra](../plans/ARG-13.md) | Open | [Embeddings and obstructions](controls/embeddings.json) | Sourced connectivity, defensible colors and matched controls |
 | [14 · Prediction](../plans/ARG-14.md) | Open | [Sealed predictions](controls/forecasts.json) and [released keys](controls/answers.json) | Frozen historical model, independent custody and unseen targets |
 
+## Follow-up questions
+
+[Roadmap v0.3.0](../ROADMAP.md#next-research-phases) adds five open studies. Each row separates the observation that motivated the question from the test still to run.
+
+| Study | Existing evidence | Next test |
+|---|---|---|
+| [15 · Junction order](../plans/ARG-15.md) | [Distinct drawings share all three scores](ARG-01/source-review.md) | Test ordered positions against single and double crossbars, then check repeated readings. |
+| [16 · Identification](../plans/ARG-16.md) | [Positions 07 and 17 share identities across rows, position 24 differs](ARG-01/identities.csv) | Freeze identity matches and compare new forms with matched alternatives. |
+| [17 · Bit stability](../plans/ARG-17.md) | [Uncertain endpoints and graph choices](ARG-01/sensitivity.md) | Bound the possible states under the frozen map before consulting the orbits. |
+| [18 · Connected paths](../plans/ARG-18.md) | [All 26 origin-edge fits match the planar model](controls/README.md) | Compare binary vertex constraints with unrestricted planar steps. |
+| [19 · Predictive value](../plans/ARG-19.md) | [Both synthetic predictors recovered 16 of 32 strokes](controls/README.md) | Compare one predictor with and without a single ASH rule on new hidden targets. |
+
 ## What permits the next historical step?
 
-The next source target is the lower branch on Stetten STE 133/21 described in the [junction review](ARG-01/junction-review.md). Locate a second record that identifies the same physical strokes and makes the opposite connectivity decision. Verify the registration and obtain two independent readings under the [pilot rules](ARG-01/transcription.md). An ambiguous alternative, absence or disagreement about whether the marks are runic cannot stand in for an explicit decision. Retain negative results. A new observation must remain separate from the controls and the two development families. Keep the reserved DIE-377 geometry sealed.
+The next source target is the lower branch on Stetten STE 133/21 described in the [junction review](ARG-01/junction-review.md). Identify the exact pair of traces and seek independent documentation of their contact. The proposed carving order alone leaves connectivity open. Verify the registration and obtain two blind machine readings under the [pilot rules](ARG-01/transcription.md). Require one crossing-only and one junction-only decision at that same contact. Retain agreements, exclusions and open alternatives. A new observation must remain separate from the controls and the two development families. Keep the reserved DIE-377 geometry sealed.
 
 Until the case review succeeds, no primary selection or feature optimization on the historical sample is authorized by this protocol. A future historical registration must use separate evidence, specify the primary statistic and matched comparisons, predeclare multiplicity and missingness handling, and precede the corresponding outcomes. A null or inconclusive result under that design is publishable.
 
