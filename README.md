@@ -22,6 +22,8 @@ The earlier repository overstated self-duality in nine dimensions, error correct
 
 The [five corrected-geometry studies](docs/ash-runic-geometry/studies/findings.md) recovered every relative direction in 17 complete graph assignments. Seven of eight positions admitted multiple shapes. The tested ASH filter abstained throughout a separate masked prediction challenge.
 
+The separate [ASH Runic Register v1](docs/ash-runic-geometry/register/v1/README.md) preserves the 25-input experiment, including unnamed outputs. Four of 173 consistently unnamed states have example drawings with parallels in a 94-entry sample. The register records geometry and historical interpretation separately.
+
 ## ASH-Network research
 
 *ASH-Net and the Timing of Recall in Tool-Using Agents* by **James Daley** examines how an agent uses cited experience before a tool executes. In four paired repetitions of one simulated ledger task, the baseline agent wrote twice. With ASH-Net’s recollection, it inspected the ledger and left one entry each time. [Read the paper (PDF)](docs/ash-network/preprint-v0.1/ASH-Network_James_Daley.pdf) · [Manuscript and supporting files](docs/ash-network/preprint-v0.1/)

@@ -1,0 +1,99 @@
+drawing_id,reference,source,label,transformation,test,source_url
+I01,Y-Lf,Y,Long f,upright,layout,https://www.raa.se/app/uploads/2024/01/Birka_Sigtuna_och_Medelpad_glimtar_fran.pdf#page=5
+I01,Y-Sf,Y,Short f,upright,layout,https://www.raa.se/app/uploads/2024/01/Birka_Sigtuna_och_Medelpad_glimtar_fran.pdf#page=5
+I01,Y-Sb,Y,Short b,upright,layout,https://www.raa.se/app/uploads/2024/01/Birka_Sigtuna_och_Medelpad_glimtar_fran.pdf#page=5
+I01,F-01,F,Feoh,upright,layout,https://langeslag.uni-goettingen.de/oe15/slides/02_Language.and.Literature.pdf#page=4
+I01,M-o,M,o,180,layout,https://www.raa.se/app/uploads/2020/12/Medeltida-runor-NY-scaled.jpg
+I01,P-o,P,o,180,layout,https://www.journals.uc.edu/index.php/vl/article/download/5158/4022/6835#page=18
+I01,Y-So,Y,Short o,mirror + 180,layout,https://www.raa.se/app/uploads/2024/01/Birka_Sigtuna_och_Medelpad_glimtar_fran.pdf#page=5
+I02,F-02,F,Ur,upright,layout,https://langeslag.uni-goettingen.de/oe15/slides/02_Language.and.Literature.pdf#page=4
+I03,F-03,F,Thorn,upright,layout,https://langeslag.uni-goettingen.de/oe15/slides/02_Language.and.Literature.pdf#page=4
+I04,F-26,F,Aesc,upright,layout,https://langeslag.uni-goettingen.de/oe15/slides/02_Language.and.Literature.pdf#page=4
+I05,Y-Lr,Y,Long r,upright,layout,https://www.raa.se/app/uploads/2024/01/Birka_Sigtuna_och_Medelpad_glimtar_fran.pdf#page=5
+I05,Y-Sr,Y,Short r,upright,layout,https://www.raa.se/app/uploads/2024/01/Birka_Sigtuna_och_Medelpad_glimtar_fran.pdf#page=5
+I05,F-05,F,Rad,upright,layout,https://langeslag.uni-goettingen.de/oe15/slides/02_Language.and.Literature.pdf#page=4
+I05,K-r,K,r,upright,layout,https://www.raa.se/app/uploads/2020/09/Kensingtonalfabetet-olika-varianter-768x558-1.jpg
+I05,P-r,P,r,upright,layout,https://www.journals.uc.edu/index.php/vl/article/download/5158/4022/6835#page=18
+I07,F-07,F,Gyfu,upright,layout,https://langeslag.uni-goettingen.de/oe15/slides/02_Language.and.Literature.pdf#page=4
+I08,F-08,F,Wynn,upright,layout,https://langeslag.uni-goettingen.de/oe15/slides/02_Language.and.Literature.pdf#page=4
+I10,Y-Ln,Y,Long n,upright,layout,https://www.raa.se/app/uploads/2024/01/Birka_Sigtuna_och_Medelpad_glimtar_fran.pdf#page=5
+I10,F-10,F,Nyd,upright,layout,https://langeslag.uni-goettingen.de/oe15/slides/02_Language.and.Literature.pdf#page=4
+I10,K-n,K,n,upright,layout,https://www.raa.se/app/uploads/2020/09/Kensingtonalfabetet-olika-varianter-768x558-1.jpg
+I10,P-n2,P,n • full,upright,layout,https://www.journals.uc.edu/index.php/vl/article/download/5158/4022/6835#page=18
+I10,Y-La,Y,Long a,mirror,layout,https://www.raa.se/app/uploads/2024/01/Birka_Sigtuna_och_Medelpad_glimtar_fran.pdf#page=5
+I10,M-ae,M,ae,mirror,layout,https://www.raa.se/app/uploads/2020/12/Medeltida-runor-NY-scaled.jpg
+I11,Y-Li,Y,Long i,upright,scaled coordinates,https://www.raa.se/app/uploads/2024/01/Birka_Sigtuna_och_Medelpad_glimtar_fran.pdf#page=5
+I11,Y-Si,Y,Short i,upright,scaled coordinates,https://www.raa.se/app/uploads/2024/01/Birka_Sigtuna_och_Medelpad_glimtar_fran.pdf#page=5
+I11,Y-Ss,Y,Short s,upright,scaled coordinates,https://www.raa.se/app/uploads/2024/01/Birka_Sigtuna_och_Medelpad_glimtar_fran.pdf#page=5
+I11,Y-SR,Y,Short R,upright,scaled coordinates,https://www.raa.se/app/uploads/2024/01/Birka_Sigtuna_och_Medelpad_glimtar_fran.pdf#page=5
+I11,F-11,F,Is,upright,scaled coordinates,https://langeslag.uni-goettingen.de/oe15/slides/02_Language.and.Literature.pdf#page=4
+I11,M-i,M,i,upright,scaled coordinates,https://www.raa.se/app/uploads/2020/12/Medeltida-runor-NY-scaled.jpg
+I11,K-i,K,i,upright,scaled coordinates,https://www.raa.se/app/uploads/2020/09/Kensingtonalfabetet-olika-varianter-768x558-1.jpg
+I11,P-i,P,i,upright,scaled coordinates,https://www.journals.uc.edu/index.php/vl/article/download/5158/4022/6835#page=18
+I13,F-13,F,Eoh,upright,layout,https://langeslag.uni-goettingen.de/oe15/slides/02_Language.and.Literature.pdf#page=4
+I14,F-14,F,Peorth,upright,layout,https://langeslag.uni-goettingen.de/oe15/slides/02_Language.and.Literature.pdf#page=4
+I15,Y-Lm,Y,Long m,upright,layout,https://www.raa.se/app/uploads/2024/01/Birka_Sigtuna_och_Medelpad_glimtar_fran.pdf#page=5
+I15,F-15,F,Eolh,upright,layout,https://langeslag.uni-goettingen.de/oe15/slides/02_Language.and.Literature.pdf#page=4
+I15,P-m,P,m,upright,layout,https://www.journals.uc.edu/index.php/vl/article/download/5158/4022/6835#page=18
+I15,Y-LR,Y,Long R,180,layout,https://www.raa.se/app/uploads/2024/01/Birka_Sigtuna_och_Medelpad_glimtar_fran.pdf#page=5
+I17,Y-Lt,Y,Long t,upright,layout,https://www.raa.se/app/uploads/2024/01/Birka_Sigtuna_och_Medelpad_glimtar_fran.pdf#page=5
+I17,F-17,F,Tir,upright,layout,https://langeslag.uni-goettingen.de/oe15/slides/02_Language.and.Literature.pdf#page=4
+I17,P-t,P,t,upright,layout,https://www.journals.uc.edu/index.php/vl/article/download/5158/4022/6835#page=18
+I18,F-18,F,Beorc,upright,scaled coordinates,https://langeslag.uni-goettingen.de/oe15/slides/02_Language.and.Literature.pdf#page=4
+I18,P-b,P,b,upright,scaled coordinates,https://www.journals.uc.edu/index.php/vl/article/download/5158/4022/6835#page=18
+I19,F-19,F,Eh,upright,layout,https://langeslag.uni-goettingen.de/oe15/slides/02_Language.and.Literature.pdf#page=4
+I20,F-20,F,Mann,upright,layout,https://langeslag.uni-goettingen.de/oe15/slides/02_Language.and.Literature.pdf#page=4
+I21,Y-Ll,Y,Long l,upright,layout,https://www.raa.se/app/uploads/2024/01/Birka_Sigtuna_och_Medelpad_glimtar_fran.pdf#page=5
+I21,Y-Sl,Y,Short l,upright,layout,https://www.raa.se/app/uploads/2024/01/Birka_Sigtuna_och_Medelpad_glimtar_fran.pdf#page=5
+I21,F-21,F,Lagu,upright,layout,https://langeslag.uni-goettingen.de/oe15/slides/02_Language.and.Literature.pdf#page=4
+I21,M-l,M,l,upright,layout,https://www.raa.se/app/uploads/2020/12/Medeltida-runor-NY-scaled.jpg
+I21,K-l,K,l,upright,layout,https://www.raa.se/app/uploads/2020/09/Kensingtonalfabetet-olika-varianter-768x558-1.jpg
+I21,P-l,P,l,upright,layout,https://www.journals.uc.edu/index.php/vl/article/download/5158/4022/6835#page=18
+I21,Y-St,Y,Short t,mirror,layout,https://www.raa.se/app/uploads/2024/01/Birka_Sigtuna_och_Medelpad_glimtar_fran.pdf#page=5
+I21,M-t,M,t,mirror,layout,https://www.raa.se/app/uploads/2020/12/Medeltida-runor-NY-scaled.jpg
+I21,M-c,M,c,mirror + 180,layout,https://www.raa.se/app/uploads/2020/12/Medeltida-runor-NY-scaled.jpg
+I21,M-z,M,z,mirror + 180,layout,https://www.raa.se/app/uploads/2020/12/Medeltida-runor-NY-scaled.jpg
+I23,F-23,F,Ethel,upright,layout,https://langeslag.uni-goettingen.de/oe15/slides/02_Language.and.Literature.pdf#page=4
+I24,F-24,F,Daeg,upright,layout,https://langeslag.uni-goettingen.de/oe15/slides/02_Language.and.Literature.pdf#page=4
+I25,I25R,B,"Swastika, other hand",mirror,scaled coordinates,https://www.shieldmaidenssanctum.com/blog/2019/3/12/the-elder-futhark-runes-and-their-meanings
+I25R,I25,B,Swastika,mirror,scaled coordinates,https://www.shieldmaidenssanctum.com/blog/2019/3/12/the-elder-futhark-runes-and-their-meanings
+S012A,Y-Lo,Y,Long o,upright,layout,https://www.raa.se/app/uploads/2024/01/Birka_Sigtuna_och_Medelpad_glimtar_fran.pdf#page=5
+S012A,M-oe,M,oe,mirror,layout,https://www.raa.se/app/uploads/2020/12/Medeltida-runor-NY-scaled.jpg
+S012B,Y-Lo,Y,Long o,upright,layout,https://www.raa.se/app/uploads/2024/01/Birka_Sigtuna_och_Medelpad_glimtar_fran.pdf#page=5
+S012B,M-oe,M,oe,mirror,layout,https://www.raa.se/app/uploads/2020/12/Medeltida-runor-NY-scaled.jpg
+S017A,Y-Lt,Y,Long t,upright,layout,https://www.raa.se/app/uploads/2024/01/Birka_Sigtuna_och_Medelpad_glimtar_fran.pdf#page=5
+S017A,F-17,F,Tir,upright,layout,https://langeslag.uni-goettingen.de/oe15/slides/02_Language.and.Literature.pdf#page=4
+S017A,P-t,P,t,upright,layout,https://www.journals.uc.edu/index.php/vl/article/download/5158/4022/6835#page=18
+S017A,I17,B,Tiwaz,upright,layout,https://www.shieldmaidenssanctum.com/blog/2019/3/12/the-elder-futhark-runes-and-their-meanings
+S017B,Y-Lt,Y,Long t,upright,layout,https://www.raa.se/app/uploads/2024/01/Birka_Sigtuna_och_Medelpad_glimtar_fran.pdf#page=5
+S017B,F-17,F,Tir,upright,layout,https://langeslag.uni-goettingen.de/oe15/slides/02_Language.and.Literature.pdf#page=4
+S017B,P-t,P,t,upright,layout,https://www.journals.uc.edu/index.php/vl/article/download/5158/4022/6835#page=18
+S017B,I17,B,Tiwaz,upright,layout,https://www.shieldmaidenssanctum.com/blog/2019/3/12/the-elder-futhark-runes-and-their-meanings
+S033A,Y-Lk,Y,Long k,upright,layout,https://www.raa.se/app/uploads/2024/01/Birka_Sigtuna_och_Medelpad_glimtar_fran.pdf#page=5
+S033A,Y-Sk,Y,Short k,upright,layout,https://www.raa.se/app/uploads/2024/01/Birka_Sigtuna_och_Medelpad_glimtar_fran.pdf#page=5
+S033A,H-n,H,Hassela n,upright,layout,https://www.raa.se/in-english/kensington-runes-in-halsingland/
+S033A,P-k,P,k,upright,layout,https://www.journals.uc.edu/index.php/vl/article/download/5158/4022/6835#page=18
+S033A,Y-Sa,Y,Short a,180,layout,https://www.raa.se/app/uploads/2024/01/Birka_Sigtuna_och_Medelpad_glimtar_fran.pdf#page=5
+S033A,M-a,M,a,180,layout,https://www.raa.se/app/uploads/2020/12/Medeltida-runor-NY-scaled.jpg
+S033A,Y-Sn,Y,Short n,mirror + 180,layout,https://www.raa.se/app/uploads/2024/01/Birka_Sigtuna_och_Medelpad_glimtar_fran.pdf#page=5
+S033A,F-06,F,Cen,mirror + 180,layout,https://langeslag.uni-goettingen.de/oe15/slides/02_Language.and.Literature.pdf#page=4
+S033A,M-n,M,n,mirror + 180,layout,https://www.raa.se/app/uploads/2020/12/Medeltida-runor-NY-scaled.jpg
+S033A,P-n1,P,n • short,mirror + 180,layout,https://www.journals.uc.edu/index.php/vl/article/download/5158/4022/6835#page=18
+S033B,Y-Lk,Y,Long k,upright,layout,https://www.raa.se/app/uploads/2024/01/Birka_Sigtuna_och_Medelpad_glimtar_fran.pdf#page=5
+S033B,Y-Sk,Y,Short k,upright,layout,https://www.raa.se/app/uploads/2024/01/Birka_Sigtuna_och_Medelpad_glimtar_fran.pdf#page=5
+S033B,H-n,H,Hassela n,upright,layout,https://www.raa.se/in-english/kensington-runes-in-halsingland/
+S033B,P-k,P,k,upright,layout,https://www.journals.uc.edu/index.php/vl/article/download/5158/4022/6835#page=18
+S033B,Y-Sa,Y,Short a,180,layout,https://www.raa.se/app/uploads/2024/01/Birka_Sigtuna_och_Medelpad_glimtar_fran.pdf#page=5
+S033B,M-a,M,a,180,layout,https://www.raa.se/app/uploads/2020/12/Medeltida-runor-NY-scaled.jpg
+S033B,Y-Sn,Y,Short n,mirror + 180,layout,https://www.raa.se/app/uploads/2024/01/Birka_Sigtuna_och_Medelpad_glimtar_fran.pdf#page=5
+S033B,F-06,F,Cen,mirror + 180,layout,https://langeslag.uni-goettingen.de/oe15/slides/02_Language.and.Literature.pdf#page=4
+S033B,M-n,M,n,mirror + 180,layout,https://www.raa.se/app/uploads/2020/12/Medeltida-runor-NY-scaled.jpg
+S033B,P-n1,P,n • short,mirror + 180,layout,https://www.journals.uc.edu/index.php/vl/article/download/5158/4022/6835#page=18
+S072A,Y-Sh,Y,Short h,upright,layout,https://www.raa.se/app/uploads/2024/01/Birka_Sigtuna_och_Medelpad_glimtar_fran.pdf#page=5
+S072A,Y-Sm,Y,Short m,upright,layout,https://www.raa.se/app/uploads/2024/01/Birka_Sigtuna_och_Medelpad_glimtar_fran.pdf#page=5
+S072A,M-e2,M,e • second form,upright,layout,https://www.raa.se/app/uploads/2020/12/Medeltida-runor-NY-scaled.jpg
+S072A,K-e,K,e,upright,layout,https://www.raa.se/app/uploads/2020/09/Kensingtonalfabetet-olika-varianter-768x558-1.jpg
+S072B,Y-Sh,Y,Short h,upright,layout,https://www.raa.se/app/uploads/2024/01/Birka_Sigtuna_och_Medelpad_glimtar_fran.pdf#page=5
+S072B,Y-Sm,Y,Short m,upright,layout,https://www.raa.se/app/uploads/2024/01/Birka_Sigtuna_och_Medelpad_glimtar_fran.pdf#page=5
+S072B,M-e2,M,e • second form,upright,layout,https://www.raa.se/app/uploads/2020/12/Medeltida-runor-NY-scaled.jpg
+S072B,K-e,K,e,upright,layout,https://www.raa.se/app/uploads/2020/09/Kensingtonalfabetet-olika-varianter-768x558-1.jpg

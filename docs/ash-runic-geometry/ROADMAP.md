@@ -53,6 +53,10 @@ The 0.5.0 work replaces the previous queue. Source collection, design intent and
 
 The [existing record](studies/ARG-01/README.md) is retained with further work deferred. Its former requirements apply only to that earlier study.
 
+## Exploratory register
+
+The [first register](register/v1/README.md) records the 25-input chart experiment separately from the five angle studies. It preserves both crossing conventions, the original mask comparison, the three repeated drawing pairs and a sourced review of four layout parallels. The [archive](register/v1/ASH-Runic-Archive-v1.zip) includes the earlier experiments and a blank log for later comparisons. Worldwide identification remains open.
+
 ## Additional studies
 
 ARG-00, 15, 18 and 20 retain their completed scopes. The earlier versions of ARG-01–14, 16, 17 and 19 are deferred. Their published results and original criteria remain intact. Useful geometric questions from those plans now have separate tests above.

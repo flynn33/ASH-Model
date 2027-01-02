@@ -6,6 +6,10 @@ What information do angles carry when we follow them from one intersection to th
 
 [Current roadmap](ROADMAP.md#next-research-phases) · [Five investigation plans](plans/README.md) · [Fixed geometry inputs](plans/geometry-inputs.json) · [Findings](studies/progress.md) · [ASH mathematics](MATHEMATICS.md)
 
+## [ASH Runic Register v1](register/v1/README.md)
+
+Explore [all 25 inputs](register/v1/ASH-25-Fieldbook.pdf) or look up a result in the [illustrated register](register/v1/ASH-Runic-Register-v1.pdf). The [complete table](register/v1/occurrences.csv) preserves 800 ASH cases and 50 separate control calculations. The [169 open states](register/v1/open-states.csv) have no parallel in the selected sample. The comparison uses a full chart and a separate symbol, leaving the registered eight-position studies below intact.
+
 ## [Five completed studies](studies/findings.md)
 
 With contact order and angles, every relative direction was recoverable in the 17 complete graph assignments. Proportions remained free at seven of eight positions. The ASH filter abstained throughout the separate prediction test. [Reproduce the calculations](studies/findings.md#reproduce-the-five-studies).

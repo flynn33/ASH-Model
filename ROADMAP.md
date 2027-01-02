@@ -148,6 +148,7 @@ Primary roadmap sources:
 | ARG-23 | Reconstruction from angles | `complete` | 2027-01-02 | [Results](docs/ash-runic-geometry/studies/ARG-23/README.md) |
 | ARG-24 | ASH comparison against geometric relationships | `complete` | 2027-01-02 | [Results](docs/ash-runic-geometry/studies/ARG-24/limitations.md) |
 | ARG-25 | Masked direction prediction | `complete` | 2027-01-02 | [Results](docs/ash-runic-geometry/studies/ARG-25/report.md) |
+| Register v1 | Exploratory 25-input runic register | `complete` | 2027-01-02 | [Results and archive](docs/ash-runic-geometry/register/v1/README.md), [checks](tests/runic/test_register_v1.py) |
 
 Supplemental R012-R016 science-remediation evidence:
 
@@ -180,6 +181,7 @@ Priority interpretation:
 
 ### 2027-01-02
 
+- Published the [exploratory runic register](docs/ash-runic-geometry/register/v1/README.md) and its original experiment archives. Run `python3.12 -m pytest tests/runic/test_register_v1.py` to check the preserved copies, input geometry, translations and comparison sets.
 - Completed ARG-21 through ARG-25. [Summary, scope and replay commands](docs/ash-runic-geometry/studies/findings.md).
 
 - Completed ARG-15 for the registered geometry comparisons and ARG-18 for constructed paths. Run `python3.12 -m tools.runic.arg15 --check`, `python3.12 -m tools.runic.arg18 --check` and `python3.12 -m tools.runic.followup --check`. The [contact review](docs/ash-runic-geometry/studies/ARG-01/contact-followup.md) recorded an unresolved case. No historical encoding or dimensional preference follows.

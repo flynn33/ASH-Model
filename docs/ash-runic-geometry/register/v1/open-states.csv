@@ -1,0 +1,170 @@
+state,word,category,earlier_24_output,drawings,external_screen,ash_occurrences,control_occurrences,features
+S006,000000110,unassigned both,True,S006A S006B,no external layout in sample,4,0,distinct parallel lines | cycle
+S015,000001111,unassigned both,True,S015A S015B,no external layout in sample,4,0,two opposite pairs | distinct parallel lines | cycle
+S018,000010010,unassigned both,True,S018A S018B,no external layout in sample,4,0,three or more rays with reflex sector | cycle
+S020,000010100,unassigned both,True,S020A S020B,no external layout in sample,6,4,three or more rays with reflex sector | distinct parallel lines
+S027,000011011,unassigned both,True,S027A S027B,no external layout in sample,4,0,three or more rays with reflex sector | two opposite pairs | cycle
+S029,000011101,unassigned both,True,S029A S029B,no external layout in sample,4,2,three or more rays with reflex sector | two opposite pairs | distinct parallel lines
+S034,000100010,unassigned both,True,S034A S034B,no external layout in sample,2,0,three rays with continuation | cycle
+S039,000100111,unassigned both,True,S039A S039B,no external layout in sample,2,0,three rays with continuation | distinct parallel lines | cycle
+S040,000101000,unassigned both,True,S040A S040B,no external layout in sample,7,0,three rays with continuation | two opposite pairs
+S043,000101011,unassigned both,True,S043A S043B,no external layout in sample,3,0,three rays with continuation | two opposite pairs | cycle
+S045,000101101,unassigned both,True,S045A S045B,no external layout in sample,2,0,three rays with continuation | two opposite pairs | distinct parallel lines
+S048,000110000,unassigned both,True,S048A S048B,no external layout in sample,2,2,three rays with continuation | three or more rays with reflex sector
+S053,000110101,unassigned both,True,S053A S053B,no external layout in sample,7,0,three rays with continuation | three or more rays with reflex sector | distinct parallel lines
+S054,000110110,unassigned both,True,S054A S054B,no external layout in sample,3,0,three rays with continuation | three or more rays with reflex sector | distinct parallel lines | cycle
+S057,000111001,unassigned both,True,S057A S057B,no external layout in sample,8,0,three rays with continuation | three or more rays with reflex sector | two opposite pairs
+S058,000111010,unassigned both,True,S058A S058B,no external layout in sample,2,0,three rays with continuation | three or more rays with reflex sector | two opposite pairs | cycle
+S060,000111100,unassigned both,True,S060A S060B,no external layout in sample,4,2,three rays with continuation | three or more rays with reflex sector | two opposite pairs | distinct parallel lines
+S063,000111111,unassigned both,True,S063A S063B,no external layout in sample,2,0,three rays with continuation | three or more rays with reflex sector | two opposite pairs | distinct parallel lines | cycle
+S066,001000010,unassigned both,True,S066A S066B,no external layout in sample,2,0,perpendicular rays | cycle
+S083,001010011,unassigned both,True,S083A S083B,no external layout in sample,3,2,perpendicular rays | three or more rays with reflex sector | cycle
+S085,001010101,unassigned both,True,S085A S085B,no external layout in sample,2,0,perpendicular rays | three or more rays with reflex sector | distinct parallel lines
+S089,001011001,unassigned both,True,S089A S089B,no external layout in sample,4,0,perpendicular rays | three or more rays with reflex sector | two opposite pairs
+S090,001011010,unassigned both,True,S090A S090B,no external layout in sample,2,0,perpendicular rays | three or more rays with reflex sector | two opposite pairs | cycle
+S092,001011100,unassigned both,True,S092A S092B,no external layout in sample,8,0,perpendicular rays | three or more rays with reflex sector | two opposite pairs | distinct parallel lines
+S095,001011111,unassigned both,True,S095A S095B,no external layout in sample,2,0,perpendicular rays | three or more rays with reflex sector | two opposite pairs | distinct parallel lines | cycle
+S101,001100101,unassigned both,True,S101A S101B,no external layout in sample,4,0,perpendicular rays | three rays with continuation | distinct parallel lines
+S105,001101001,unassigned both,True,S105A S105B,no external layout in sample,4,0,perpendicular rays | three rays with continuation | two opposite pairs
+S106,001101010,unassigned both,True,S106A S106B,no external layout in sample,4,0,perpendicular rays | three rays with continuation | two opposite pairs | cycle
+S108,001101100,unassigned both,True,S108A S108B,no external layout in sample,6,0,perpendicular rays | three rays with continuation | two opposite pairs | distinct parallel lines
+S113,001110001,unassigned both,True,S113A S113B,no external layout in sample,6,0,perpendicular rays | three rays with continuation | three or more rays with reflex sector
+S116,001110100,unassigned both,True,S116A S116B,no external layout in sample,4,0,perpendicular rays | three rays with continuation | three or more rays with reflex sector | distinct parallel lines
+S119,001110111,unassigned both,True,S119A S119B,no external layout in sample,4,2,perpendicular rays | three rays with continuation | three or more rays with reflex sector | distinct parallel lines | cycle
+S120,001111000,unassigned both,True,S120A S120B,no external layout in sample,4,0,perpendicular rays | three rays with continuation | three or more rays with reflex sector | two opposite pairs
+S126,001111110,unassigned both,True,S126A S126B,no external layout in sample,4,0,perpendicular rays | three rays with continuation | three or more rays with reflex sector | two opposite pairs | distinct parallel lines | cycle
+S129,010000001,unassigned both,True,S129A S129B,no external layout in sample,7,0,obtuse bend
+S130,010000010,unassigned both,True,S130A S130B,no external layout in sample,3,0,obtuse bend | cycle
+S132,010000100,unassigned both,True,S132A S132B,no external layout in sample,2,0,obtuse bend | distinct parallel lines
+S136,010001000,unassigned both,True,S136A S136B,no external layout in sample,4,0,obtuse bend | two opposite pairs
+S139,010001011,unassigned both,True,S139A S139B,no external layout in sample,2,0,obtuse bend | two opposite pairs | cycle
+S141,010001101,unassigned both,True,S141A S141B,no external layout in sample,8,0,obtuse bend | two opposite pairs | distinct parallel lines
+S142,010001110,unassigned both,True,S142A S142B,no external layout in sample,2,0,obtuse bend | two opposite pairs | distinct parallel lines | cycle
+S144,010010000,unassigned both,True,S144A S144B,no external layout in sample,8,0,obtuse bend | three or more rays with reflex sector
+S147,010010011,unassigned both,True,S147A S147B,no external layout in sample,2,0,obtuse bend | three or more rays with reflex sector | cycle
+S149,010010101,unassigned both,True,S149A S149B,no external layout in sample,4,0,obtuse bend | three or more rays with reflex sector | distinct parallel lines
+S150,010010110,unassigned both,True,S150A S150B,no external layout in sample,2,0,obtuse bend | three or more rays with reflex sector | distinct parallel lines | cycle
+S153,010011001,unassigned both,True,S153A S153B,no external layout in sample,2,0,obtuse bend | three or more rays with reflex sector | two opposite pairs
+S156,010011100,unassigned both,True,S156A S156B,no external layout in sample,7,0,obtuse bend | three or more rays with reflex sector | two opposite pairs | distinct parallel lines
+S159,010011111,unassigned both,True,S159A S159B,no external layout in sample,3,0,obtuse bend | three or more rays with reflex sector | two opposite pairs | distinct parallel lines | cycle
+S160,010100000,unassigned both,True,S160A S160B,no external layout in sample,6,0,obtuse bend | three rays with continuation
+S165,010100101,unassigned both,True,S165A S165B,no external layout in sample,4,0,obtuse bend | three rays with continuation | distinct parallel lines
+S166,010100110,unassigned both,True,S166A S166B,no external layout in sample,4,0,obtuse bend | three rays with continuation | distinct parallel lines | cycle
+S169,010101001,unassigned both,True,S169A S169B,no external layout in sample,4,0,obtuse bend | three rays with continuation | two opposite pairs
+S175,010101111,unassigned both,True,S175A S175B,no external layout in sample,4,0,obtuse bend | three rays with continuation | two opposite pairs | distinct parallel lines | cycle
+S178,010110010,unassigned both,True,S178A S178B,no external layout in sample,4,0,obtuse bend | three rays with continuation | three or more rays with reflex sector | cycle
+S180,010110100,unassigned both,True,S180A S180B,no external layout in sample,4,0,obtuse bend | three rays with continuation | three or more rays with reflex sector | distinct parallel lines
+S184,010111000,unassigned both,True,S184A S184B,no external layout in sample,4,0,obtuse bend | three rays with continuation | three or more rays with reflex sector | two opposite pairs
+S187,010111011,unassigned both,True,S187A S187B,no external layout in sample,4,0,obtuse bend | three rays with continuation | three or more rays with reflex sector | two opposite pairs | cycle
+S189,010111101,unassigned both,True,S189A S189B,no external layout in sample,6,0,obtuse bend | three rays with continuation | three or more rays with reflex sector | two opposite pairs | distinct parallel lines
+S192,011000000,unassigned both,True,S192A S192B,no external layout in sample,4,0,obtuse bend | perpendicular rays
+S195,011000011,unassigned both,True,S195A S195B,no external layout in sample,4,0,obtuse bend | perpendicular rays | cycle
+S197,011000101,unassigned both,True,S197A S197B,no external layout in sample,6,0,obtuse bend | perpendicular rays | distinct parallel lines
+S202,011001010,unassigned both,True,S202A S202B,no external layout in sample,4,0,obtuse bend | perpendicular rays | two opposite pairs | cycle
+S204,011001100,unassigned both,True,S204A S204B,no external layout in sample,4,0,obtuse bend | perpendicular rays | two opposite pairs | distinct parallel lines
+S209,011010001,unassigned both,True,S209A S209B,no external layout in sample,4,0,obtuse bend | perpendicular rays | three or more rays with reflex sector
+S215,011010111,unassigned both,True,S215A S215B,no external layout in sample,4,2,obtuse bend | perpendicular rays | three or more rays with reflex sector | distinct parallel lines | cycle
+S216,011011000,unassigned both,True,S216A S216B,no external layout in sample,6,0,obtuse bend | perpendicular rays | three or more rays with reflex sector | two opposite pairs
+S221,011011101,unassigned both,True,S221A S221B,no external layout in sample,4,0,obtuse bend | perpendicular rays | three or more rays with reflex sector | two opposite pairs | distinct parallel lines
+S222,011011110,unassigned both,True,S222A S222B,no external layout in sample,4,0,obtuse bend | perpendicular rays | three or more rays with reflex sector | two opposite pairs | distinct parallel lines | cycle
+S225,011100001,unassigned both,True,S225A S225B,no external layout in sample,2,0,obtuse bend | perpendicular rays | three rays with continuation
+S228,011100100,unassigned both,True,S228A S228B,no external layout in sample,7,0,obtuse bend | perpendicular rays | three rays with continuation | distinct parallel lines
+S231,011100111,unassigned both,True,S231A S231B,no external layout in sample,3,0,obtuse bend | perpendicular rays | three rays with continuation | distinct parallel lines | cycle
+S232,011101000,unassigned both,True,S232A S232B,no external layout in sample,8,0,obtuse bend | perpendicular rays | three rays with continuation | two opposite pairs
+S235,011101011,unassigned both,True,S235A S235B,no external layout in sample,2,0,obtuse bend | perpendicular rays | three rays with continuation | two opposite pairs | cycle
+S237,011101101,unassigned both,True,S237A S237B,no external layout in sample,4,0,obtuse bend | perpendicular rays | three rays with continuation | two opposite pairs | distinct parallel lines
+S238,011101110,unassigned both,True,S238A S238B,no external layout in sample,2,0,obtuse bend | perpendicular rays | three rays with continuation | two opposite pairs | distinct parallel lines | cycle
+S240,011110000,unassigned both,True,S240A S240B,no external layout in sample,4,0,obtuse bend | perpendicular rays | three rays with continuation | three or more rays with reflex sector
+S243,011110011,unassigned both,True,S243A S243B,no external layout in sample,2,0,obtuse bend | perpendicular rays | three rays with continuation | three or more rays with reflex sector | cycle
+S245,011110101,unassigned both,True,S245A S245B,no external layout in sample,8,0,obtuse bend | perpendicular rays | three rays with continuation | three or more rays with reflex sector | distinct parallel lines
+S246,011110110,unassigned both,True,S246A S246B,no external layout in sample,2,0,obtuse bend | perpendicular rays | three rays with continuation | three or more rays with reflex sector | distinct parallel lines | cycle
+S249,011111001,unassigned both,True,S249A S249B,no external layout in sample,7,0,obtuse bend | perpendicular rays | three rays with continuation | three or more rays with reflex sector | two opposite pairs
+S250,011111010,unassigned both,True,S250A S250B,no external layout in sample,3,0,obtuse bend | perpendicular rays | three rays with continuation | three or more rays with reflex sector | two opposite pairs | cycle
+S252,011111100,unassigned both,True,S252A S252B,no external layout in sample,2,0,obtuse bend | perpendicular rays | three rays with continuation | three or more rays with reflex sector | two opposite pairs | distinct parallel lines
+S263,100000111,unassigned both,True,S263A S263B,no external layout in sample,3,0,acute bend | distinct parallel lines | cycle
+S264,100001000,unassigned both,True,S264A S264B,no external layout in sample,8,0,acute bend | two opposite pairs
+S267,100001011,unassigned both,True,S267A S267B,no external layout in sample,2,0,acute bend | two opposite pairs | cycle
+S269,100001101,unassigned both,True,S269A S269B,no external layout in sample,4,0,acute bend | two opposite pairs | distinct parallel lines
+S270,100001110,unassigned both,True,S270A S270B,no external layout in sample,2,0,acute bend | two opposite pairs | distinct parallel lines | cycle
+S272,100010000,unassigned both,True,S272A S272B,no external layout in sample,4,0,acute bend | three or more rays with reflex sector
+S275,100010011,unassigned both,True,S275A S275B,no external layout in sample,2,4,acute bend | three or more rays with reflex sector | cycle
+S277,100010101,unassigned both,True,S277A S277B,no external layout in sample,8,2,acute bend | three or more rays with reflex sector | distinct parallel lines
+S278,100010110,unassigned both,True,S278A S278B,no external layout in sample,2,4,acute bend | three or more rays with reflex sector | distinct parallel lines | cycle
+S281,100011001,unassigned both,True,S281A S281B,no external layout in sample,7,0,acute bend | three or more rays with reflex sector | two opposite pairs
+S282,100011010,unassigned both,True,S282A S282B,no external layout in sample,3,0,acute bend | three or more rays with reflex sector | two opposite pairs | cycle
+S284,100011100,unassigned both,True,S284A S284B,no external layout in sample,2,1,acute bend | three or more rays with reflex sector | two opposite pairs | distinct parallel lines
+S288,100100000,unassigned both,True,S288A S288B,no external layout in sample,4,0,acute bend | three rays with continuation
+S291,100100011,unassigned both,True,S291A S291B,no external layout in sample,4,0,acute bend | three rays with continuation | cycle
+S298,100101010,unassigned both,True,S298A S298B,no external layout in sample,4,0,acute bend | three rays with continuation | two opposite pairs | cycle
+S300,100101100,unassigned both,True,S300A S300B,no external layout in sample,4,0,acute bend | three rays with continuation | two opposite pairs | distinct parallel lines
+S305,100110001,unassigned both,True,S305A S305B,no external layout in sample,4,2,acute bend | three rays with continuation | three or more rays with reflex sector
+S311,100110111,unassigned both,True,S311A S311B,no external layout in sample,4,0,acute bend | three rays with continuation | three or more rays with reflex sector | distinct parallel lines | cycle
+S312,100111000,unassigned both,True,S312A S312B,no external layout in sample,6,0,acute bend | three rays with continuation | three or more rays with reflex sector | two opposite pairs
+S317,100111101,unassigned both,True,S317A S317B,no external layout in sample,4,0,acute bend | three rays with continuation | three or more rays with reflex sector | two opposite pairs | distinct parallel lines
+S318,100111110,unassigned both,True,S318A S318B,no external layout in sample,4,0,acute bend | three rays with continuation | three or more rays with reflex sector | two opposite pairs | distinct parallel lines | cycle
+S320,101000000,unassigned both,True,S320A S320B,no external layout in sample,6,0,acute bend | perpendicular rays
+S329,101001001,unassigned both,True,S329A S329B,no external layout in sample,4,0,acute bend | perpendicular rays | two opposite pairs
+S338,101010010,unassigned both,True,S338A S338B,no external layout in sample,4,2,acute bend | perpendicular rays | three or more rays with reflex sector | cycle
+S340,101010100,unassigned both,True,S340A S340B,no external layout in sample,4,0,acute bend | perpendicular rays | three or more rays with reflex sector | distinct parallel lines
+S344,101011000,unassigned both,True,S344A S344B,no external layout in sample,4,0,acute bend | perpendicular rays | three or more rays with reflex sector | two opposite pairs
+S347,101011011,unassigned both,True,S347A S347B,no external layout in sample,4,4,acute bend | perpendicular rays | three or more rays with reflex sector | two opposite pairs | cycle
+S349,101011101,unassigned both,True,S349A S349B,no external layout in sample,6,0,acute bend | perpendicular rays | three or more rays with reflex sector | two opposite pairs | distinct parallel lines
+S353,101100001,unassigned both,True,S353A S353B,no external layout in sample,7,0,acute bend | perpendicular rays | three rays with continuation
+S356,101100100,unassigned both,True,S356A S356B,no external layout in sample,2,0,acute bend | perpendicular rays | three rays with continuation | distinct parallel lines
+S360,101101000,unassigned both,True,S360A S360B,no external layout in sample,4,0,acute bend | perpendicular rays | three rays with continuation | two opposite pairs
+S363,101101011,unassigned both,True,S363A S363B,no external layout in sample,2,0,acute bend | perpendicular rays | three rays with continuation | two opposite pairs | cycle
+S365,101101101,unassigned both,True,S365A S365B,no external layout in sample,8,0,acute bend | perpendicular rays | three rays with continuation | two opposite pairs | distinct parallel lines
+S368,101110000,unassigned both,True,S368A S368B,no external layout in sample,8,0,acute bend | perpendicular rays | three rays with continuation | three or more rays with reflex sector
+S371,101110011,unassigned both,True,S371A S371B,no external layout in sample,2,0,acute bend | perpendicular rays | three rays with continuation | three or more rays with reflex sector | cycle
+S373,101110101,unassigned both,True,S373A S373B,no external layout in sample,4,0,acute bend | perpendicular rays | three rays with continuation | three or more rays with reflex sector | distinct parallel lines
+S374,101110110,unassigned both,True,S374A S374B,no external layout in sample,2,4,acute bend | perpendicular rays | three rays with continuation | three or more rays with reflex sector | distinct parallel lines | cycle
+S377,101111001,unassigned both,True,S377A S377B,no external layout in sample,2,0,acute bend | perpendicular rays | three rays with continuation | three or more rays with reflex sector | two opposite pairs
+S380,101111100,unassigned both,True,S380A S380B,no external layout in sample,7,0,acute bend | perpendicular rays | three rays with continuation | three or more rays with reflex sector | two opposite pairs | distinct parallel lines
+S383,101111111,unassigned both,True,S383A S383B,no external layout in sample,3,0,acute bend | perpendicular rays | three rays with continuation | three or more rays with reflex sector | two opposite pairs | distinct parallel lines | cycle
+S387,110000011,unassigned both,True,S387A S387B,no external layout in sample,4,0,acute bend | obtuse bend | cycle
+S393,110001001,unassigned both,True,S393A S393B,no external layout in sample,4,0,acute bend | obtuse bend | two opposite pairs
+S394,110001010,unassigned both,True,S394A S394B,no external layout in sample,4,0,acute bend | obtuse bend | two opposite pairs | cycle
+S396,110001100,unassigned both,True,S396A S396B,no external layout in sample,6,0,acute bend | obtuse bend | two opposite pairs | distinct parallel lines
+S401,110010001,unassigned both,True,S401A S401B,no external layout in sample,6,0,acute bend | obtuse bend | three or more rays with reflex sector
+S404,110010100,unassigned both,True,S404A S404B,no external layout in sample,4,0,acute bend | obtuse bend | three or more rays with reflex sector | distinct parallel lines
+S407,110010111,unassigned both,True,S407A S407B,no external layout in sample,4,0,acute bend | obtuse bend | three or more rays with reflex sector | distinct parallel lines | cycle
+S408,110011000,unassigned both,True,S408A S408B,no external layout in sample,4,0,acute bend | obtuse bend | three or more rays with reflex sector | two opposite pairs
+S414,110011110,unassigned both,True,S414A S414B,no external layout in sample,4,0,acute bend | obtuse bend | three or more rays with reflex sector | two opposite pairs | distinct parallel lines | cycle
+S417,110100001,unassigned both,True,S417A S417B,no external layout in sample,8,0,acute bend | obtuse bend | three rays with continuation
+S418,110100010,unassigned both,True,S418A S418B,no external layout in sample,2,0,acute bend | obtuse bend | three rays with continuation | cycle
+S420,110100100,unassigned both,True,S420A S420B,no external layout in sample,4,0,acute bend | obtuse bend | three rays with continuation | distinct parallel lines
+S423,110100111,unassigned both,True,S423A S423B,no external layout in sample,2,0,acute bend | obtuse bend | three rays with continuation | distinct parallel lines | cycle
+S424,110101000,unassigned both,True,S424A S424B,no external layout in sample,2,0,acute bend | obtuse bend | three rays with continuation | two opposite pairs
+S429,110101101,unassigned both,True,S429A S429B,no external layout in sample,7,0,acute bend | obtuse bend | three rays with continuation | two opposite pairs | distinct parallel lines
+S430,110101110,unassigned both,True,S430A S430B,no external layout in sample,3,0,acute bend | obtuse bend | three rays with continuation | two opposite pairs | distinct parallel lines | cycle
+S432,110110000,unassigned both,True,S432A S432B,no external layout in sample,7,0,acute bend | obtuse bend | three rays with continuation | three or more rays with reflex sector
+S435,110110011,unassigned both,True,S435A S435B,no external layout in sample,3,0,acute bend | obtuse bend | three rays with continuation | three or more rays with reflex sector | cycle
+S437,110110101,unassigned both,True,S437A S437B,no external layout in sample,2,0,acute bend | obtuse bend | three rays with continuation | three or more rays with reflex sector | distinct parallel lines
+S441,110111001,unassigned both,True,S441A S441B,no external layout in sample,4,0,acute bend | obtuse bend | three rays with continuation | three or more rays with reflex sector | two opposite pairs
+S442,110111010,unassigned both,True,S442A S442B,no external layout in sample,2,0,acute bend | obtuse bend | three rays with continuation | three or more rays with reflex sector | two opposite pairs | cycle
+S444,110111100,unassigned both,True,S444A S444B,no external layout in sample,8,0,acute bend | obtuse bend | three rays with continuation | three or more rays with reflex sector | two opposite pairs | distinct parallel lines
+S447,110111111,unassigned both,True,S447A S447B,no external layout in sample,2,0,acute bend | obtuse bend | three rays with continuation | three or more rays with reflex sector | two opposite pairs | distinct parallel lines | cycle
+S449,111000001,unassigned both,True,S449A S449B,no external layout in sample,4,0,acute bend | obtuse bend | perpendicular rays
+S450,111000010,unassigned both,True,S450A S450B,no external layout in sample,2,0,acute bend | obtuse bend | perpendicular rays | cycle
+S452,111000100,unassigned both,True,S452A S452B,no external layout in sample,8,0,acute bend | obtuse bend | perpendicular rays | distinct parallel lines
+S455,111000111,unassigned both,True,S455A S455B,no external layout in sample,2,0,acute bend | obtuse bend | perpendicular rays | distinct parallel lines | cycle
+S456,111001000,unassigned both,True,S456A S456B,no external layout in sample,7,0,acute bend | obtuse bend | perpendicular rays | two opposite pairs
+S459,111001011,unassigned both,True,S459A S459B,no external layout in sample,3,0,acute bend | obtuse bend | perpendicular rays | two opposite pairs | cycle
+S461,111001101,unassigned both,True,S461A S461B,no external layout in sample,2,0,acute bend | obtuse bend | perpendicular rays | two opposite pairs | distinct parallel lines
+S464,111010000,unassigned both,True,S464A S464B,no external layout in sample,2,0,acute bend | obtuse bend | perpendicular rays | three or more rays with reflex sector
+S469,111010101,unassigned both,True,S469A S469B,no external layout in sample,7,0,acute bend | obtuse bend | perpendicular rays | three or more rays with reflex sector | distinct parallel lines
+S470,111010110,unassigned both,True,S470A S470B,no external layout in sample,3,0,acute bend | obtuse bend | perpendicular rays | three or more rays with reflex sector | distinct parallel lines | cycle
+S473,111011001,unassigned both,True,S473A S473B,no external layout in sample,8,0,acute bend | obtuse bend | perpendicular rays | three or more rays with reflex sector | two opposite pairs
+S474,111011010,unassigned both,True,S474A S474B,no external layout in sample,2,0,acute bend | obtuse bend | perpendicular rays | three or more rays with reflex sector | two opposite pairs | cycle
+S476,111011100,unassigned both,True,S476A S476B,no external layout in sample,4,0,acute bend | obtuse bend | perpendicular rays | three or more rays with reflex sector | two opposite pairs | distinct parallel lines
+S479,111011111,unassigned both,True,S479A S479B,no external layout in sample,2,0,acute bend | obtuse bend | perpendicular rays | three or more rays with reflex sector | two opposite pairs | distinct parallel lines | cycle
+S480,111100000,unassigned both,True,S480A S480B,no external layout in sample,4,0,acute bend | obtuse bend | perpendicular rays | three rays with continuation
+S486,111100110,unassigned both,True,S486A S486B,no external layout in sample,4,0,acute bend | obtuse bend | perpendicular rays | three rays with continuation | distinct parallel lines | cycle
+S489,111101001,unassigned both,True,S489A S489B,no external layout in sample,6,0,acute bend | obtuse bend | perpendicular rays | three rays with continuation | two opposite pairs
+S492,111101100,unassigned both,True,S492A S492B,no external layout in sample,4,0,acute bend | obtuse bend | perpendicular rays | three rays with continuation | two opposite pairs | distinct parallel lines
+S495,111101111,unassigned both,True,S495A S495B,no external layout in sample,4,0,acute bend | obtuse bend | perpendicular rays | three rays with continuation | two opposite pairs | distinct parallel lines | cycle
+S497,111110001,unassigned both,True,S497A S497B,no external layout in sample,4,0,acute bend | obtuse bend | perpendicular rays | three rays with continuation | three or more rays with reflex sector
+S498,111110010,unassigned both,True,S498A S498B,no external layout in sample,4,0,acute bend | obtuse bend | perpendicular rays | three rays with continuation | three or more rays with reflex sector | cycle
+S500,111110100,unassigned both,True,S500A S500B,no external layout in sample,6,0,acute bend | obtuse bend | perpendicular rays | three rays with continuation | three or more rays with reflex sector | distinct parallel lines
+S507,111111011,unassigned both,True,S507A S507B,no external layout in sample,4,0,acute bend | obtuse bend | perpendicular rays | three rays with continuation | three or more rays with reflex sector | two opposite pairs | cycle
+S509,111111101,unassigned both,True,S509A S509B,no external layout in sample,4,0,acute bend | obtuse bend | perpendicular rays | three rays with continuation | three or more rays with reflex sector | two opposite pairs | distinct parallel lines
