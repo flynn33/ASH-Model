@@ -10,7 +10,7 @@ The project has two goals. First, test how much structure a fixed geometric enco
 
 [Browse the 20 phase plans](plans/README.md) · [Next research phases](ROADMAP.md#next-research-phases) · [Original Master Plan archive](plans/ASH-Runic-Geometry-Master-Plans.zip)
 
-Roadmap v0.3.0 adds five follow-ups. Start with [junction order](plans/ARG-15.md) and [connected paths](plans/ARG-18.md) while the historical pilot continues. The archive preserves roadmap v0.2.0, its 15 plans and JSON ledgers, the ARG-00 replay audit and the original start requests.
+Roadmap v0.3.0 adds five follow-ups. The [junction-order comparison](studies/ARG-15/README.md) and [connected-path controls](studies/ARG-18/equivalence.md) are complete. The [historical search](studies/ARG-01/contact-followup.md) continues. The archive preserves roadmap v0.2.0, its 15 plans and JSON ledgers, the ARG-00 replay audit and the original start requests.
 
 [Current evidence and outstanding tests](studies/progress.md) · [Constructed examples and independent replay](studies/controls/README.md)
 

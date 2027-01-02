@@ -1,0 +1,61 @@
+case,mode,placement,model,word,loss,labels,points
+cycle,fixed,0,cube,abAB,0,00 10 11 01,0:0 2:0 2:2 0:2
+cycle,fixed,0,subset,abAB,0,00 10 11 01,0:0 2:0 2:2 0:2
+cycle,fixed,0,free,abAB,0,,0:0 2:0 2:2 0:2
+cycle,fixed,1,cube,abAB,0,00 10 11 01,7:-3 9:-3 9:-1 7:-1
+cycle,fixed,1,subset,abAB,0,00 10 11 01,7:-3 9:-3 9:-1 7:-1
+cycle,fixed,1,free,abAB,0,,7:-3 9:-3 9:-1 7:-1
+cycle,unlabelled,0,cube,abAB,0,00 10 11 01,0:0 2:0 2:2 0:2
+cycle,unlabelled,0,subset,abAB,0,00 10 11 01,0:0 2:0 2:2 0:2
+cycle,unlabelled,0,free,abAB,0,,0:0 2:0 2:2 0:2
+cycle,unlabelled,1,cube,abAB,0,00 10 11 01,7:-3 9:-3 9:-1 7:-1
+cycle,unlabelled,1,subset,abAB,0,00 10 11 01,7:-3 9:-3 9:-1 7:-1
+cycle,unlabelled,1,free,abAB,0,,7:-3 9:-3 9:-1 7:-1
+repeat,fixed,0,free,aba,0,,0:0 2:0 2:2 4:2
+repeat,fixed,1,free,aba,0,,7:-3 9:-3 9:-1 11:-1
+repeat,unlabelled,0,cube,abB,8,00 10 11 10,0:0 2:0 2:2 2:0
+repeat,unlabelled,0,subset,abB,8,00 10 11 10,0:0 2:0 2:2 2:0
+repeat,unlabelled,0,free,aba,0,,0:0 2:0 2:2 4:2
+repeat,unlabelled,1,cube,abB,8,00 10 11 10,7:-3 9:-3 9:-1 9:-3
+repeat,unlabelled,1,subset,abB,8,00 10 11 10,7:-3 9:-3 9:-1 9:-3
+repeat,unlabelled,1,free,aba,0,,7:-3 9:-3 9:-1 11:-1
+diamond,fixed,0,cube,abba,0,00 10 11 01,0:0 2:0 2:2 0:2
+diamond,fixed,0,subset,abba,0,00 10 11 01,0:0 2:0 2:2 0:2
+diamond,fixed,0,free,abba,0,,0:0 2:0 2:2 0:2
+diamond,fixed,1,cube,abba,0,00 10 11 01,7:-3 9:-3 9:-1 7:-1
+diamond,fixed,1,subset,abba,0,00 10 11 01,7:-3 9:-3 9:-1 7:-1
+diamond,fixed,1,free,abba,0,,7:-3 9:-3 9:-1 7:-1
+diamond,unlabelled,0,cube,abba,0,00 10 11 01,0:0 2:0 2:2 0:2
+diamond,unlabelled,0,subset,abba,0,00 10 11 01,0:0 2:0 2:2 0:2
+diamond,unlabelled,0,free,abba,0,,0:0 2:0 2:2 0:2
+diamond,unlabelled,1,cube,abba,0,00 10 11 01,7:-3 9:-3 9:-1 7:-1
+diamond,unlabelled,1,subset,abba,0,00 10 11 01,7:-3 9:-3 9:-1 7:-1
+diamond,unlabelled,1,free,abba,0,,7:-3 9:-3 9:-1 7:-1
+coincident,fixed,0,cube,abc,0,000 100 110 001,0:0 2:0 2:2 2:2
+coincident,fixed,0,subset,abc,0,000 100 110 001,0:0 2:0 2:2 2:2
+coincident,fixed,0,free,abc,0,,0:0 2:0 2:2 2:2
+coincident,fixed,1,cube,abc,0,000 100 110 001,7:-3 9:-3 9:-1 9:-1
+coincident,fixed,1,subset,abc,0,000 100 110 001,7:-3 9:-3 9:-1 9:-1
+coincident,fixed,1,free,abc,0,,7:-3 9:-3 9:-1 9:-1
+coincident,unlabelled,0,cube,abc,0,000 100 110 001,0:0 2:0 2:2 2:2
+coincident,unlabelled,0,subset,abc,0,000 100 110 001,0:0 2:0 2:2 2:2
+coincident,unlabelled,0,free,abc,0,,0:0 2:0 2:2 2:2
+coincident,unlabelled,1,cube,abc,0,000 100 110 001,7:-3 9:-3 9:-1 9:-1
+coincident,unlabelled,1,subset,abc,0,000 100 110 001,7:-3 9:-3 9:-1 9:-1
+coincident,unlabelled,1,free,abc,0,,7:-3 9:-3 9:-1 9:-1
+merged,fixed,0,free,abc,0,,0:0 2:0 2:2
+merged,fixed,1,free,abc,0,,7:-3 9:-3 9:-1
+merged,unlabelled,0,free,abc,0,,0:0 2:0 2:2
+merged,unlabelled,1,free,abc,0,,7:-3 9:-3 9:-1
+tie,unlabelled,0,cube,a,2,00 10,0:0 2:0
+tie,unlabelled,0,cube,b,2,00 01,0:0 0:2
+tie,unlabelled,0,subset,a,2,00 10,0:0 2:0
+tie,unlabelled,0,subset,b,2,00 01,0:0 0:2
+tie,unlabelled,0,free,a,2,,0:0 2:0
+tie,unlabelled,0,free,b,2,,0:0 0:2
+tie,unlabelled,1,cube,a,2,00 10,7:-3 9:-3
+tie,unlabelled,1,cube,b,2,00 01,7:-3 7:-1
+tie,unlabelled,1,subset,a,2,00 10,7:-3 9:-3
+tie,unlabelled,1,subset,b,2,00 01,7:-3 7:-1
+tie,unlabelled,1,free,a,2,,7:-3 9:-3
+tie,unlabelled,1,free,b,2,,7:-3 7:-1

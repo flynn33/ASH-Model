@@ -35,19 +35,23 @@ The status column tracks the original study. A control test never satisfies an e
 
 ## Follow-up questions
 
-[Roadmap v0.3.0](../ROADMAP.md#next-research-phases) adds five open studies. Each row separates the observation that motivated the question from the test still to run.
+[Roadmap v0.3.0](../ROADMAP.md#next-research-phases) · [Protocol commit](https://github.com/flynn33/ASH-Model/commit/6cee21ff16160f94ebd3b95b20ce0ca49d346454) · [Release inventory](followup-manifest.json)
 
-| Study | Existing evidence | Next test |
-|---|---|---|
-| [15 · Junction order](../plans/ARG-15.md) | [Distinct drawings share all three scores](ARG-01/source-review.md) | Test ordered positions against single and double crossbars, then check repeated readings. |
-| [16 · Identification](../plans/ARG-16.md) | [Positions 07 and 17 share identities across rows, position 24 differs](ARG-01/identities.csv) | Freeze identity matches and compare new forms with matched alternatives. |
-| [17 · Bit stability](../plans/ARG-17.md) | [Uncertain endpoints and graph choices](ARG-01/sensitivity.md) | Bound the possible states under the frozen map before consulting the orbits. |
-| [18 · Connected paths](../plans/ARG-18.md) | [All 26 origin-edge fits match the planar model](controls/README.md) | Compare binary vertex constraints with unrestricted planar steps. |
-| [19 · Predictive value](../plans/ARG-19.md) | [Both synthetic predictors recovered 16 of 32 strokes](controls/README.md) | Compare one predictor with and without a single ASH rule on new hidden targets. |
+| Study | Status | Finding | Limit or next test |
+|---|---|---|---|
+| [15 · Junction order](ARG-15/README.md) | Complete | Ordered contacts resolve the last 20 false square ties. Two stepped-path ties remain. | No repeated Kylver witness has two internal junctions on one run. Individual bend lengths deserve a separate test. |
+| [16 · Identification](ARG-16/README.md) | Active | Stage 1 matched 24 of 32 development comparisons by identity. Of these 24, 22 include gaps. | Unseen identification requires the approved atlas and separately allocated families. |
+| [17 · Bit stability](ARG-17/README.md) | Open | Finite examples verify joint decisions and all 256 parity extensions. | A continuous historical domain still needs the frozen ARG-02 map and feasibility proofs. |
+| [18 · Connected paths](ARG-18/equivalence.md) | Complete | Binary occupancy reduced 44 next-step options to 22. The planar subset calculation reproduced every binary decision. | This fixture tests a path constraint. Dimensional preference and accuracy remain open. |
+| [19 · Predictive value](ARG-19/README.md) | Open | A supplied orbit allows at most one missing ray on the control grid. The fragment's own orbit rejects all additions. | Any usable orbit needs an independent source. A blind comparison still requires an unopened ARG-14 challenge. |
+
+The completed studies close only the development and constructed comparisons in their plans. Independent machine review reproduced the 2,107 junction comparisons at the chosen placements and the connected-path assignments. The measurements, scripts and tests are included in the release inventory. The mathematical checks use exact arithmetic. No empirical measurement thresholds were fitted, no blind answer key was opened and no historical model was selected.
 
 ## What permits the next historical step?
 
-The next source target is the lower branch on Stetten STE 133/21 described in the [junction review](ARG-01/junction-review.md). Identify the exact pair of traces and seek independent documentation of their contact. The proposed carving order alone leaves connectivity open. Verify the registration and obtain two blind machine readings under the [pilot rules](ARG-01/transcription.md). Require one crossing-only and one junction-only decision at that same contact. Retain agreements, exclusions and open alternatives. A new observation must remain separate from the controls and the two development families. Keep the reserved DIE-377 geometry sealed.
+The [five-location follow-up](ARG-01/contact-followup.md) adds Aschheim I and Dittigheim to the [junction review](ARG-01/junction-review.md). At Aschheim first establish whether the diagonal continues through the left stave. At Dittigheim identify which pair of elements both accounts retain. At Stetten distinguish the precise element of the proposed binding from the separate question of carving order.
+
+Require two blind machine readings of the same supported paths under the [pilot rules](ARG-01/transcription.md). Only crossing alone versus junction alone at the same point qualifies. Preserve every source, alternative and exclusion. Keep the reserved DIE-377 geometry sealed.
 
 Until the case review succeeds, no primary selection or feature optimization on the historical sample is authorized by this protocol. A future historical registration must use separate evidence, specify the primary statistic and matched comparisons, predeclare multiplicity and missingness handling, and precede the corresponding outcomes. A null or inconclusive result under that design is publishable.
 
@@ -63,5 +67,12 @@ python3.12 -m tools.runic.positions --check
 python3.12 -m tools.runic.length --check
 python3.12 -m tools.runic.angular_controls
 python3.12 -m tools.runic.arg06 --check
+python3.12 -m tools.runic.arg15 --check
+python3.12 -m tools.runic.plot_arg15 --check
+python3.12 -m tools.runic.arg16 --check
+python3.12 -m tools.runic.arg17 --check
+python3.12 -m tools.runic.arg18 --check
+python3.12 -m tools.runic.arg19 --check
+python3.12 -m tools.runic.followup --check
 python3.12 -m pytest
 ~~~

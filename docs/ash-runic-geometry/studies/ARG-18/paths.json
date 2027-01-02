@@ -1,0 +1,820 @@
+{
+  "budget": 256,
+  "completions": [
+    {
+      "cube": "AB",
+      "d": 2,
+      "free": "abAB",
+      "prefix": "ab",
+      "removed": "ab",
+      "subset": "AB"
+    },
+    {
+      "cube": "AB",
+      "d": 2,
+      "free": "abAB",
+      "prefix": "ba",
+      "removed": "ab",
+      "subset": "AB"
+    },
+    {
+      "cube": "cAB",
+      "d": 3,
+      "free": "abcABC",
+      "prefix": "ab",
+      "removed": "abC",
+      "subset": "cAB"
+    },
+    {
+      "cube": "bAC",
+      "d": 3,
+      "free": "abcABC",
+      "prefix": "ac",
+      "removed": "acB",
+      "subset": "bAC"
+    },
+    {
+      "cube": "cAB",
+      "d": 3,
+      "free": "abcABC",
+      "prefix": "ba",
+      "removed": "abC",
+      "subset": "cAB"
+    },
+    {
+      "cube": "aBC",
+      "d": 3,
+      "free": "abcABC",
+      "prefix": "bc",
+      "removed": "bcA",
+      "subset": "aBC"
+    },
+    {
+      "cube": "bAC",
+      "d": 3,
+      "free": "abcABC",
+      "prefix": "ca",
+      "removed": "acB",
+      "subset": "bAC"
+    },
+    {
+      "cube": "aBC",
+      "d": 3,
+      "free": "abcABC",
+      "prefix": "cb",
+      "removed": "bcA",
+      "subset": "aBC"
+    }
+  ],
+  "diagrams": {
+    "coincident": {
+      "columns": [
+        [
+          2,
+          0
+        ],
+        [
+          0,
+          2
+        ],
+        [
+          2,
+          2
+        ]
+      ],
+      "edges": [
+        [
+          0,
+          1
+        ],
+        [
+          1,
+          2
+        ],
+        [
+          0,
+          3
+        ]
+      ],
+      "fixed": "abc",
+      "runs": {
+        "fixed": {
+          "cube": {
+            "feasible": 1,
+            "feasible_sha256": [
+              "7c64aab9f7b896597dd3cf1bbc9ffdcb668184c03516581e04042b0647c4afe2",
+              "d9042755f88a5140dee2ef05ae1f1e631d891fa57f01552200ab38aed1122b06"
+            ],
+            "loss": 0,
+            "status": "exact",
+            "ties": [
+              "abc"
+            ],
+            "trials": 1
+          },
+          "free": {
+            "feasible": 1,
+            "feasible_sha256": [
+              "51b652e8da6477dac40b460ce97628e2c62d43eda2a050e88d206aca75f47f94",
+              "70418ac183a2b37e9846d226f6c8891205ab4d0c85c813155a6b273e3d5fe311"
+            ],
+            "loss": 0,
+            "status": "exact",
+            "ties": [
+              "abc"
+            ],
+            "trials": 1
+          },
+          "subset": {
+            "feasible": 1,
+            "feasible_sha256": [
+              "7c64aab9f7b896597dd3cf1bbc9ffdcb668184c03516581e04042b0647c4afe2",
+              "d9042755f88a5140dee2ef05ae1f1e631d891fa57f01552200ab38aed1122b06"
+            ],
+            "loss": 0,
+            "status": "exact",
+            "ties": [
+              "abc"
+            ],
+            "trials": 1
+          }
+        },
+        "unlabelled": {
+          "cube": {
+            "exhausted_at": 215,
+            "feasible": 27,
+            "feasible_sha256": [
+              "9f391defca181807f7f021c908d2bb5fb36c9588d4e32e6a9c4ff687258eaf53",
+              "2e985f69db00dcbab83efd7cdd87ee8b8232d13ad6a0afda3e928c56be39bc4f"
+            ],
+            "loss": 0,
+            "status": "exact",
+            "ties": [
+              "abc"
+            ],
+            "trials": 216
+          },
+          "free": {
+            "exhausted_at": 215,
+            "feasible": 216,
+            "feasible_sha256": [
+              "18445c6e141cbfeeed95085c89a3bc1020dd154264f9714cbd016ec0bb3eef42",
+              "b1c6dd42dd2480cd99121d6c38095338f71f255fce13ee824afe273d5efcadb8"
+            ],
+            "loss": 0,
+            "status": "exact",
+            "ties": [
+              "abc"
+            ],
+            "trials": 216
+          },
+          "subset": {
+            "exhausted_at": 215,
+            "feasible": 27,
+            "feasible_sha256": [
+              "9f391defca181807f7f021c908d2bb5fb36c9588d4e32e6a9c4ff687258eaf53",
+              "2e985f69db00dcbab83efd7cdd87ee8b8232d13ad6a0afda3e928c56be39bc4f"
+            ],
+            "loss": 0,
+            "status": "exact",
+            "ties": [
+              "abc"
+            ],
+            "trials": 216
+          }
+        }
+      },
+      "vertices": [
+        [
+          0,
+          0
+        ],
+        [
+          2,
+          0
+        ],
+        [
+          2,
+          2
+        ],
+        [
+          2,
+          2
+        ]
+      ]
+    },
+    "cycle": {
+      "columns": [
+        [
+          2,
+          0
+        ],
+        [
+          0,
+          2
+        ]
+      ],
+      "edges": [
+        [
+          0,
+          1
+        ],
+        [
+          1,
+          2
+        ],
+        [
+          2,
+          3
+        ],
+        [
+          3,
+          0
+        ]
+      ],
+      "fixed": "abAB",
+      "runs": {
+        "fixed": {
+          "cube": {
+            "feasible": 1,
+            "feasible_sha256": [
+              "601cf52ddfd99855f8fb93e4e91210a4b219cd271c188ab485f85a0ca18c986c",
+              "bd87578f3af659a90b0e6ec35742442d8ee8078067f06fb8aab457b150b12572"
+            ],
+            "loss": 0,
+            "status": "exact",
+            "ties": [
+              "abAB"
+            ],
+            "trials": 1
+          },
+          "free": {
+            "feasible": 1,
+            "feasible_sha256": [
+              "3a7c2ef68b89ee206f4c51da5097fa5ad1ac333013b37da05cdec497e1e65250",
+              "f221069cd707168c322ed679bc2a675f4075ed11c6f71c368d21934de60a7103"
+            ],
+            "loss": 0,
+            "status": "exact",
+            "ties": [
+              "abAB"
+            ],
+            "trials": 1
+          },
+          "subset": {
+            "feasible": 1,
+            "feasible_sha256": [
+              "601cf52ddfd99855f8fb93e4e91210a4b219cd271c188ab485f85a0ca18c986c",
+              "bd87578f3af659a90b0e6ec35742442d8ee8078067f06fb8aab457b150b12572"
+            ],
+            "loss": 0,
+            "status": "exact",
+            "ties": [
+              "abAB"
+            ],
+            "trials": 1
+          }
+        },
+        "unlabelled": {
+          "cube": {
+            "exhausted_at": 255,
+            "feasible": 8,
+            "feasible_sha256": [
+              "723c85f2ae90fe7adb83fe86adf623e4e06459ec789fb134f5039099ce15869f",
+              "a22b8a493c6affa8e5249f496c0f16298b125601e32eeda34765cab6ae84c4c6"
+            ],
+            "loss": 0,
+            "status": "exact",
+            "ties": [
+              "abAB"
+            ],
+            "trials": 256
+          },
+          "free": {
+            "exhausted_at": 255,
+            "feasible": 36,
+            "feasible_sha256": [
+              "0ac1bdb7480322fab20a7ed83e36778b820a2ac0010a114c425cf633c925a289",
+              "5e2fcec67e26bb153c047ba63f4ac0283584cd4b2e1da1c61858e5b2fbbb95fe"
+            ],
+            "loss": 0,
+            "status": "exact",
+            "ties": [
+              "abAB"
+            ],
+            "trials": 256
+          },
+          "subset": {
+            "exhausted_at": 255,
+            "feasible": 8,
+            "feasible_sha256": [
+              "723c85f2ae90fe7adb83fe86adf623e4e06459ec789fb134f5039099ce15869f",
+              "a22b8a493c6affa8e5249f496c0f16298b125601e32eeda34765cab6ae84c4c6"
+            ],
+            "loss": 0,
+            "status": "exact",
+            "ties": [
+              "abAB"
+            ],
+            "trials": 256
+          }
+        }
+      },
+      "vertices": [
+        [
+          0,
+          0
+        ],
+        [
+          2,
+          0
+        ],
+        [
+          2,
+          2
+        ],
+        [
+          0,
+          2
+        ]
+      ]
+    },
+    "diamond": {
+      "columns": [
+        [
+          2,
+          0
+        ],
+        [
+          0,
+          2
+        ]
+      ],
+      "edges": [
+        [
+          0,
+          1
+        ],
+        [
+          1,
+          2
+        ],
+        [
+          0,
+          3
+        ],
+        [
+          3,
+          2
+        ]
+      ],
+      "fixed": "abba",
+      "runs": {
+        "fixed": {
+          "cube": {
+            "feasible": 1,
+            "feasible_sha256": [
+              "d2a4b1289c220eb74235c048a25ec0b9271cb69a23d221a32ebafefe1139bb16",
+              "ce1f880553bdda41c19a0f4707deaa6472318a15c49ce523f17fd293edb51e52"
+            ],
+            "loss": 0,
+            "status": "exact",
+            "ties": [
+              "abba"
+            ],
+            "trials": 1
+          },
+          "free": {
+            "feasible": 1,
+            "feasible_sha256": [
+              "b8739a8cb1cef180b2049c55d12bdc7e997920ef7418f7f1f4b648f807b4e168",
+              "477394abcb3b06c36e3a3423f3fc7aaa179c14136f9d3e15b00a0b01c0bb43fc"
+            ],
+            "loss": 0,
+            "status": "exact",
+            "ties": [
+              "abba"
+            ],
+            "trials": 1
+          },
+          "subset": {
+            "feasible": 1,
+            "feasible_sha256": [
+              "d2a4b1289c220eb74235c048a25ec0b9271cb69a23d221a32ebafefe1139bb16",
+              "ce1f880553bdda41c19a0f4707deaa6472318a15c49ce523f17fd293edb51e52"
+            ],
+            "loss": 0,
+            "status": "exact",
+            "ties": [
+              "abba"
+            ],
+            "trials": 1
+          }
+        },
+        "unlabelled": {
+          "cube": {
+            "exhausted_at": 255,
+            "feasible": 8,
+            "feasible_sha256": [
+              "1e65677c00001468b2934a6b1a58152ce715d6e4b401ffd70eeef879c32fabb7",
+              "1c9990de278bef7fefc9183cfd705e87c240c754aae4c7c365cf01d8f9a630ef"
+            ],
+            "loss": 0,
+            "status": "exact",
+            "ties": [
+              "abba"
+            ],
+            "trials": 256
+          },
+          "free": {
+            "exhausted_at": 255,
+            "feasible": 36,
+            "feasible_sha256": [
+              "ab1415965084cfca5476f9485789955247aaddb7a5d1f25bd35b7cc89a0176a6",
+              "9e997aa27eb88e2f6dfa4dec5a17e32d78b4c1d3b66b5a5b3ce74395829007a8"
+            ],
+            "loss": 0,
+            "status": "exact",
+            "ties": [
+              "abba"
+            ],
+            "trials": 256
+          },
+          "subset": {
+            "exhausted_at": 255,
+            "feasible": 8,
+            "feasible_sha256": [
+              "1e65677c00001468b2934a6b1a58152ce715d6e4b401ffd70eeef879c32fabb7",
+              "1c9990de278bef7fefc9183cfd705e87c240c754aae4c7c365cf01d8f9a630ef"
+            ],
+            "loss": 0,
+            "status": "exact",
+            "ties": [
+              "abba"
+            ],
+            "trials": 256
+          }
+        }
+      },
+      "vertices": [
+        [
+          0,
+          0
+        ],
+        [
+          2,
+          0
+        ],
+        [
+          2,
+          2
+        ],
+        [
+          0,
+          2
+        ]
+      ]
+    },
+    "merged": {
+      "columns": [
+        [
+          2,
+          0
+        ],
+        [
+          0,
+          2
+        ],
+        [
+          2,
+          2
+        ]
+      ],
+      "edges": [
+        [
+          0,
+          1
+        ],
+        [
+          1,
+          2
+        ],
+        [
+          0,
+          2
+        ]
+      ],
+      "fixed": "abc",
+      "runs": {
+        "fixed": {
+          "cube": {
+            "feasible": 0,
+            "feasible_sha256": [
+              "ca3d163bab055381827226140568f3bef7eaac187cebd76878e0b63e9e442356",
+              "ca3d163bab055381827226140568f3bef7eaac187cebd76878e0b63e9e442356"
+            ],
+            "loss": null,
+            "status": "infeasible",
+            "ties": [],
+            "trials": 1
+          },
+          "free": {
+            "feasible": 1,
+            "feasible_sha256": [
+              "81ee5feccd9e92429ae7924efabf66287dcbbdb466518cc95315ee6de15d254e",
+              "72c80981f906521f5ee8e79706f96a5c2f7c7f8a78634212ba26b8230e8362a3"
+            ],
+            "loss": 0,
+            "status": "exact",
+            "ties": [
+              "abc"
+            ],
+            "trials": 1
+          },
+          "subset": {
+            "feasible": 0,
+            "feasible_sha256": [
+              "ca3d163bab055381827226140568f3bef7eaac187cebd76878e0b63e9e442356",
+              "ca3d163bab055381827226140568f3bef7eaac187cebd76878e0b63e9e442356"
+            ],
+            "loss": null,
+            "status": "infeasible",
+            "ties": [],
+            "trials": 1
+          }
+        },
+        "unlabelled": {
+          "cube": {
+            "exhausted_at": 215,
+            "feasible": 0,
+            "feasible_sha256": [
+              "ca3d163bab055381827226140568f3bef7eaac187cebd76878e0b63e9e442356",
+              "ca3d163bab055381827226140568f3bef7eaac187cebd76878e0b63e9e442356"
+            ],
+            "loss": null,
+            "status": "infeasible",
+            "ties": [],
+            "trials": 216
+          },
+          "free": {
+            "exhausted_at": 215,
+            "feasible": 12,
+            "feasible_sha256": [
+              "d18b86bd0e0a54065aec838989735e0b4abd9e94c11260001daac3f43592fa3c",
+              "64f43939bd2fa6600ee6594645a380e38d968b7544550fb78242dc2f9851b1d1"
+            ],
+            "loss": 0,
+            "status": "exact",
+            "ties": [
+              "abc"
+            ],
+            "trials": 216
+          },
+          "subset": {
+            "exhausted_at": 215,
+            "feasible": 0,
+            "feasible_sha256": [
+              "ca3d163bab055381827226140568f3bef7eaac187cebd76878e0b63e9e442356",
+              "ca3d163bab055381827226140568f3bef7eaac187cebd76878e0b63e9e442356"
+            ],
+            "loss": null,
+            "status": "infeasible",
+            "ties": [],
+            "trials": 216
+          }
+        }
+      },
+      "vertices": [
+        [
+          0,
+          0
+        ],
+        [
+          2,
+          0
+        ],
+        [
+          2,
+          2
+        ]
+      ]
+    },
+    "repeat": {
+      "columns": [
+        [
+          2,
+          0
+        ],
+        [
+          0,
+          2
+        ]
+      ],
+      "edges": [
+        [
+          0,
+          1
+        ],
+        [
+          1,
+          2
+        ],
+        [
+          2,
+          3
+        ]
+      ],
+      "fixed": "aba",
+      "runs": {
+        "fixed": {
+          "cube": {
+            "feasible": 0,
+            "feasible_sha256": [
+              "ca3d163bab055381827226140568f3bef7eaac187cebd76878e0b63e9e442356",
+              "ca3d163bab055381827226140568f3bef7eaac187cebd76878e0b63e9e442356"
+            ],
+            "loss": null,
+            "status": "infeasible",
+            "ties": [],
+            "trials": 1
+          },
+          "free": {
+            "feasible": 1,
+            "feasible_sha256": [
+              "79751e1115c8e3cebfd77f965d6236b9ff8e3228129d3dab838370d79f055dac",
+              "8148f18852c9051d7af89ab94e8d27e00a2ce8ba68352f1e148a08e3f83e5c68"
+            ],
+            "loss": 0,
+            "status": "exact",
+            "ties": [
+              "aba"
+            ],
+            "trials": 1
+          },
+          "subset": {
+            "feasible": 0,
+            "feasible_sha256": [
+              "ca3d163bab055381827226140568f3bef7eaac187cebd76878e0b63e9e442356",
+              "ca3d163bab055381827226140568f3bef7eaac187cebd76878e0b63e9e442356"
+            ],
+            "loss": null,
+            "status": "infeasible",
+            "ties": [],
+            "trials": 1
+          }
+        },
+        "unlabelled": {
+          "cube": {
+            "exhausted_at": 63,
+            "feasible": 8,
+            "feasible_sha256": [
+              "79de7937005011e9981990b549f3577e6a3b90cfeb0689e626f01b933ced7d6a",
+              "99eec7a47740f8aac25c63f32ae99e28d62feace2c431f9c765915cf093ce91e"
+            ],
+            "loss": 8,
+            "status": "positive",
+            "ties": [
+              "abB"
+            ],
+            "trials": 64
+          },
+          "free": {
+            "exhausted_at": 63,
+            "feasible": 64,
+            "feasible_sha256": [
+              "b8495afa04897f7ffe96c37d9da39a3fa366cd2783dfa45922c96cd3e562613e",
+              "c87a95531719896cb2fb3cb508f23540fecd61799ce057276f599fd852408acf"
+            ],
+            "loss": 0,
+            "status": "exact",
+            "ties": [
+              "aba"
+            ],
+            "trials": 64
+          },
+          "subset": {
+            "exhausted_at": 63,
+            "feasible": 8,
+            "feasible_sha256": [
+              "79de7937005011e9981990b549f3577e6a3b90cfeb0689e626f01b933ced7d6a",
+              "99eec7a47740f8aac25c63f32ae99e28d62feace2c431f9c765915cf093ce91e"
+            ],
+            "loss": 8,
+            "status": "positive",
+            "ties": [
+              "abB"
+            ],
+            "trials": 64
+          }
+        }
+      },
+      "vertices": [
+        [
+          0,
+          0
+        ],
+        [
+          2,
+          0
+        ],
+        [
+          2,
+          2
+        ],
+        [
+          4,
+          2
+        ]
+      ]
+    },
+    "tie": {
+      "columns": [
+        [
+          2,
+          0
+        ],
+        [
+          0,
+          2
+        ]
+      ],
+      "edges": [
+        [
+          0,
+          1
+        ]
+      ],
+      "fixed": null,
+      "runs": {
+        "unlabelled": {
+          "cube": {
+            "exhausted_at": 3,
+            "feasible": 2,
+            "feasible_sha256": [
+              "887189175ca38722d0ad4527abcc98affafe1a4b9a85b2acffc204b8be7e5b82",
+              "63c2b9289fec3dcd572cf75b40e94d3c647b117cd3d27c150291f28b0cbf58e7"
+            ],
+            "loss": 2,
+            "status": "positive",
+            "ties": [
+              "a",
+              "b"
+            ],
+            "trials": 4
+          },
+          "free": {
+            "exhausted_at": 3,
+            "feasible": 4,
+            "feasible_sha256": [
+              "ab8543a172db7bf733c496fe43b315804d0557796f58b6f263f500d189afcec1",
+              "741a8e682afb2b647678886212c5e08de67a51dbae81c60c9c134c967e3564b4"
+            ],
+            "loss": 2,
+            "status": "positive",
+            "ties": [
+              "a",
+              "b"
+            ],
+            "trials": 4
+          },
+          "subset": {
+            "exhausted_at": 3,
+            "feasible": 2,
+            "feasible_sha256": [
+              "887189175ca38722d0ad4527abcc98affafe1a4b9a85b2acffc204b8be7e5b82",
+              "63c2b9289fec3dcd572cf75b40e94d3c647b117cd3d27c150291f28b0cbf58e7"
+            ],
+            "loss": 2,
+            "status": "positive",
+            "ties": [
+              "a",
+              "b"
+            ],
+            "trials": 4
+          }
+        }
+      },
+      "vertices": [
+        [
+          0,
+          0
+        ],
+        [
+          1,
+          1
+        ]
+      ]
+    }
+  },
+  "scope": "constructed controls only",
+  "translations": [
+    [
+      0,
+      0
+    ],
+    [
+      7,
+      -3
+    ]
+  ]
+}

@@ -30,13 +30,13 @@ The [current evidence review](../studies/progress.md) lists the historical requi
 
 | Plan | Question | First permitted work | Status |
 |---|---|---|---|
-| [ARG-15](ARG-15.md) | Does junction order distinguish otherwise equal measurements? | Corrected development segments and constructed controls | open |
-| [ARG-16](ARG-16.md) | Can an unseen form be matched to the right identity? | Audit existing identities now. Score new families after [ARG-01](ARG-01.md). | open |
+| [ARG-15](ARG-15.md) | Does junction order distinguish otherwise equal measurements? | Corrected development segments and constructed controls | complete |
+| [ARG-16](ARG-16.md) | Can an unseen form be matched to the right identity? | Audit existing identities now. Score new families after [ARG-01](ARG-01.md). | active |
 | [ARG-17](ARG-17.md) | Can supported endpoint or graph choices change a bit? | Register with [ARG-02](ARG-02.md). Use its frozen map before orbit access. | open |
-| [ARG-18](ARG-18.md) | Which constraints change connected paths? | Constructed paths and independent planar replay | open |
+| [ARG-18](ARG-18.md) | Which constraints change connected paths? | Constructed paths and independent planar replay | complete |
 | [ARG-19](ARG-19.md) | Does an ASH rule improve masked prediction? | Lock the model and paired comparison before [ARG-14](ARG-14.md) disclosure. | open |
 
-These are proposed tests. Each plan names its future evidence files relative to `studies/ARG-NN/`. Use the execution and review rules below. Keep future ledgers separate from the archived package. Each empirical protocol still requires a dated registration.
+The [results and limitations](../studies/progress.md#follow-up-questions) track execution separately from the dated plans. Each plan names its evidence files relative to `studies/ARG-NN/`. Use the execution and review rules below. Keep future ledgers separate from the archived package. Each empirical protocol still requires a dated registration.
 
 Before scoring, publish a dated protocol with input digests, units, allowed transformations, failure cases and an independent replay procedure. For empirical comparisons also fix the sampling unit, eligible families, minimum coverage, useful effect, uncertainty method, multiplicity correction and decision thresholds with justification. Check attainable resolution before opening the targets. Keep a null estimate distinct from a test too small to resolve the question.
 

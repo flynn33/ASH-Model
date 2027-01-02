@@ -1,0 +1,64 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1080 444" width="1080" height="444" role="img" aria-labelledby="title desc">
+<title id="title">Junction order and its limits</title>
+<desc id="desc">Two pairs of examples at a common scale. The square crossbars differ in spacing. Moving a vertical step leaves every tested description unchanged.</desc>
+<rect width="1080" height="444" fill="#f5f5ef"/>
+<g font-family="Arial, sans-serif" fill="#18373e">
+<text x="26" y="35" font-size="15" font-weight="700" fill="#18373e">ARG-15   /   CORRECTED STRAIGHT SEGMENTS   /   CONSTRUCTED CONTROLS</text>
+<rect x="22" y="57" width="510" height="367" rx="14" fill="#ffffff"/>
+<text x="44" y="99" font-size="24" font-weight="700" fill="#18373e">Order separates these squares</text>
+<text x="44" y="131" font-size="18" font-weight="400" fill="#476065">D = 4/9　　H = 1　　R² = 18</text>
+<polyline points="79,157 79,195 79,214 79,309" stroke="#006d66" stroke-width="5" stroke-linecap="round" fill="none"/>
+<polyline points="231,157 231,195 231,214 231,309" stroke="#006d66" stroke-width="5" stroke-linecap="round" fill="none"/>
+<polyline points="79,157 231,157" stroke="#006d66" stroke-width="5" stroke-linecap="round" fill="none"/>
+<polyline points="79,195 231,195" stroke="#006d66" stroke-width="5" stroke-linecap="round" fill="none"/>
+<polyline points="79,214 231,214" stroke="#006d66" stroke-width="5" stroke-linecap="round" fill="none"/>
+<polyline points="79,309 231,309" stroke="#006d66" stroke-width="5" stroke-linecap="round" fill="none"/>
+<circle cx="79" cy="157" r="5" fill="#006d66" stroke="white" stroke-width="1.5"/>
+<circle cx="79" cy="195" r="5" fill="#006d66" stroke="white" stroke-width="1.5"/>
+<circle cx="79" cy="214" r="5" fill="#006d66" stroke="white" stroke-width="1.5"/>
+<circle cx="79" cy="309" r="5" fill="#006d66" stroke="white" stroke-width="1.5"/>
+<circle cx="231" cy="157" r="5" fill="#006d66" stroke="white" stroke-width="1.5"/>
+<circle cx="231" cy="195" r="5" fill="#006d66" stroke="white" stroke-width="1.5"/>
+<circle cx="231" cy="214" r="5" fill="#006d66" stroke="white" stroke-width="1.5"/>
+<circle cx="231" cy="309" r="5" fill="#006d66" stroke="white" stroke-width="1.5"/>
+<text x="98" y="349" font-size="19" font-weight="700" fill="#006d66">Spacing 1/8</text>
+<polyline points="318,157 318,195 318,252 318,309" stroke="#ac451a" stroke-width="5" stroke-linecap="round" fill="none"/>
+<polyline points="470,157 470,195 470,252 470,309" stroke="#ac451a" stroke-width="5" stroke-linecap="round" fill="none"/>
+<polyline points="318,157 470,157" stroke="#ac451a" stroke-width="5" stroke-linecap="round" fill="none"/>
+<polyline points="318,195 470,195" stroke="#ac451a" stroke-width="5" stroke-linecap="round" fill="none"/>
+<polyline points="318,252 470,252" stroke="#ac451a" stroke-width="5" stroke-linecap="round" fill="none"/>
+<polyline points="318,309 470,309" stroke="#ac451a" stroke-width="5" stroke-linecap="round" fill="none"/>
+<circle cx="318" cy="157" r="5" fill="#ac451a" stroke="white" stroke-width="1.5"/>
+<circle cx="318" cy="195" r="5" fill="#ac451a" stroke="white" stroke-width="1.5"/>
+<circle cx="318" cy="252" r="5" fill="#ac451a" stroke="white" stroke-width="1.5"/>
+<circle cx="318" cy="309" r="5" fill="#ac451a" stroke="white" stroke-width="1.5"/>
+<circle cx="470" cy="157" r="5" fill="#ac451a" stroke="white" stroke-width="1.5"/>
+<circle cx="470" cy="195" r="5" fill="#ac451a" stroke="white" stroke-width="1.5"/>
+<circle cx="470" cy="252" r="5" fill="#ac451a" stroke="white" stroke-width="1.5"/>
+<circle cx="470" cy="309" r="5" fill="#ac451a" stroke="white" stroke-width="1.5"/>
+<text x="337" y="349" font-size="19" font-weight="700" fill="#ac451a">Spacing 3/8</text>
+<path d="M44 370 h466" stroke="#d4deda"/>
+<text x="44" y="401" font-size="17" font-weight="400" fill="#18373e">Both have nearest-end fractions of 1/4 and 3/8.</text>
+<rect x="548" y="57" width="510" height="367" rx="14" fill="#ffffff"/>
+<text x="570" y="99" font-size="24" font-weight="700" fill="#18373e">Moving the bends leaves a tie</text>
+<text x="570" y="131" font-size="18" font-weight="400" fill="#476065">D = 4/9　　H = 2/5　　R² = 9/5</text>
+<polyline points="605,195 643,195" stroke="#006d66" stroke-width="5" stroke-linecap="round" fill="none"/>
+<polyline points="643,195 643,271" stroke="#006d66" stroke-width="5" stroke-linecap="round" fill="none"/>
+<polyline points="643,271 757,271" stroke="#006d66" stroke-width="5" stroke-linecap="round" fill="none"/>
+<circle cx="605" cy="195" r="5" fill="#006d66" stroke="white" stroke-width="1.5"/>
+<circle cx="643" cy="195" r="5" fill="#006d66" stroke="white" stroke-width="1.5"/>
+<circle cx="643" cy="271" r="5" fill="#006d66" stroke="white" stroke-width="1.5"/>
+<circle cx="757" cy="271" r="5" fill="#006d66" stroke="white" stroke-width="1.5"/>
+<text x="624" y="349" font-size="19" font-weight="700" fill="#006d66">Bend at 1/4</text>
+<polyline points="844,195 920,195" stroke="#ac451a" stroke-width="5" stroke-linecap="round" fill="none"/>
+<polyline points="920,195 920,271" stroke="#ac451a" stroke-width="5" stroke-linecap="round" fill="none"/>
+<polyline points="920,271 996,271" stroke="#ac451a" stroke-width="5" stroke-linecap="round" fill="none"/>
+<circle cx="844" cy="195" r="5" fill="#ac451a" stroke="white" stroke-width="1.5"/>
+<circle cx="920" cy="195" r="5" fill="#ac451a" stroke="white" stroke-width="1.5"/>
+<circle cx="920" cy="271" r="5" fill="#ac451a" stroke="white" stroke-width="1.5"/>
+<circle cx="996" cy="271" r="5" fill="#ac451a" stroke="white" stroke-width="1.5"/>
+<text x="863" y="349" font-size="19" font-weight="700" fill="#ac451a">Bend at 1/2</text>
+<path d="M570 370 h466" stroke="#d4deda"/>
+<text x="570" y="401" font-size="17" font-weight="400" fill="#18373e">Neither path has an internal branch.</text>
+</g>
+</svg>

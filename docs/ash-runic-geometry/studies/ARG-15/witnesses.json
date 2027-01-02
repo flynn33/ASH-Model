@@ -1,0 +1,1406 @@
+{
+  "summary": {
+    "controls": {
+      "digits": {
+        "pairs": 45,
+        "triple": 4,
+        "graph": 2,
+        "folded": 2,
+        "ordered": 2,
+        "similar": 2
+      },
+      "squares": {
+        "pairs": 1953,
+        "triple": 826,
+        "graph": 826,
+        "folded": 48,
+        "ordered": 28,
+        "similar": 28
+      },
+      "crossing": {
+        "pairs": 1,
+        "triple": 1,
+        "graph": 0,
+        "folded": 0,
+        "ordered": 0,
+        "similar": 0
+      },
+      "steps": {
+        "pairs": 3,
+        "triple": 3,
+        "graph": 3,
+        "folded": 3,
+        "ordered": 3,
+        "similar": 1
+      }
+    },
+    "kylver": {
+      "readings": 15,
+      "positions": 8,
+      "repeated": 5,
+      "within_pairs": 10,
+      "separated_positions": 28,
+      "separated_readings": 95
+    },
+    "simultaneous": [
+      "06",
+      "07",
+      "09",
+      "11",
+      "17"
+    ],
+    "assignments": {
+      "constructed": 17,
+      "unresolved crossing continuation": 7
+    }
+  },
+  "selected": "junction at every declared contact",
+  "readings": {
+    "C/G88-A-06": {
+      "placement": {
+        "units": "px",
+        "segments": [
+          {
+            "id": "s1",
+            "ends": [
+              [
+                25,
+                22
+              ],
+              [
+                5,
+                41
+              ]
+            ]
+          },
+          {
+            "id": "s2",
+            "ends": [
+              [
+                5,
+                41
+              ],
+              [
+                32,
+                66
+              ]
+            ]
+          }
+        ],
+        "contacts": [
+          {
+            "point": [
+              5,
+              41
+            ],
+            "segments": [
+              "s1",
+              "s2"
+            ],
+            "alternatives": [
+              "junction"
+            ]
+          }
+        ],
+        "gaps": []
+      },
+      "alternatives": [
+        {
+          "choices": [
+            "junction"
+          ],
+          "status": "constructed"
+        }
+      ]
+    },
+    "D/G88-A-06": {
+      "placement": {
+        "units": "px",
+        "segments": [
+          {
+            "id": "s1",
+            "ends": [
+              [
+                25,
+                22
+              ],
+              [
+                20,
+                "107/4"
+              ]
+            ]
+          },
+          {
+            "id": "s2",
+            "ends": [
+              [
+                20,
+                "107/4"
+              ],
+              [
+                5,
+                41
+              ]
+            ]
+          },
+          {
+            "id": "s3",
+            "ends": [
+              [
+                5,
+                41
+              ],
+              [
+                "37/2",
+                "107/2"
+              ]
+            ]
+          },
+          {
+            "id": "s4",
+            "ends": [
+              [
+                "37/2",
+                "107/2"
+              ],
+              [
+                32,
+                66
+              ]
+            ]
+          }
+        ],
+        "gaps": [],
+        "contacts": [
+          {
+            "point": [
+              20,
+              "107/4"
+            ],
+            "segments": [
+              "s1",
+              "s2"
+            ],
+            "alternatives": [
+              "junction"
+            ]
+          },
+          {
+            "point": [
+              5,
+              41
+            ],
+            "segments": [
+              "s2",
+              "s3"
+            ],
+            "alternatives": [
+              "junction"
+            ]
+          },
+          {
+            "point": [
+              "37/2",
+              "107/2"
+            ],
+            "segments": [
+              "s3",
+              "s4"
+            ],
+            "alternatives": [
+              "junction"
+            ]
+          }
+        ]
+      },
+      "alternatives": [
+        {
+          "choices": [
+            "junction",
+            "junction",
+            "junction"
+          ],
+          "status": "constructed"
+        }
+      ]
+    },
+    "A/G88-A-07": {
+      "placement": {
+        "units": "px",
+        "segments": [
+          {
+            "id": "s1",
+            "ends": [
+              [
+                12,
+                27
+              ],
+              [
+                35,
+                115
+              ]
+            ]
+          },
+          {
+            "id": "s2",
+            "ends": [
+              [
+                70,
+                34
+              ],
+              [
+                35,
+                115
+              ]
+            ]
+          },
+          {
+            "id": "s3",
+            "ends": [
+              [
+                35,
+                115
+              ],
+              [
+                12,
+                196
+              ]
+            ]
+          },
+          {
+            "id": "s4",
+            "ends": [
+              [
+                35,
+                115
+              ],
+              [
+                67,
+                199
+              ]
+            ]
+          }
+        ],
+        "gaps": [],
+        "contacts": [
+          {
+            "point": [
+              35,
+              115
+            ],
+            "segments": [
+              "s1",
+              "s2",
+              "s3",
+              "s4"
+            ],
+            "alternatives": [
+              "crossing",
+              "junction"
+            ]
+          }
+        ]
+      },
+      "alternatives": [
+        {
+          "choices": [
+            "crossing"
+          ],
+          "status": "unresolved crossing continuation"
+        },
+        {
+          "choices": [
+            "junction"
+          ],
+          "status": "constructed"
+        }
+      ]
+    },
+    "B/G88-A-07": {
+      "placement": {
+        "units": "px",
+        "segments": [
+          {
+            "id": "s1",
+            "ends": [
+              [
+                12,
+                27
+              ],
+              [
+                35,
+                115
+              ]
+            ]
+          },
+          {
+            "id": "s2",
+            "ends": [
+              [
+                35,
+                115
+              ],
+              [
+                67,
+                199
+              ]
+            ]
+          },
+          {
+            "id": "s3",
+            "ends": [
+              [
+                70,
+                34
+              ],
+              [
+                "63",
+                "251/5"
+              ]
+            ]
+          },
+          {
+            "id": "s4",
+            "ends": [
+              [
+                "63",
+                "251/5"
+              ],
+              [
+                35,
+                115
+              ]
+            ]
+          },
+          {
+            "id": "s5",
+            "ends": [
+              [
+                35,
+                115
+              ],
+              [
+                12,
+                196
+              ]
+            ]
+          }
+        ],
+        "gaps": [],
+        "contacts": [
+          {
+            "point": [
+              35,
+              115
+            ],
+            "segments": [
+              "s1",
+              "s2",
+              "s4",
+              "s5"
+            ],
+            "alternatives": [
+              "crossing",
+              "junction"
+            ]
+          },
+          {
+            "point": [
+              "63",
+              "251/5"
+            ],
+            "segments": [
+              "s3",
+              "s4"
+            ],
+            "alternatives": [
+              "junction"
+            ]
+          }
+        ]
+      },
+      "alternatives": [
+        {
+          "choices": [
+            "crossing",
+            "junction"
+          ],
+          "status": "unresolved crossing continuation"
+        },
+        {
+          "choices": [
+            "junction",
+            "junction"
+          ],
+          "status": "constructed"
+        }
+      ]
+    },
+    "C/G88-A-07": {
+      "placement": {
+        "units": "px",
+        "segments": [
+          {
+            "id": "s1",
+            "ends": [
+              [
+                12,
+                27
+              ],
+              [
+                35,
+                115
+              ]
+            ]
+          },
+          {
+            "id": "s2",
+            "ends": [
+              [
+                35,
+                115
+              ],
+              [
+                67,
+                199
+              ]
+            ]
+          },
+          {
+            "id": "s3",
+            "ends": [
+              [
+                70,
+                34
+              ],
+              [
+                "175/3",
+                "61"
+              ]
+            ]
+          },
+          {
+            "id": "s4",
+            "ends": [
+              [
+                "175/3",
+                "61"
+              ],
+              [
+                35,
+                115
+              ]
+            ]
+          },
+          {
+            "id": "s5",
+            "ends": [
+              [
+                35,
+                115
+              ],
+              [
+                12,
+                196
+              ]
+            ]
+          }
+        ],
+        "contacts": [
+          {
+            "point": [
+              35,
+              115
+            ],
+            "segments": [
+              "s1",
+              "s2",
+              "s4",
+              "s5"
+            ],
+            "alternatives": [
+              "crossing",
+              "junction"
+            ]
+          },
+          {
+            "point": [
+              "175/3",
+              "61"
+            ],
+            "segments": [
+              "s3",
+              "s4"
+            ],
+            "alternatives": [
+              "junction"
+            ]
+          }
+        ],
+        "gaps": []
+      },
+      "alternatives": [
+        {
+          "choices": [
+            "crossing",
+            "junction"
+          ],
+          "status": "unresolved crossing continuation"
+        },
+        {
+          "choices": [
+            "junction",
+            "junction"
+          ],
+          "status": "constructed"
+        }
+      ]
+    },
+    "D/G88-A-07": {
+      "placement": {
+        "units": "px",
+        "segments": [
+          {
+            "id": "s1",
+            "ends": [
+              [
+                12,
+                27
+              ],
+              [
+                35,
+                115
+              ]
+            ]
+          },
+          {
+            "id": "s2",
+            "ends": [
+              [
+                35,
+                115
+              ],
+              [
+                67,
+                199
+              ]
+            ]
+          },
+          {
+            "id": "s3",
+            "ends": [
+              [
+                70,
+                34
+              ],
+              [
+                35,
+                115
+              ]
+            ]
+          },
+          {
+            "id": "s4",
+            "ends": [
+              [
+                35,
+                115
+              ],
+              [
+                12,
+                196
+              ]
+            ]
+          }
+        ],
+        "gaps": [],
+        "contacts": [
+          {
+            "point": [
+              35,
+              115
+            ],
+            "segments": [
+              "s1",
+              "s2",
+              "s3",
+              "s4"
+            ],
+            "alternatives": [
+              "crossing",
+              "junction"
+            ]
+          }
+        ]
+      },
+      "alternatives": [
+        {
+          "choices": [
+            "crossing"
+          ],
+          "status": "unresolved crossing continuation"
+        },
+        {
+          "choices": [
+            "junction"
+          ],
+          "status": "constructed"
+        }
+      ]
+    },
+    "C/G88-A-09": {
+      "placement": {
+        "units": "px",
+        "segments": [
+          {
+            "id": "s1",
+            "ends": [
+              [
+                "4",
+                "31"
+              ],
+              [
+                "19",
+                "183"
+              ]
+            ]
+          },
+          {
+            "id": "s2",
+            "ends": [
+              [
+                "43",
+                "39"
+              ],
+              [
+                "62",
+                "184"
+              ]
+            ]
+          },
+          {
+            "id": "s3",
+            "ends": [
+              [
+                "769/76",
+                "93"
+              ],
+              [
+                "7793/145",
+                "121"
+              ]
+            ]
+          }
+        ],
+        "contacts": [
+          {
+            "point": [
+              "769/76",
+              "93"
+            ],
+            "segments": [
+              "s1",
+              "s3"
+            ],
+            "alternatives": [
+              "junction",
+              "crossing"
+            ]
+          },
+          {
+            "point": [
+              "7793/145",
+              "121"
+            ],
+            "segments": [
+              "s2",
+              "s3"
+            ],
+            "alternatives": [
+              "junction",
+              "crossing"
+            ]
+          }
+        ],
+        "gaps": []
+      },
+      "alternatives": [
+        {
+          "choices": [
+            "junction",
+            "junction"
+          ],
+          "status": "constructed"
+        },
+        {
+          "choices": [
+            "junction",
+            "crossing"
+          ],
+          "status": "unresolved crossing continuation"
+        },
+        {
+          "choices": [
+            "crossing",
+            "junction"
+          ],
+          "status": "unresolved crossing continuation"
+        },
+        {
+          "choices": [
+            "crossing",
+            "crossing"
+          ],
+          "status": "unresolved crossing continuation"
+        }
+      ]
+    },
+    "D/G88-A-09": {
+      "placement": {
+        "units": "px",
+        "segments": [
+          {
+            "id": "s1",
+            "ends": [
+              [
+                4,
+                31
+              ],
+              [
+                19,
+                183
+              ]
+            ]
+          },
+          {
+            "id": "s2",
+            "ends": [
+              [
+                43,
+                39
+              ],
+              [
+                62,
+                184
+              ]
+            ]
+          },
+          {
+            "id": "s3",
+            "ends": [
+              [
+                "769/76",
+                93
+              ],
+              [
+                "7793/145",
+                121
+              ]
+            ]
+          }
+        ],
+        "gaps": [],
+        "contacts": [
+          {
+            "point": [
+              "769/76",
+              93
+            ],
+            "segments": [
+              "s1",
+              "s3"
+            ],
+            "alternatives": [
+              "junction"
+            ]
+          },
+          {
+            "point": [
+              "7793/145",
+              121
+            ],
+            "segments": [
+              "s2",
+              "s3"
+            ],
+            "alternatives": [
+              "junction"
+            ]
+          }
+        ]
+      },
+      "alternatives": [
+        {
+          "choices": [
+            "junction",
+            "junction"
+          ],
+          "status": "constructed"
+        }
+      ]
+    },
+    "D/G88-A-10": {
+      "placement": {
+        "units": "px",
+        "segments": [
+          {
+            "id": "s1",
+            "ends": [
+              [
+                "1374/49",
+                40
+              ],
+              [
+                "1962/49",
+                187
+              ]
+            ]
+          },
+          {
+            "id": "s2",
+            "ends": [
+              [
+                8,
+                "5417/53"
+              ],
+              [
+                61,
+                "6583/53"
+              ]
+            ]
+          }
+        ],
+        "gaps": [],
+        "contacts": [
+          {
+            "point": [
+              34,
+              113
+            ],
+            "segments": [
+              "s1",
+              "s2"
+            ],
+            "alternatives": [
+              "crossing",
+              "junction"
+            ]
+          }
+        ]
+      },
+      "alternatives": [
+        {
+          "choices": [
+            "crossing"
+          ],
+          "status": "constructed"
+        },
+        {
+          "choices": [
+            "junction"
+          ],
+          "status": "constructed"
+        }
+      ]
+    },
+    "A/G88-A-11": {
+      "placement": {
+        "units": "px",
+        "segments": [
+          {
+            "id": "s1",
+            "ends": [
+              [
+                "14",
+                "36"
+              ],
+              [
+                "21",
+                "175"
+              ]
+            ]
+          }
+        ],
+        "gaps": [],
+        "contacts": []
+      },
+      "alternatives": [
+        {
+          "choices": [],
+          "status": "constructed"
+        }
+      ]
+    },
+    "D/G88-A-11": {
+      "placement": {
+        "units": "px",
+        "segments": [
+          {
+            "id": "s1",
+            "ends": [
+              [
+                14,
+                36
+              ],
+              [
+                21,
+                175
+              ]
+            ]
+          }
+        ],
+        "gaps": [],
+        "contacts": []
+      },
+      "alternatives": [
+        {
+          "choices": [],
+          "status": "constructed"
+        }
+      ]
+    },
+    "E/G88-A-17": {
+      "placement": {
+        "units": "px",
+        "segments": [
+          {
+            "id": "s1",
+            "ends": [
+              [
+                "43",
+                "22"
+              ],
+              [
+                "25",
+                "181"
+              ]
+            ]
+          },
+          {
+            "id": "s2",
+            "ends": [
+              [
+                "43",
+                "22"
+              ],
+              [
+                "23",
+                "49"
+              ]
+            ]
+          },
+          {
+            "id": "s3",
+            "ends": [
+              [
+                "43",
+                "22"
+              ],
+              [
+                "63",
+                "43"
+              ]
+            ]
+          }
+        ],
+        "gaps": [],
+        "contacts": [
+          {
+            "point": [
+              "43",
+              "22"
+            ],
+            "segments": [
+              "s1",
+              "s2",
+              "s3"
+            ],
+            "alternatives": [
+              "junction"
+            ]
+          }
+        ]
+      },
+      "alternatives": [
+        {
+          "choices": [
+            "junction"
+          ],
+          "status": "constructed"
+        }
+      ]
+    },
+    "F/G88-A-17": {
+      "placement": {
+        "units": "px",
+        "segments": [
+          {
+            "id": "s1",
+            "ends": [
+              [
+                43,
+                22
+              ],
+              [
+                25,
+                181
+              ]
+            ]
+          },
+          {
+            "id": "s2",
+            "ends": [
+              [
+                43,
+                22
+              ],
+              [
+                23,
+                49
+              ]
+            ]
+          },
+          {
+            "id": "s3",
+            "ends": [
+              [
+                43,
+                22
+              ],
+              [
+                63,
+                43
+              ]
+            ]
+          }
+        ],
+        "gaps": [],
+        "contacts": [
+          {
+            "point": [
+              43,
+              22
+            ],
+            "segments": [
+              "s1",
+              "s2",
+              "s3"
+            ],
+            "alternatives": [
+              "junction"
+            ]
+          }
+        ]
+      },
+      "alternatives": [
+        {
+          "choices": [
+            "junction"
+          ],
+          "status": "constructed"
+        }
+      ]
+    },
+    "E/G88-A-22": {
+      "placement": {
+        "units": "px",
+        "segments": [
+          {
+            "id": "s1",
+            "ends": [
+              [
+                18,
+                24
+              ],
+              [
+                68,
+                25
+              ]
+            ]
+          },
+          {
+            "id": "s2",
+            "ends": [
+              [
+                68,
+                25
+              ],
+              [
+                68,
+                92
+              ]
+            ]
+          },
+          {
+            "id": "s3",
+            "ends": [
+              [
+                68,
+                92
+              ],
+              [
+                14,
+                95
+              ]
+            ]
+          },
+          {
+            "id": "s4",
+            "ends": [
+              [
+                14,
+                95
+              ],
+              [
+                18,
+                24
+              ]
+            ]
+          }
+        ],
+        "gaps": [],
+        "contacts": [
+          {
+            "point": [
+              18,
+              24
+            ],
+            "segments": [
+              "s4",
+              "s1"
+            ],
+            "alternatives": [
+              "junction"
+            ]
+          },
+          {
+            "point": [
+              68,
+              25
+            ],
+            "segments": [
+              "s1",
+              "s2"
+            ],
+            "alternatives": [
+              "junction"
+            ]
+          },
+          {
+            "point": [
+              68,
+              92
+            ],
+            "segments": [
+              "s2",
+              "s3"
+            ],
+            "alternatives": [
+              "junction"
+            ]
+          },
+          {
+            "point": [
+              14,
+              95
+            ],
+            "segments": [
+              "s3",
+              "s4"
+            ],
+            "alternatives": [
+              "junction"
+            ]
+          }
+        ]
+      },
+      "alternatives": [
+        {
+          "choices": [
+            "junction",
+            "junction",
+            "junction",
+            "junction"
+          ],
+          "status": "constructed"
+        }
+      ]
+    },
+    "E/G88-A-24": {
+      "placement": {
+        "units": "px",
+        "segments": [
+          {
+            "id": "s1",
+            "ends": [
+              [
+                52,
+                42
+              ],
+              [
+                29,
+                23
+              ]
+            ]
+          },
+          {
+            "id": "s2",
+            "ends": [
+              [
+                29,
+                23
+              ],
+              [
+                12,
+                54
+              ]
+            ]
+          },
+          {
+            "id": "s3",
+            "ends": [
+              [
+                12,
+                54
+              ],
+              [
+                12,
+                64
+              ]
+            ]
+          },
+          {
+            "id": "s4",
+            "ends": [
+              [
+                12,
+                64
+              ],
+              [
+                33,
+                96
+              ]
+            ]
+          },
+          {
+            "id": "s5",
+            "ends": [
+              [
+                33,
+                96
+              ],
+              [
+                73,
+                146
+              ]
+            ]
+          },
+          {
+            "id": "s6",
+            "ends": [
+              [
+                "299/5",
+                71
+              ],
+              [
+                "114/5",
+                171
+              ]
+            ]
+          }
+        ],
+        "gaps": [],
+        "contacts": [
+          {
+            "point": [
+              29,
+              23
+            ],
+            "segments": [
+              "s1",
+              "s2"
+            ],
+            "alternatives": [
+              "junction"
+            ]
+          },
+          {
+            "point": [
+              12,
+              54
+            ],
+            "segments": [
+              "s2",
+              "s3"
+            ],
+            "alternatives": [
+              "junction"
+            ]
+          },
+          {
+            "point": [
+              12,
+              64
+            ],
+            "segments": [
+              "s3",
+              "s4"
+            ],
+            "alternatives": [
+              "junction"
+            ]
+          },
+          {
+            "point": [
+              33,
+              96
+            ],
+            "segments": [
+              "s4",
+              "s5"
+            ],
+            "alternatives": [
+              "junction"
+            ]
+          },
+          {
+            "point": [
+              45,
+              111
+            ],
+            "segments": [
+              "s5",
+              "s6"
+            ],
+            "alternatives": [
+              "crossing",
+              "junction"
+            ]
+          }
+        ]
+      },
+      "alternatives": [
+        {
+          "choices": [
+            "junction",
+            "junction",
+            "junction",
+            "junction",
+            "crossing"
+          ],
+          "status": "constructed"
+        },
+        {
+          "choices": [
+            "junction",
+            "junction",
+            "junction",
+            "junction",
+            "junction"
+          ],
+          "status": "constructed"
+        }
+      ]
+    }
+  }
+}
