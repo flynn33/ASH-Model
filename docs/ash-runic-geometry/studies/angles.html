@@ -1,0 +1,210 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>What do angles fix? · ASH Runic Geometry</title>
+<style>
+:root{color-scheme:light;--ink:#133631;--sub:#45615c;--paper:#f8f6ef;--green:#00675e;--clay:#aa3813;--rule:#c8d4c9}
+*{box-sizing:border-box}
+body{margin:0;background:var(--paper);color:var(--ink);font:16px/1.48 system-ui,sans-serif}
+main{width:min(1020px,92%);margin:0 auto;padding:32px 0}
+header,footer{display:flex;align-items:center;justify-content:space-between;gap:10px;flex-wrap:wrap}
+header{border-bottom:2px solid var(--ink);padding-bottom:13px}
+.kicker,header{font:700 12px/1.4 ui-monospace,monospace;letter-spacing:.11em;text-transform:uppercase;color:var(--green)}
+h1,h2{font-family:Georgia,serif;line-height:1.06;letter-spacing:-.035em;margin:.25em 0;font-weight:500}
+h1{font-size:clamp(38px,6vw,68px);margin:.48em 0 .15em}
+h2{font-size:clamp(28px,4vw,38px)}
+p{margin:.7em 0;color:var(--sub);max-width:68ch}
+.lead{font-size:clamp(17px,2.2vw,21px);margin:0 0 28px}
+section{display:grid;grid-template-columns:46% 1fr;gap:5%;padding:26px 0;border-top:1px solid var(--rule);align-items:center}
+figure{margin:0;background:#eef3eb;border:1px solid var(--rule);border-radius:7px;overflow:hidden}
+svg{display:block;width:100%;height:auto;background-image:radial-gradient(#bfcfc3 .8px,transparent .9px);background-size:19px 19px}
+svg text{font:600 16px system-ui,sans-serif;fill:var(--ink);paint-order:stroke;stroke:#eef3eb;stroke-width:5;stroke-linejoin:round}
+figcaption{display:flex;align-items:center;justify-content:center;flex-wrap:wrap;gap:4px 22px;padding:12px 6px;font-size:13px;border-top:1px solid var(--rule);font-weight:600}
+figcaption span:before{content:"";display:inline-block;width:22px;margin:0 8px 3px 0;border-top:3px solid var(--green)}
+span.ghost:before{border-top:3px dashed #788782}
+span.exit:before{border-color:var(--clay)}
+.readout{display:flex;align-items:center;justify-content:space-between;flex-wrap:wrap;border-block:1px solid var(--rule);padding:12px 0;gap:10px;margin:17px 0;font-weight:600;color:var(--green)}
+output, .number{font:600 29px ui-monospace,monospace;letter-spacing:-.04em;font-variant-numeric:tabular-nums;color:var(--clay)}
+label{display:block;font-weight:600;font-size:14px}
+input{width:100%;margin:0;accent-color:var(--green);cursor:pointer;height:36px}
+.buttons{display:flex;gap:8px;justify-content:space-between;flex-wrap:wrap}
+button{appearance:none;cursor:pointer;padding:10px 14px;min-height:44px;background:transparent;border:1px solid var(--green);color:var(--green);font:600 14px system-ui,sans-serif;border-radius:6px}
+button:hover{background:#e1ece4}
+button[aria-pressed=true]{background:var(--green);color:white}
+button:focus-visible,input:focus-visible,summary:focus-visible{outline:3px solid var(--clay);outline-offset:3px}
+.note,footer,details{color:var(--sub);font-size:14px}
+strong{color:var(--ink)}
+details{margin-top:12px}
+summary{cursor:pointer;color:var(--green);font-weight:650}
+footer{border-top:1px solid var(--rule);padding:20px 0}
+a{color:var(--green);text-underline-offset:4px}
+.tallies{display:grid;grid-template-columns:1fr 1fr;gap:20px;border-block:1px solid var(--rule);margin:18px 0;padding:12px 0}
+.tallies div{display:flex;gap:11px;align-items:center;font-size:14px;font-weight:600}
+#why{min-height:3em}
+#routes{max-height:340px}
+@media(max-width:730px){
+main{padding-top:18px;width:min(92%,510px)}
+header{font-size:11px}
+section{display:flex;flex-direction:column;align-items:stretch;gap:14px;padding:19px 0}
+figure{order:1}
+.controls{display:contents}
+.intro{order:0}
+.operate{order:2}
+.intro p{margin-bottom:0}
+button{font-size:13px;padding:9px}
+.readout{margin:0 0 14px;font-size:15px}
+output{font-size:24px}
+#why{min-height:0}
+.tallies{margin:14px 0}
+.tallies div{gap:6px}
+svg text{font-size:17px}
+}
+</style>
+</head>
+<body>
+<main>
+<header><span>ASH Runic Geometry</span><span>ARG-22 &amp; ARG-23</span></header>
+<h1>What do angles fix?</h1>
+<p class="lead">Change the proportions of a loop, then change the paths through a crossing. Watch what stays the same.</p>
+<noscript>Enable JavaScript to explore the diagrams offline.</noscript>
+<section aria-labelledby="loop-title">
+<figure>
+<svg id="loop" viewBox="0 0 410 358" role="img" aria-label="Four-sided loop ABCD with the same angles at every slider position. The dashed line shows the corrected drawing.">
+<polygon id="fixed" stroke="#788782" fill="none" stroke-width="2.5" stroke-dasharray="6 5"/>
+<polygon id="current" stroke="#00675e" fill="#00675e" fill-opacity=".055" stroke-width="3.4"/>
+<g id="corners"></g>
+</svg>
+<figcaption><span class="ghost">Corrected drawing</span><span>Current shape</span></figcaption>
+</figure>
+<div class="controls">
+<div class="intro">
+<div class="kicker">Position 22 · Closed loop</div>
+<h2 id="loop-title">Four angles, many shapes</h2>
+<p>Keep AB fixed and lengthen BC. The other two sides adjust to close the loop. Every side keeps its direction.</p>
+</div>
+<div class="operate">
+<div class="readout"><span>Squared ratio &nbsp; AB² / BC²</span><output id="ratio" for="length"></output></div>
+<label for="length">BC relative to its corrected length &nbsp; <span id="factor"></span></label>
+<input id="length" type="range" min="0" max="100" value="50" step="1">
+<div class="buttons">
+<button id="original">Corrected · 1×</button>
+<button id="alternative">Alternative · 2×</button>
+</div>
+<p class="note">The angles leave one free proportion. Fixing <strong>AB² / BC² = 2501/4489</strong> (about 0.5571) selects the corrected shape up to rotation, reflection, translation and uniform scale.</p>
+<details><summary>How the slider works</summary>
+<p>The two slider endpoints come from the verified solutions in ARG-23. Corresponding vertices move along straight lines between them. Each side vector stays a positive multiple of its initial vector, so the angles stay fixed. The intermediate shapes illustrate this relationship. They add no new observations.</p>
+<p>At this setting, the exact squared ratio is <strong id="fraction"></strong>. The angles beside the drawing are calculated from the displayed geometry and rounded to two decimal places.</p>
+</details>
+</div>
+</div>
+</section>
+<section aria-labelledby="path-title">
+<figure>
+<svg id="routes" viewBox="0 0 410 330" role="img" aria-label="A bent path meets a straight line. The available exits depend on whether the two strokes join.">
+<defs>
+<marker id="straight-arrow" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="4" markerHeight="4" orient="auto-start-reverse"><path d="M0 0 L10 5 L0 10Z" fill="#00675e"/></marker>
+<marker id="turn-arrow" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="4" markerHeight="4" orient="auto-start-reverse"><path d="M0 0 L10 5 L0 10Z" fill="#aa3813"/></marker>
+</defs>
+<g transform="translate(128,-10) scale(1.85)" stroke-linecap="round" fill="none">
+<path d="M59.8 71L45 111L22.8 171" stroke="#788782" stroke-width="1.8"/>
+<path d="M52 42L29 23L12 54L12 64L33 96L45 111L73 146" stroke="#00675e" stroke-width="2.3" marker-end="url(#straight-arrow)"/>
+<path id="exits" d="M59.8 71L45 111L22.8 171" stroke="#aa3813" stroke-width="2.3" marker-start="url(#turn-arrow)" marker-end="url(#turn-arrow)"/>
+<circle id="join" cx="45" cy="111" r="3.8" stroke="#00675e" stroke-width="1.8" fill="#eef3eb"/>
+<circle cx="52" cy="42" r="3.3" fill="#00675e"/>
+</g>
+<text x="241" y="72">Start</text>
+<path d="M201 195H141" fill="none" stroke="#6d827a" stroke-width="1.4"/>
+<text x="132" y="200" text-anchor="end" id="node"></text>
+</svg>
+<figcaption><span>Through path</span><span class="exit" id="turn-key">Extra exits</span></figcaption>
+</figure>
+<div class="controls">
+<div class="intro">
+<div class="kicker">Position 24 · Intersection</div>
+<h2 id="path-title">Same lines, different paths</h2>
+<p>Follow the green stroke from the dot. Choose whether you can change lines at the intersection.</p>
+</div>
+<div class="operate">
+<div class="buttons" role="group" aria-label="Intersection rule">
+<button id="free" aria-pressed="true">Crossing</button>
+<button id="joined" aria-pressed="false">Junction</button>
+</div>
+<div aria-live="polite">
+<div class="tallies">
+<div><span class="number" id="two"></span>Two-turn paths</div>
+<div><span class="number" id="three"></span>Three-turn paths</div>
+</div>
+<p id="why"></p>
+</div>
+<p class="note">Counts cover the whole drawing. Each path is counted once in either direction. A straight passage adds no turn. Both versions use the same coordinates.</p>
+</div>
+</div>
+</section>
+<footer>
+<span>Corrected geometry · Machine calculations</span>
+<span><a href="ARG-23/README.md">Shape recovery</a> &nbsp;·&nbsp; <a href="ARG-22/README.md">Path counts</a></span>
+</footer>
+</main>
+<script>
+"use strict";
+const el = id => document.getElementById(id);
+const names = "ABCD";
+// ARG-23 freedom.json, E/G88-A-22, solutions in the scoring key's orientation.
+// d = 1 + 603 t/637 solves the two closure equations with BC scaled by 1 + t.
+function points(t){
+  const d = 1 + 603*t/637;
+  return [[18,24],[68,25],[68,92+67*t],[18-4*d,24+71*d]];
+}
+function project([x,y]){return [155+1.96*(x-14),39+1.96*(y-24)];}
+function polygon(p){return p.map(project).map(v=>v.join(",")).join(" ");}
+function unit(a,b){
+  const x=b[0]-a[0],y=b[1]-a[1],n=Math.hypot(x,y);
+  return [x/n,y/n];
+}
+function corner(p,i){
+  const [x,y]=p[i];
+  const a=unit(p[i],p[(i+3)%4]),b=unit(p[i],p[(i+1)%4]);
+  const degrees=Math.atan2(Math.abs(a[0]*b[1]-a[1]*b[0]),a[0]*b[0]+a[1]*b[1])*180/Math.PI;
+  const end=i===0||i===3;
+  const labelX=x+(end?-14:14);
+  return `<path d="M${x+17*a[0]} ${y+17*a[1]} A17 17 0 0 0 ${x+17*b[0]} ${y+17*b[1]}" stroke="#aa3813" fill="none" stroke-width="2"/>
+    <circle cx="${x}" cy="${y}" r="4" fill="#00675e"/>
+    <text x="${labelX}" y="${y+5}" text-anchor="${end?'end':'start'}">${names[i]} · ${degrees.toFixed(2)}°</text>`;
+}
+function gcd(a,b){return b?gcd(b,a%b):a;}
+function draw(){
+  const n=Number(el("length").value);
+  const p=points(n/100);
+  el("current").setAttribute("points",polygon(p));
+  el("corners").innerHTML=p.map((_,i)=>corner(p.map(project),i)).join("");
+  const top=2501*10000,bottom=4489*(100+n)**2,g=gcd(top,bottom);
+  el("ratio").textContent=(top/bottom).toFixed(4);
+  el("fraction").textContent=(top/g)+"/"+(bottom/g);
+  el("factor").textContent=(1+n/100).toFixed(2)+"×";
+  el("length").setAttribute("aria-valuetext",el("factor").textContent+" corrected BC");
+}
+el("fixed").setAttribute("points",polygon(points(0)));
+el("length").addEventListener("input",draw);
+el("original").onclick=()=>{el("length").value=0;draw();};
+el("alternative").onclick=()=>{el("length").value=100;draw();};
+// ARG-22 paths.json, E/G88-A-24. Counts include windows elsewhere on the path.
+function crossing(joined){
+  el("free").setAttribute("aria-pressed",String(!joined));
+  el("joined").setAttribute("aria-pressed",String(joined));
+  el("node").textContent=joined?"Junction":"Crossing";
+  el("join").setAttribute("fill",joined?"#00675e":"#eef3eb");
+  el("exits").style.display=joined?"":"none";
+  el("turn-key").hidden=!joined;
+  el("two").textContent=joined?5:3;
+  el("three").textContent=joined?4:2;
+  el("why").textContent=joined?"Two extra exits are available. Each adds one two-turn path and one three-turn path.":"Travel straight through the crossing. The other line offers no exit from the green stroke.";
+}
+el("free").onclick=()=>crossing(false);
+el("joined").onclick=()=>crossing(true);
+draw();
+crossing(false);
+</script>
+</body>
+</html>

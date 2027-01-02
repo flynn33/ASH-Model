@@ -1,6 +1,6 @@
 # ASH Runic Geometry roadmap
 
-**2 January 2027 · Version 0.5.0 · Corrected geometry**
+**2 January 2027 · Corrected geometry · All five phases complete**
 
 [Phase plans](plans/README.md) · [Fixed inputs](plans/geometry-inputs.json) · [Results to date](studies/progress.md) · [ASH mathematics](MATHEMATICS.md) · [Repository tracker](../../ROADMAP.md)
 
@@ -8,11 +8,11 @@
 
 ## Next research phases
 
-Start with **[ARG-21 · Angles on a shared line](plans/ARG-21.md)**. At position 09 a single crossbar meets two staves. Measuring the smaller angle at each end discards which way each stave leans. The example below fixes the two smaller angles, every relative segment length and the graph. Only the arrangement changes.
+**[Results and replay commands for ARG-21 through ARG-25](studies/findings.md)** At position 09 a single crossbar meets two staves. Measuring the smaller angle at each end discards which way each stave leans. The example below fixes the two smaller angles, every relative segment length and the graph. Only the arrangement changes.
 
 ![Two constructed crossbars with equal local angles but different relative stave directions](plans/linked-angles.svg)
 
-Can the measurement separate A and B while recognizing a rotated, reflected or uniformly scaled copy of either? Test that first. Then apply the same rule to the fixed drawings, starting with 09. The illustration is a constructed check, separate from the results.
+The measurement separated A and B and preserved similarity under the registered transformations. The illustration is a constructed check. The table below preserves the original questions and dependencies.
 
 | Phase | Question | Required result | Depends on |
 |---|---|---|---|
@@ -22,7 +22,7 @@ Can the measurement separate A and B while recognizing a rotated, reflected or u
 | [ARG-24](plans/ARG-24.md) | Does ASH preserve the angular relationships found independently? | Fixed map, coverage, collisions and exact comparison with other labelings, or a demonstrated limitation | 22 and 23 |
 | [ARG-25](plans/ARG-25.md) | Can a hidden direction be recovered? | Paired predictions, ambiguity, failures and reproducible release | 22 and 23 for geometry, 24 for the ASH comparison |
 
-All five phases are planned. ARG-21 is ready. A negative result closes a question when the evidence and checks are complete. The geometric prediction test proceeds even if no usable ASH map emerges.
+All five studies reached their registered endpoints. The ASH association test had no positive pair. The prediction test went ahead and is reported separately.
 
 ## Decisions that apply throughout
 
@@ -43,7 +43,7 @@ The [junction study](studies/ARG-15/README.md) supplies the placements. The [ang
 | 24 | Open chain and a contact with two graph choices |
 | 06, 07, 10, 11, 17 | Single bend, four arms, through lines, no contact and a three-ray junction |
 
-The [phase index](plans/README.md) defines the evidence package, independent checks and stopping rules. The first action is to verify the input hashes and record the ARG-21 comparison rules before computing a new table.
+The [phase index](plans/README.md) defines the evidence package, independent checks and stopping rules. The linked plan index is frozen with the study inputs. The [study summary](studies/findings.md) records the outcomes.
 
 ## Prior studies
 

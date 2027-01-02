@@ -2,9 +2,7 @@
 
 **2 January 2027 · [Roadmap](../ROADMAP.md) · [Phase plans](../plans/README.md) · [Constructed controls](controls/README.md)**
 
-**Next · [ARG-21, angles on a shared line](../plans/ARG-21.md).** The [corrected geometry](ARG-15/witnesses.json) and [angle inventory](ARG-20/contacts.json) are sufficient for the next phase. The new [five-phase plan](../plans/README.md#current-investigations) covers linked turns, recurrence, reconstruction, ASH comparison and masked direction prediction. None of these five tests has been scored.
-
-The first comparison uses the crossbar at 09. A change of tilt can preserve both smaller openings. The test keeps a common direction along the bar and checks the arrangement on both sides. The [roadmap](../ROADMAP.md#next-research-phases) illustrates the distinction.
+**[ARG-21 through ARG-25 are complete](findings.md).** Exact angles with contact order recovered all relative directions in the 17 complete assignments. The seven unresolved graph choices remain open. The tested ASH rule supplied no unique prediction. [Replay all five studies](findings.md#reproduce-the-five-studies).
 
 ## What changed
 
@@ -46,7 +44,7 @@ The table records earlier results. Deferred studies and their original requireme
 | [17 · Bit stability](ARG-17/README.md) | Deferred | Finite examples verify joint decisions and all 256 parity extensions. | A continuous historical domain still needs the frozen ARG-02 map and feasibility proofs. |
 | [18 · Connected paths](ARG-18/equivalence.md) | Complete | Binary occupancy reduced 44 next-step options to 22. The planar subset calculation reproduced every binary decision. | This fixture tests a path constraint. Dimensional preference and accuracy remain open. |
 | [19 · Predictive value](ARG-19/README.md) | Deferred | A supplied orbit allows at most one missing ray on the control grid. The fragment's own orbit rejects all additions. | Any usable orbit needs an independent source. A blind comparison still requires an unopened ARG-14 challenge. |
-| [20 · Intersection angles](ARG-20/README.md) | Complete | A straight X fits all four readings at 07. Its opening stays below both at 09. Positions 09, 10 and 24 admit a common interval. | [ARG-21](../plans/ARG-21.md) will compare linked contacts. The straight X is conditional. |
+| [20 · Intersection angles](ARG-20/README.md) | Complete | A straight X fits all four readings at 07. Its opening stays below both at 09. Positions 09, 10 and 24 admit a common interval. | [ARG-21](ARG-21/README.md) compared linked contacts. The straight X is conditional. |
 
 The completed studies close only the development and constructed comparisons in their plans. Independent machine review reproduced the 2,107 junction comparisons at the chosen placements and the connected-path assignments. The measurements, scripts and tests are included in the release inventory. The mathematical checks use exact arithmetic. No empirical measurement thresholds were fitted, no blind answer key was opened and no historical model was selected.
 

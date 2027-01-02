@@ -20,7 +20,7 @@ The earlier repository overstated self-duality in nine dimensions, error correct
 
 [Research plan](docs/ash-runic-geometry/README.md) · [Mathematics](docs/ash-runic-geometry/MATHEMATICS.md) · [Roadmap](docs/ash-runic-geometry/ROADMAP.md)
 
-The [current investigation](docs/ash-runic-geometry/plans/ARG-21.md) measures angles at connected intersections in corrected Elder Futhark geometry. The next studies test repeated turns, reconstruction from angles and the predictive contribution of ASH. They use the existing straight-segment drawings.
+The [five corrected-geometry studies](docs/ash-runic-geometry/studies/findings.md) recovered every relative direction in 17 complete graph assignments. Seven of eight positions admitted multiple shapes. The tested ASH filter abstained throughout a separate masked prediction challenge.
 
 ## ASH-Network research
 

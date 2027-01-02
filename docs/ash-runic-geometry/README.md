@@ -1,12 +1,14 @@
 # ASH Runic Geometry
 
-**Corrected geometry · Research plan v0.5.0 · 2 January 2027**
+**Corrected geometry · Results from ARG-21 through ARG-25 · 2 January 2027**
 
 What information do angles carry when we follow them from one intersection to the next? We study the existing straight-segment drawings as mathematical objects. The goal is to determine which angular relationships recur, which parts of a drawing they determine and whether the ASH Model improves a prediction made from geometry alone.
 
 [Current roadmap](ROADMAP.md#next-research-phases) · [Five investigation plans](plans/README.md) · [Fixed geometry inputs](plans/geometry-inputs.json) · [Findings](studies/progress.md) · [ASH mathematics](MATHEMATICS.md)
 
-## First investigation
+## [Five completed studies](studies/findings.md)
+
+With contact order and angles, every relative direction was recoverable in the 17 complete graph assignments. Proportions remained free at seven of eight positions. The ASH filter abstained throughout the separate prediction test. [Reproduce the calculations](studies/findings.md#reproduce-the-five-studies).
 
 [ARG-21](plans/ARG-21.md) starts at the two ends of one crossbar. The constructed examples below have equal smaller openings, identical relative lengths and the same connections. Look at which side of the bar contains each acute sector.
 
@@ -35,4 +37,4 @@ python3.12 -m tools.runic.arg15 --check
 python3.12 -m tools.runic.angles.arg20 --check
 ~~~
 
-These commands replay earlier results. The [new studies](plans/README.md#current-investigations) are planned. They require no new readings or source collection. The [earlier plans](plans/README.md#sequence-and-dependencies) and [original archive](plans/ASH-Runic-Geometry-Master-Plans.zip) remain available for reference.
+These commands replay earlier results. The [approved study plans](plans/README.md#current-investigations) are preserved as registered. The [earlier plans](plans/README.md#sequence-and-dependencies) and [original archive](plans/ASH-Runic-Geometry-Master-Plans.zip) remain available for reference.
