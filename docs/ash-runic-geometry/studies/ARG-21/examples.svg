@@ -1,0 +1,27 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 960 305" width="960" height="305" role="img" aria-labelledby="title desc">
+  <title id="title">The same two smaller openings can belong to different pairs of staves</title>
+  <desc id="desc">Both crossbars join the midpoints of equal staves. A has two parallel staves. B reverses the tilt of just the right stave. Each shaded angle has tangent four thirds.</desc>
+  <rect width="960" height="305" rx="12" fill="#f7f6ef"/>
+  <path d="M480 18V287" stroke="#becdc7"/>
+  <g font-family="Arial,sans-serif" text-anchor="middle" fill="#153f40">
+    <g font-weight="bold" font-size="21">
+      <text x="240" y="37">A · Parallel staves</text>
+      <text x="720" y="37">B · One tilt reversed</text>
+    </g>
+    <g stroke-width="2">
+      <path d="M144 155h45A45 45 0 0 1 171 191Z M336 155h-45A45 45 0 0 1 309 119Z" stroke="#007266" fill="#bbe0d4"/>
+      <path d="M624 155h45A45 45 0 0 1 651 191Z M816 155h-45A45 45 0 0 0 789 191Z" stroke="#a74719" fill="#f4d6bb"/>
+    </g>
+    <path d="M72 59l144 192 M264 59l144 192 M144 155H336 M552 59l144 192 M888 59L744 251 M624 155H816" stroke="#153f40" stroke-width="5" stroke-linecap="round" fill="none"/>
+    <g font-size="16" font-weight="bold">
+      <text x="211" y="189" fill="#00675d">53.13°</text>
+      <text x="269" y="131" fill="#00675d">53.13°</text>
+      <text x="689" y="189" fill="#933e12">53.13°</text>
+      <text x="751" y="189" fill="#933e12">53.13°</text>
+    </g>
+    <g font-size="17">
+      <text x="240" y="285">Openings on opposite sides of the bar</text>
+      <text x="720" y="285">Openings on the same side of the bar</text>
+    </g>
+  </g>
+</svg>

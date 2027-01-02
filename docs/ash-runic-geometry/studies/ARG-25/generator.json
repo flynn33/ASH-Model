@@ -1,0 +1,27 @@
+{
+  "study": "ARG-25",
+  "date": "2027-01-02",
+  "generator": "tools/runic/geometry/challenge.py",
+  "population": "Finite constructed simple open chains with four turns and five segments. No corrected position enters the scored challenge.",
+  "signed_turns": {
+    "-3": [-3, -4],
+    "-2": [0, -1],
+    "-1": [3, -4],
+    "1": [3, 4],
+    "2": [0, 1],
+    "3": [-3, 4]
+  },
+  "witness": "Start at (0,0) then (1,0). Multiply the previous directed edge as a complex number by the unit version of each turn pair divided by 8. Every next tip is at least 4/5 of its step off the previous supporting line. Subsequent travel is less than 1/7 of that step. Check all nonadjacent segments for contact and invert every turn exactly.",
+  "symmetry": "Deduplicate complete words under reflection (negate all turns), reversal (reverse and negate) and their product. Normalize the first visible turn to positive. The attachment and reference fix the traversal of an open packet. A noncollinear bend rules out further reflection symmetry.",
+  "draw": "Independent private 32-byte seed and salt. Ascending SHA-256 of seed bytes followed by compact UTF-8 JSON [domain,word], breaking ties lexicographically by word. Domains root, end and prefix are separate. One draw only. Abort if a specified quota fails.",
+  "operation_order": [
+    "Choose the lexicographic minimum of each ordered two-turn root orbit. Rank all 12 roots under domain root. First six go to development, last six to evaluation. Keep every generated word of a root together.",
+    "For every orientation a,b of a root form repeat a,b,a,b then reverse a,b,b,a. Keep one copy per complete orbit, repeat taking precedence. For each orbit retain the first orientation with positive first turn in the order under domain end.",
+    "Rank every three-turn prefix with positive first turn under domain prefix. Complete each prefix with all six independent terminal choices. Reject the entire batch if any complete orbit repeats internally or has already been retained in either partition. Keep the first eight accepted batches for development and the next eight for evaluation. Stop at 16. Prefixes are selected under these constraints, not sampled as unrestricted independent draws.",
+    "Verify whole-drawing uniqueness via squared distance matrices up to path reversal and scale. Independently group visible chains by their normalized squared distance matrices in anchored path order. Reject disagreements with the normalized turn words."
+  ],
+  "public_mask": "Lexicographically sorted development words and one sorted packet per distinct visible three-turn word. No evaluation counts, labels, row IDs, contact sectors at the mask, full geometry, bounds, orbits or states. Each packet has all six candidate turns with the last visible edge as its reference.",
+  "commitment": "SHA-256 of salt bytes followed by UTF-8 JSON of {masked:masked.json,answers:answers.json without salt}, keys recursively sorted and no whitespace. Store seed and salt as lowercase hex. Publish the salted digest and masked inputs before forecasts. Release answers only after forecasts are committed.",
+  "weights": "One vote per full evaluation orbit within each family, then weight the three families equally. Keep every terminal alternative of an independent prefix. Count a unique correct prediction as one, a tie, error or abstention as zero. Packet ceiling is the largest answer frequency divided by the packet count. Also report family ceilings. No forced checks enter the score.",
+  "failure": "Any duplicate orbit, non-simple witness, failed turn inversion, absent family, incomplete split, discrepant metric grouping or commitment mismatch stops evaluation."
+}

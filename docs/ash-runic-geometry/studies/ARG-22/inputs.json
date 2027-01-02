@@ -1,0 +1,19 @@
+{
+  "docs/ash-runic-geometry/baseline.json": "e3c091f2d1cbe706e95ac59eeb5998b688da101a2f61a422ea07065727adef05",
+  "docs/ash-runic-geometry/plans/ARG-22.md": "58468db42cb9ac48f33972f7080437772872d26081cf1ef89fc77c0fe8967bfb",
+  "docs/ash-runic-geometry/plans/README.md": "2a755d4ee4f601bcfc657d5458b747ec18d5797d74142064daa9230df4c5f704",
+  "docs/ash-runic-geometry/plans/geometry-inputs.json": "1ef70c8def4417b11acf97f5921da2a2193f9769f28a0ae39420b5e352e1bcde",
+  "docs/ash-runic-geometry/studies/ARG-15/runs.csv": "26274e93251b242329ec7778a57ff03d01a55b8cc119c0ef934001c62b7066b5",
+  "docs/ash-runic-geometry/studies/ARG-15/witnesses.json": "f28ba7b28f4b5beabdda5fdcadfbdd2369d997dc1d0ae07d3c1f7ebae8e09c80",
+  "docs/ash-runic-geometry/studies/ARG-20/bounds.json": "4514af90ef1202b016b05d5cc2a033c50a65e84f536533a9432dfaa4116ece8a",
+  "docs/ash-runic-geometry/studies/ARG-20/contacts.json": "5ca2c63cda8fd1b8e00db2047b3ec7e061b853ac9d06cae6da62a6667e37494c",
+  "docs/ash-runic-geometry/studies/ARG-20/controls.json": "5091ec14e238119e1589fb2c86054193ec475fcac5403219f1148fba50cb4fc3",
+  "docs/ash-runic-geometry/studies/ARG-21/contacts.csv": "f4d6eb5abcce72aec1a0e33059036e568da90ad8c7b19dd16891d5f3710ba76f",
+  "docs/ash-runic-geometry/studies/ARG-21/linked-turns.json": "dd2cab9b3e04defc926a7d9b809574d90edf5ae6f27e32185f641e24a700d396",
+  "docs/ash-runic-geometry/studies/ARG-21/manifest.json": "f34d2209d8ca1cdbdfe733f693ef5d7ff957064aca2f8f35a19383ab30d6f7a6",
+  "tools/runic/angles/controls.py": "32dffd3bc190e2a92ce6c6e1503a93cd22d77cb98728fdb2551df96977547adf",
+  "tools/runic/angles/sectors.py": "ea7396750c3d8b91fe949e6727d69e0d1f3224f44516440ad81a4265b40dd0e0",
+  "tools/runic/geometry/arg21.py": "f1115057b1f59c5f43893a2e238fda3e11703b4858e1800a0e179b289cf2f78f",
+  "tools/runic/geometry/release.py": "a694d32212e963d7aa7ac2347553e8c070f30b7d5717d10ddcccb67db4e85a88",
+  "tools/runic/junction_order.py": "fe8bf00a0793906030a4865942c0e48e7b1c1993b57ce86225ddf304647e880e"
+}

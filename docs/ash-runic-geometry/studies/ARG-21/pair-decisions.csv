@@ -1,0 +1,562 @@
+group,left,right,reason,relative,local,linked,full,similar
+constructed,00,01,compared,1,1,0,0,0
+constructed,00,02,compared,0,0,0,0,0
+constructed,00,03,compared,0,0,0,0,0
+constructed,00,04,compared,0,0,0,0,0
+constructed,00,10,compared,1,1,0,0,0
+constructed,00,11,compared,1,1,1,1,1
+constructed,00,12,compared,0,0,0,0,0
+constructed,00,13,compared,0,0,0,0,0
+constructed,00,14,compared,0,0,0,0,0
+constructed,00,20,compared,0,0,0,0,0
+constructed,00,21,compared,0,0,0,0,0
+constructed,00,22,compared,0,0,0,0,0
+constructed,00,23,compared,0,0,0,0,0
+constructed,00,24,compared,0,0,0,0,0
+constructed,00,30,compared,0,0,0,0,0
+constructed,00,31,compared,0,0,0,0,0
+constructed,00,32,compared,0,0,0,0,0
+constructed,00,33,compared,0,0,0,0,0
+constructed,00,34,compared,0,0,0,0,0
+constructed,00,40,compared,0,0,0,0,0
+constructed,00,41,compared,0,0,0,0,0
+constructed,00,42,compared,0,0,0,0,0
+constructed,00,43,compared,0,0,0,0,0
+constructed,00,44,compared,0,0,0,0,0
+constructed,01,02,compared,0,0,0,0,0
+constructed,01,03,compared,0,0,0,0,0
+constructed,01,04,compared,0,0,0,0,0
+constructed,01,10,compared,1,1,1,1,1
+constructed,01,11,compared,1,1,0,0,0
+constructed,01,12,compared,0,0,0,0,0
+constructed,01,13,compared,0,0,0,0,0
+constructed,01,14,compared,0,0,0,0,0
+constructed,01,20,compared,0,0,0,0,0
+constructed,01,21,compared,0,0,0,0,0
+constructed,01,22,compared,0,0,0,0,0
+constructed,01,23,compared,0,0,0,0,0
+constructed,01,24,compared,0,0,0,0,0
+constructed,01,30,compared,0,0,0,0,0
+constructed,01,31,compared,0,0,0,0,0
+constructed,01,32,compared,0,0,0,0,0
+constructed,01,33,compared,0,0,0,0,0
+constructed,01,34,compared,0,0,0,0,0
+constructed,01,40,compared,0,0,0,0,0
+constructed,01,41,compared,0,0,0,0,0
+constructed,01,42,compared,0,0,0,0,0
+constructed,01,43,compared,0,0,0,0,0
+constructed,01,44,compared,0,0,0,0,0
+constructed,02,03,compared,1,1,0,0,0
+constructed,02,04,compared,0,0,0,0,0
+constructed,02,10,compared,0,0,0,0,0
+constructed,02,11,compared,0,0,0,0,0
+constructed,02,12,compared,1,1,0,0,0
+constructed,02,13,compared,1,1,1,1,1
+constructed,02,14,compared,0,0,0,0,0
+constructed,02,20,compared,1,1,1,1,1
+constructed,02,21,compared,1,1,0,0,0
+constructed,02,22,compared,0,0,0,0,0
+constructed,02,23,compared,0,0,0,0,0
+constructed,02,24,compared,0,0,0,0,0
+constructed,02,30,compared,1,1,0,0,0
+constructed,02,31,compared,1,1,1,1,1
+constructed,02,32,compared,0,0,0,0,0
+constructed,02,33,compared,0,0,0,0,0
+constructed,02,34,compared,0,0,0,0,0
+constructed,02,40,compared,0,0,0,0,0
+constructed,02,41,compared,0,0,0,0,0
+constructed,02,42,compared,0,0,0,0,0
+constructed,02,43,compared,0,0,0,0,0
+constructed,02,44,compared,0,0,0,0,0
+constructed,03,04,compared,0,0,0,0,0
+constructed,03,10,compared,0,0,0,0,0
+constructed,03,11,compared,0,0,0,0,0
+constructed,03,12,compared,1,1,1,1,1
+constructed,03,13,compared,1,1,0,0,0
+constructed,03,14,compared,0,0,0,0,0
+constructed,03,20,compared,1,1,0,0,0
+constructed,03,21,compared,1,1,1,1,1
+constructed,03,22,compared,0,0,0,0,0
+constructed,03,23,compared,0,0,0,0,0
+constructed,03,24,compared,0,0,0,0,0
+constructed,03,30,compared,1,1,1,1,1
+constructed,03,31,compared,1,1,0,0,0
+constructed,03,32,compared,0,0,0,0,0
+constructed,03,33,compared,0,0,0,0,0
+constructed,03,34,compared,0,0,0,0,0
+constructed,03,40,compared,0,0,0,0,0
+constructed,03,41,compared,0,0,0,0,0
+constructed,03,42,compared,0,0,0,0,0
+constructed,03,43,compared,0,0,0,0,0
+constructed,03,44,compared,0,0,0,0,0
+constructed,04,10,compared,0,0,0,0,0
+constructed,04,11,compared,0,0,0,0,0
+constructed,04,12,compared,0,0,0,0,0
+constructed,04,13,compared,0,0,0,0,0
+constructed,04,14,compared,1,1,1,1,1
+constructed,04,20,compared,0,0,0,0,0
+constructed,04,21,compared,0,0,0,0,0
+constructed,04,22,compared,0,0,0,0,0
+constructed,04,23,compared,0,0,0,0,0
+constructed,04,24,compared,0,0,0,0,0
+constructed,04,30,compared,0,0,0,0,0
+constructed,04,31,compared,0,0,0,0,0
+constructed,04,32,compared,0,0,0,0,0
+constructed,04,33,compared,0,0,0,0,0
+constructed,04,34,compared,0,0,0,0,0
+constructed,04,40,compared,1,1,1,1,1
+constructed,04,41,compared,1,1,1,1,1
+constructed,04,42,compared,0,0,0,0,0
+constructed,04,43,compared,0,0,0,0,0
+constructed,04,44,compared,0,0,0,0,0
+constructed,10,11,compared,1,1,0,0,0
+constructed,10,12,compared,0,0,0,0,0
+constructed,10,13,compared,0,0,0,0,0
+constructed,10,14,compared,0,0,0,0,0
+constructed,10,20,compared,0,0,0,0,0
+constructed,10,21,compared,0,0,0,0,0
+constructed,10,22,compared,0,0,0,0,0
+constructed,10,23,compared,0,0,0,0,0
+constructed,10,24,compared,0,0,0,0,0
+constructed,10,30,compared,0,0,0,0,0
+constructed,10,31,compared,0,0,0,0,0
+constructed,10,32,compared,0,0,0,0,0
+constructed,10,33,compared,0,0,0,0,0
+constructed,10,34,compared,0,0,0,0,0
+constructed,10,40,compared,0,0,0,0,0
+constructed,10,41,compared,0,0,0,0,0
+constructed,10,42,compared,0,0,0,0,0
+constructed,10,43,compared,0,0,0,0,0
+constructed,10,44,compared,0,0,0,0,0
+constructed,11,12,compared,0,0,0,0,0
+constructed,11,13,compared,0,0,0,0,0
+constructed,11,14,compared,0,0,0,0,0
+constructed,11,20,compared,0,0,0,0,0
+constructed,11,21,compared,0,0,0,0,0
+constructed,11,22,compared,0,0,0,0,0
+constructed,11,23,compared,0,0,0,0,0
+constructed,11,24,compared,0,0,0,0,0
+constructed,11,30,compared,0,0,0,0,0
+constructed,11,31,compared,0,0,0,0,0
+constructed,11,32,compared,0,0,0,0,0
+constructed,11,33,compared,0,0,0,0,0
+constructed,11,34,compared,0,0,0,0,0
+constructed,11,40,compared,0,0,0,0,0
+constructed,11,41,compared,0,0,0,0,0
+constructed,11,42,compared,0,0,0,0,0
+constructed,11,43,compared,0,0,0,0,0
+constructed,11,44,compared,0,0,0,0,0
+constructed,12,13,compared,1,1,0,0,0
+constructed,12,14,compared,0,0,0,0,0
+constructed,12,20,compared,1,1,0,0,0
+constructed,12,21,compared,1,1,1,1,1
+constructed,12,22,compared,0,0,0,0,0
+constructed,12,23,compared,0,0,0,0,0
+constructed,12,24,compared,0,0,0,0,0
+constructed,12,30,compared,1,1,1,1,1
+constructed,12,31,compared,1,1,0,0,0
+constructed,12,32,compared,0,0,0,0,0
+constructed,12,33,compared,0,0,0,0,0
+constructed,12,34,compared,0,0,0,0,0
+constructed,12,40,compared,0,0,0,0,0
+constructed,12,41,compared,0,0,0,0,0
+constructed,12,42,compared,0,0,0,0,0
+constructed,12,43,compared,0,0,0,0,0
+constructed,12,44,compared,0,0,0,0,0
+constructed,13,14,compared,0,0,0,0,0
+constructed,13,20,compared,1,1,1,1,1
+constructed,13,21,compared,1,1,0,0,0
+constructed,13,22,compared,0,0,0,0,0
+constructed,13,23,compared,0,0,0,0,0
+constructed,13,24,compared,0,0,0,0,0
+constructed,13,30,compared,1,1,0,0,0
+constructed,13,31,compared,1,1,1,1,1
+constructed,13,32,compared,0,0,0,0,0
+constructed,13,33,compared,0,0,0,0,0
+constructed,13,34,compared,0,0,0,0,0
+constructed,13,40,compared,0,0,0,0,0
+constructed,13,41,compared,0,0,0,0,0
+constructed,13,42,compared,0,0,0,0,0
+constructed,13,43,compared,0,0,0,0,0
+constructed,13,44,compared,0,0,0,0,0
+constructed,14,20,compared,0,0,0,0,0
+constructed,14,21,compared,0,0,0,0,0
+constructed,14,22,compared,0,0,0,0,0
+constructed,14,23,compared,0,0,0,0,0
+constructed,14,24,compared,0,0,0,0,0
+constructed,14,30,compared,0,0,0,0,0
+constructed,14,31,compared,0,0,0,0,0
+constructed,14,32,compared,0,0,0,0,0
+constructed,14,33,compared,0,0,0,0,0
+constructed,14,34,compared,0,0,0,0,0
+constructed,14,40,compared,1,1,1,1,1
+constructed,14,41,compared,1,1,1,1,1
+constructed,14,42,compared,0,0,0,0,0
+constructed,14,43,compared,0,0,0,0,0
+constructed,14,44,compared,0,0,0,0,0
+constructed,20,21,compared,1,1,0,0,0
+constructed,20,22,compared,0,0,0,0,0
+constructed,20,23,compared,0,0,0,0,0
+constructed,20,24,compared,0,0,0,0,0
+constructed,20,30,compared,1,1,0,0,0
+constructed,20,31,compared,1,1,1,1,1
+constructed,20,32,compared,0,0,0,0,0
+constructed,20,33,compared,0,0,0,0,0
+constructed,20,34,compared,0,0,0,0,0
+constructed,20,40,compared,0,0,0,0,0
+constructed,20,41,compared,0,0,0,0,0
+constructed,20,42,compared,0,0,0,0,0
+constructed,20,43,compared,0,0,0,0,0
+constructed,20,44,compared,0,0,0,0,0
+constructed,21,22,compared,0,0,0,0,0
+constructed,21,23,compared,0,0,0,0,0
+constructed,21,24,compared,0,0,0,0,0
+constructed,21,30,compared,1,1,1,1,1
+constructed,21,31,compared,1,1,0,0,0
+constructed,21,32,compared,0,0,0,0,0
+constructed,21,33,compared,0,0,0,0,0
+constructed,21,34,compared,0,0,0,0,0
+constructed,21,40,compared,0,0,0,0,0
+constructed,21,41,compared,0,0,0,0,0
+constructed,21,42,compared,0,0,0,0,0
+constructed,21,43,compared,0,0,0,0,0
+constructed,21,44,compared,0,0,0,0,0
+constructed,22,23,compared,1,1,0,0,0
+constructed,22,24,compared,0,0,0,0,0
+constructed,22,30,compared,0,0,0,0,0
+constructed,22,31,compared,0,0,0,0,0
+constructed,22,32,compared,1,1,0,0,0
+constructed,22,33,compared,1,1,1,1,1
+constructed,22,34,compared,0,0,0,0,0
+constructed,22,40,compared,0,0,0,0,0
+constructed,22,41,compared,0,0,0,0,0
+constructed,22,42,compared,0,0,0,0,0
+constructed,22,43,compared,0,0,0,0,0
+constructed,22,44,compared,0,0,0,0,0
+constructed,23,24,compared,0,0,0,0,0
+constructed,23,30,compared,0,0,0,0,0
+constructed,23,31,compared,0,0,0,0,0
+constructed,23,32,compared,1,1,1,1,1
+constructed,23,33,compared,1,1,0,0,0
+constructed,23,34,compared,0,0,0,0,0
+constructed,23,40,compared,0,0,0,0,0
+constructed,23,41,compared,0,0,0,0,0
+constructed,23,42,compared,0,0,0,0,0
+constructed,23,43,compared,0,0,0,0,0
+constructed,23,44,compared,0,0,0,0,0
+constructed,24,30,compared,0,0,0,0,0
+constructed,24,31,compared,0,0,0,0,0
+constructed,24,32,compared,0,0,0,0,0
+constructed,24,33,compared,0,0,0,0,0
+constructed,24,34,compared,1,1,1,1,1
+constructed,24,40,compared,0,0,0,0,0
+constructed,24,41,compared,0,0,0,0,0
+constructed,24,42,compared,1,1,1,1,1
+constructed,24,43,compared,1,1,1,1,1
+constructed,24,44,compared,0,0,0,0,0
+constructed,30,31,compared,1,1,0,0,0
+constructed,30,32,compared,0,0,0,0,0
+constructed,30,33,compared,0,0,0,0,0
+constructed,30,34,compared,0,0,0,0,0
+constructed,30,40,compared,0,0,0,0,0
+constructed,30,41,compared,0,0,0,0,0
+constructed,30,42,compared,0,0,0,0,0
+constructed,30,43,compared,0,0,0,0,0
+constructed,30,44,compared,0,0,0,0,0
+constructed,31,32,compared,0,0,0,0,0
+constructed,31,33,compared,0,0,0,0,0
+constructed,31,34,compared,0,0,0,0,0
+constructed,31,40,compared,0,0,0,0,0
+constructed,31,41,compared,0,0,0,0,0
+constructed,31,42,compared,0,0,0,0,0
+constructed,31,43,compared,0,0,0,0,0
+constructed,31,44,compared,0,0,0,0,0
+constructed,32,33,compared,1,1,0,0,0
+constructed,32,34,compared,0,0,0,0,0
+constructed,32,40,compared,0,0,0,0,0
+constructed,32,41,compared,0,0,0,0,0
+constructed,32,42,compared,0,0,0,0,0
+constructed,32,43,compared,0,0,0,0,0
+constructed,32,44,compared,0,0,0,0,0
+constructed,33,34,compared,0,0,0,0,0
+constructed,33,40,compared,0,0,0,0,0
+constructed,33,41,compared,0,0,0,0,0
+constructed,33,42,compared,0,0,0,0,0
+constructed,33,43,compared,0,0,0,0,0
+constructed,33,44,compared,0,0,0,0,0
+constructed,34,40,compared,0,0,0,0,0
+constructed,34,41,compared,0,0,0,0,0
+constructed,34,42,compared,1,1,1,1,1
+constructed,34,43,compared,1,1,1,1,1
+constructed,34,44,compared,0,0,0,0,0
+constructed,40,41,compared,1,1,1,1,1
+constructed,40,42,compared,0,0,0,0,0
+constructed,40,43,compared,0,0,0,0,0
+constructed,40,44,compared,0,0,0,0,0
+constructed,41,42,compared,0,0,0,0,0
+constructed,41,43,compared,0,0,0,0,0
+constructed,41,44,compared,0,0,0,0,0
+constructed,42,43,compared,1,1,1,1,1
+constructed,42,44,compared,0,0,0,0,0
+constructed,43,44,compared,0,0,0,0,0
+assignment,C/G88-A-06:junction,A/G88-A-07:crossing,unresolved,,,,,
+assignment,C/G88-A-06:junction,A/G88-A-07:junction,no link,,,,,
+assignment,C/G88-A-06:junction,B/G88-A-07:crossing-junction,unresolved,,,,,
+assignment,C/G88-A-06:junction,B/G88-A-07:junction-junction,no link,,,,,
+assignment,C/G88-A-06:junction,C/G88-A-07:crossing-junction,unresolved,,,,,
+assignment,C/G88-A-06:junction,C/G88-A-07:junction-junction,no link,,,,,
+assignment,C/G88-A-06:junction,D/G88-A-07:crossing,unresolved,,,,,
+assignment,C/G88-A-06:junction,D/G88-A-07:junction,no link,,,,,
+assignment,D/G88-A-06:junction-junction-junction,A/G88-A-07:crossing,unresolved,,,,,
+assignment,D/G88-A-06:junction-junction-junction,A/G88-A-07:junction,no link,,,,,
+assignment,D/G88-A-06:junction-junction-junction,B/G88-A-07:crossing-junction,unresolved,,,,,
+assignment,D/G88-A-06:junction-junction-junction,B/G88-A-07:junction-junction,no link,,,,,
+assignment,D/G88-A-06:junction-junction-junction,C/G88-A-07:crossing-junction,unresolved,,,,,
+assignment,D/G88-A-06:junction-junction-junction,C/G88-A-07:junction-junction,no link,,,,,
+assignment,D/G88-A-06:junction-junction-junction,D/G88-A-07:crossing,unresolved,,,,,
+assignment,D/G88-A-06:junction-junction-junction,D/G88-A-07:junction,no link,,,,,
+position,06,07,no link | unresolved,,,,,
+assignment,C/G88-A-06:junction,C/G88-A-09:junction-junction,no link,,,,,
+assignment,C/G88-A-06:junction,C/G88-A-09:junction-crossing,unresolved,,,,,
+assignment,C/G88-A-06:junction,C/G88-A-09:crossing-junction,unresolved,,,,,
+assignment,C/G88-A-06:junction,C/G88-A-09:crossing-crossing,unresolved,,,,,
+assignment,C/G88-A-06:junction,D/G88-A-09:junction-junction,no link,,,,,
+assignment,D/G88-A-06:junction-junction-junction,C/G88-A-09:junction-junction,no link,,,,,
+assignment,D/G88-A-06:junction-junction-junction,C/G88-A-09:junction-crossing,unresolved,,,,,
+assignment,D/G88-A-06:junction-junction-junction,C/G88-A-09:crossing-junction,unresolved,,,,,
+assignment,D/G88-A-06:junction-junction-junction,C/G88-A-09:crossing-crossing,unresolved,,,,,
+assignment,D/G88-A-06:junction-junction-junction,D/G88-A-09:junction-junction,no link,,,,,
+position,06,09,no link | unresolved,,,,,
+assignment,C/G88-A-06:junction,D/G88-A-10:crossing,no link,,,,,
+assignment,C/G88-A-06:junction,D/G88-A-10:junction,no link,,,,,
+assignment,D/G88-A-06:junction-junction-junction,D/G88-A-10:crossing,no link,,,,,
+assignment,D/G88-A-06:junction-junction-junction,D/G88-A-10:junction,no link,,,,,
+position,06,10,no link,,,,,
+assignment,C/G88-A-06:junction,A/G88-A-11:none,no link,,,,,
+assignment,C/G88-A-06:junction,D/G88-A-11:none,no link,,,,,
+assignment,D/G88-A-06:junction-junction-junction,A/G88-A-11:none,no link,,,,,
+assignment,D/G88-A-06:junction-junction-junction,D/G88-A-11:none,no link,,,,,
+position,06,11,no link,,,,,
+assignment,C/G88-A-06:junction,E/G88-A-17:junction,no link,,,,,
+assignment,C/G88-A-06:junction,F/G88-A-17:junction,no link,,,,,
+assignment,D/G88-A-06:junction-junction-junction,E/G88-A-17:junction,no link,,,,,
+assignment,D/G88-A-06:junction-junction-junction,F/G88-A-17:junction,no link,,,,,
+position,06,17,no link,,,,,
+assignment,C/G88-A-06:junction,E/G88-A-22:junction-junction-junction-junction,no link,,,,,
+assignment,D/G88-A-06:junction-junction-junction,E/G88-A-22:junction-junction-junction-junction,no link,,,,,
+position,06,22,no link,,,,,
+assignment,C/G88-A-06:junction,E/G88-A-24:junction-junction-junction-junction-crossing,no link,,,,,
+assignment,C/G88-A-06:junction,E/G88-A-24:junction-junction-junction-junction-junction,no link,,,,,
+assignment,D/G88-A-06:junction-junction-junction,E/G88-A-24:junction-junction-junction-junction-crossing,no link,,,,,
+assignment,D/G88-A-06:junction-junction-junction,E/G88-A-24:junction-junction-junction-junction-junction,no link,,,,,
+position,06,24,no link,,,,,
+assignment,A/G88-A-07:crossing,C/G88-A-09:junction-junction,unresolved,,,,,
+assignment,A/G88-A-07:crossing,C/G88-A-09:junction-crossing,unresolved,,,,,
+assignment,A/G88-A-07:crossing,C/G88-A-09:crossing-junction,unresolved,,,,,
+assignment,A/G88-A-07:crossing,C/G88-A-09:crossing-crossing,unresolved,,,,,
+assignment,A/G88-A-07:crossing,D/G88-A-09:junction-junction,unresolved,,,,,
+assignment,A/G88-A-07:junction,C/G88-A-09:junction-junction,no link,,,,,
+assignment,A/G88-A-07:junction,C/G88-A-09:junction-crossing,unresolved,,,,,
+assignment,A/G88-A-07:junction,C/G88-A-09:crossing-junction,unresolved,,,,,
+assignment,A/G88-A-07:junction,C/G88-A-09:crossing-crossing,unresolved,,,,,
+assignment,A/G88-A-07:junction,D/G88-A-09:junction-junction,no link,,,,,
+assignment,B/G88-A-07:crossing-junction,C/G88-A-09:junction-junction,unresolved,,,,,
+assignment,B/G88-A-07:crossing-junction,C/G88-A-09:junction-crossing,unresolved,,,,,
+assignment,B/G88-A-07:crossing-junction,C/G88-A-09:crossing-junction,unresolved,,,,,
+assignment,B/G88-A-07:crossing-junction,C/G88-A-09:crossing-crossing,unresolved,,,,,
+assignment,B/G88-A-07:crossing-junction,D/G88-A-09:junction-junction,unresolved,,,,,
+assignment,B/G88-A-07:junction-junction,C/G88-A-09:junction-junction,no link,,,,,
+assignment,B/G88-A-07:junction-junction,C/G88-A-09:junction-crossing,unresolved,,,,,
+assignment,B/G88-A-07:junction-junction,C/G88-A-09:crossing-junction,unresolved,,,,,
+assignment,B/G88-A-07:junction-junction,C/G88-A-09:crossing-crossing,unresolved,,,,,
+assignment,B/G88-A-07:junction-junction,D/G88-A-09:junction-junction,no link,,,,,
+assignment,C/G88-A-07:crossing-junction,C/G88-A-09:junction-junction,unresolved,,,,,
+assignment,C/G88-A-07:crossing-junction,C/G88-A-09:junction-crossing,unresolved,,,,,
+assignment,C/G88-A-07:crossing-junction,C/G88-A-09:crossing-junction,unresolved,,,,,
+assignment,C/G88-A-07:crossing-junction,C/G88-A-09:crossing-crossing,unresolved,,,,,
+assignment,C/G88-A-07:crossing-junction,D/G88-A-09:junction-junction,unresolved,,,,,
+assignment,C/G88-A-07:junction-junction,C/G88-A-09:junction-junction,no link,,,,,
+assignment,C/G88-A-07:junction-junction,C/G88-A-09:junction-crossing,unresolved,,,,,
+assignment,C/G88-A-07:junction-junction,C/G88-A-09:crossing-junction,unresolved,,,,,
+assignment,C/G88-A-07:junction-junction,C/G88-A-09:crossing-crossing,unresolved,,,,,
+assignment,C/G88-A-07:junction-junction,D/G88-A-09:junction-junction,no link,,,,,
+assignment,D/G88-A-07:crossing,C/G88-A-09:junction-junction,unresolved,,,,,
+assignment,D/G88-A-07:crossing,C/G88-A-09:junction-crossing,unresolved,,,,,
+assignment,D/G88-A-07:crossing,C/G88-A-09:crossing-junction,unresolved,,,,,
+assignment,D/G88-A-07:crossing,C/G88-A-09:crossing-crossing,unresolved,,,,,
+assignment,D/G88-A-07:crossing,D/G88-A-09:junction-junction,unresolved,,,,,
+assignment,D/G88-A-07:junction,C/G88-A-09:junction-junction,no link,,,,,
+assignment,D/G88-A-07:junction,C/G88-A-09:junction-crossing,unresolved,,,,,
+assignment,D/G88-A-07:junction,C/G88-A-09:crossing-junction,unresolved,,,,,
+assignment,D/G88-A-07:junction,C/G88-A-09:crossing-crossing,unresolved,,,,,
+assignment,D/G88-A-07:junction,D/G88-A-09:junction-junction,no link,,,,,
+position,07,09,no link | unresolved,,,,,
+assignment,A/G88-A-07:crossing,D/G88-A-10:crossing,unresolved,,,,,
+assignment,A/G88-A-07:crossing,D/G88-A-10:junction,unresolved,,,,,
+assignment,A/G88-A-07:junction,D/G88-A-10:crossing,no link,,,,,
+assignment,A/G88-A-07:junction,D/G88-A-10:junction,no link,,,,,
+assignment,B/G88-A-07:crossing-junction,D/G88-A-10:crossing,unresolved,,,,,
+assignment,B/G88-A-07:crossing-junction,D/G88-A-10:junction,unresolved,,,,,
+assignment,B/G88-A-07:junction-junction,D/G88-A-10:crossing,no link,,,,,
+assignment,B/G88-A-07:junction-junction,D/G88-A-10:junction,no link,,,,,
+assignment,C/G88-A-07:crossing-junction,D/G88-A-10:crossing,unresolved,,,,,
+assignment,C/G88-A-07:crossing-junction,D/G88-A-10:junction,unresolved,,,,,
+assignment,C/G88-A-07:junction-junction,D/G88-A-10:crossing,no link,,,,,
+assignment,C/G88-A-07:junction-junction,D/G88-A-10:junction,no link,,,,,
+assignment,D/G88-A-07:crossing,D/G88-A-10:crossing,unresolved,,,,,
+assignment,D/G88-A-07:crossing,D/G88-A-10:junction,unresolved,,,,,
+assignment,D/G88-A-07:junction,D/G88-A-10:crossing,no link,,,,,
+assignment,D/G88-A-07:junction,D/G88-A-10:junction,no link,,,,,
+position,07,10,no link | unresolved,,,,,
+assignment,A/G88-A-07:crossing,A/G88-A-11:none,unresolved,,,,,
+assignment,A/G88-A-07:crossing,D/G88-A-11:none,unresolved,,,,,
+assignment,A/G88-A-07:junction,A/G88-A-11:none,no link,,,,,
+assignment,A/G88-A-07:junction,D/G88-A-11:none,no link,,,,,
+assignment,B/G88-A-07:crossing-junction,A/G88-A-11:none,unresolved,,,,,
+assignment,B/G88-A-07:crossing-junction,D/G88-A-11:none,unresolved,,,,,
+assignment,B/G88-A-07:junction-junction,A/G88-A-11:none,no link,,,,,
+assignment,B/G88-A-07:junction-junction,D/G88-A-11:none,no link,,,,,
+assignment,C/G88-A-07:crossing-junction,A/G88-A-11:none,unresolved,,,,,
+assignment,C/G88-A-07:crossing-junction,D/G88-A-11:none,unresolved,,,,,
+assignment,C/G88-A-07:junction-junction,A/G88-A-11:none,no link,,,,,
+assignment,C/G88-A-07:junction-junction,D/G88-A-11:none,no link,,,,,
+assignment,D/G88-A-07:crossing,A/G88-A-11:none,unresolved,,,,,
+assignment,D/G88-A-07:crossing,D/G88-A-11:none,unresolved,,,,,
+assignment,D/G88-A-07:junction,A/G88-A-11:none,no link,,,,,
+assignment,D/G88-A-07:junction,D/G88-A-11:none,no link,,,,,
+position,07,11,no link | unresolved,,,,,
+assignment,A/G88-A-07:crossing,E/G88-A-17:junction,unresolved,,,,,
+assignment,A/G88-A-07:crossing,F/G88-A-17:junction,unresolved,,,,,
+assignment,A/G88-A-07:junction,E/G88-A-17:junction,no link,,,,,
+assignment,A/G88-A-07:junction,F/G88-A-17:junction,no link,,,,,
+assignment,B/G88-A-07:crossing-junction,E/G88-A-17:junction,unresolved,,,,,
+assignment,B/G88-A-07:crossing-junction,F/G88-A-17:junction,unresolved,,,,,
+assignment,B/G88-A-07:junction-junction,E/G88-A-17:junction,no link,,,,,
+assignment,B/G88-A-07:junction-junction,F/G88-A-17:junction,no link,,,,,
+assignment,C/G88-A-07:crossing-junction,E/G88-A-17:junction,unresolved,,,,,
+assignment,C/G88-A-07:crossing-junction,F/G88-A-17:junction,unresolved,,,,,
+assignment,C/G88-A-07:junction-junction,E/G88-A-17:junction,no link,,,,,
+assignment,C/G88-A-07:junction-junction,F/G88-A-17:junction,no link,,,,,
+assignment,D/G88-A-07:crossing,E/G88-A-17:junction,unresolved,,,,,
+assignment,D/G88-A-07:crossing,F/G88-A-17:junction,unresolved,,,,,
+assignment,D/G88-A-07:junction,E/G88-A-17:junction,no link,,,,,
+assignment,D/G88-A-07:junction,F/G88-A-17:junction,no link,,,,,
+position,07,17,no link | unresolved,,,,,
+assignment,A/G88-A-07:crossing,E/G88-A-22:junction-junction-junction-junction,unresolved,,,,,
+assignment,A/G88-A-07:junction,E/G88-A-22:junction-junction-junction-junction,no link,,,,,
+assignment,B/G88-A-07:crossing-junction,E/G88-A-22:junction-junction-junction-junction,unresolved,,,,,
+assignment,B/G88-A-07:junction-junction,E/G88-A-22:junction-junction-junction-junction,no link,,,,,
+assignment,C/G88-A-07:crossing-junction,E/G88-A-22:junction-junction-junction-junction,unresolved,,,,,
+assignment,C/G88-A-07:junction-junction,E/G88-A-22:junction-junction-junction-junction,no link,,,,,
+assignment,D/G88-A-07:crossing,E/G88-A-22:junction-junction-junction-junction,unresolved,,,,,
+assignment,D/G88-A-07:junction,E/G88-A-22:junction-junction-junction-junction,no link,,,,,
+position,07,22,no link | unresolved,,,,,
+assignment,A/G88-A-07:crossing,E/G88-A-24:junction-junction-junction-junction-crossing,unresolved,,,,,
+assignment,A/G88-A-07:crossing,E/G88-A-24:junction-junction-junction-junction-junction,unresolved,,,,,
+assignment,A/G88-A-07:junction,E/G88-A-24:junction-junction-junction-junction-crossing,no link,,,,,
+assignment,A/G88-A-07:junction,E/G88-A-24:junction-junction-junction-junction-junction,no link,,,,,
+assignment,B/G88-A-07:crossing-junction,E/G88-A-24:junction-junction-junction-junction-crossing,unresolved,,,,,
+assignment,B/G88-A-07:crossing-junction,E/G88-A-24:junction-junction-junction-junction-junction,unresolved,,,,,
+assignment,B/G88-A-07:junction-junction,E/G88-A-24:junction-junction-junction-junction-crossing,no link,,,,,
+assignment,B/G88-A-07:junction-junction,E/G88-A-24:junction-junction-junction-junction-junction,no link,,,,,
+assignment,C/G88-A-07:crossing-junction,E/G88-A-24:junction-junction-junction-junction-crossing,unresolved,,,,,
+assignment,C/G88-A-07:crossing-junction,E/G88-A-24:junction-junction-junction-junction-junction,unresolved,,,,,
+assignment,C/G88-A-07:junction-junction,E/G88-A-24:junction-junction-junction-junction-crossing,no link,,,,,
+assignment,C/G88-A-07:junction-junction,E/G88-A-24:junction-junction-junction-junction-junction,no link,,,,,
+assignment,D/G88-A-07:crossing,E/G88-A-24:junction-junction-junction-junction-crossing,unresolved,,,,,
+assignment,D/G88-A-07:crossing,E/G88-A-24:junction-junction-junction-junction-junction,unresolved,,,,,
+assignment,D/G88-A-07:junction,E/G88-A-24:junction-junction-junction-junction-crossing,no link,,,,,
+assignment,D/G88-A-07:junction,E/G88-A-24:junction-junction-junction-junction-junction,no link,,,,,
+position,07,24,no link | unresolved,,,,,
+assignment,C/G88-A-09:junction-junction,D/G88-A-10:crossing,no link,,,,,
+assignment,C/G88-A-09:junction-junction,D/G88-A-10:junction,no link,,,,,
+assignment,C/G88-A-09:junction-crossing,D/G88-A-10:crossing,unresolved,,,,,
+assignment,C/G88-A-09:junction-crossing,D/G88-A-10:junction,unresolved,,,,,
+assignment,C/G88-A-09:crossing-junction,D/G88-A-10:crossing,unresolved,,,,,
+assignment,C/G88-A-09:crossing-junction,D/G88-A-10:junction,unresolved,,,,,
+assignment,C/G88-A-09:crossing-crossing,D/G88-A-10:crossing,unresolved,,,,,
+assignment,C/G88-A-09:crossing-crossing,D/G88-A-10:junction,unresolved,,,,,
+assignment,D/G88-A-09:junction-junction,D/G88-A-10:crossing,no link,,,,,
+assignment,D/G88-A-09:junction-junction,D/G88-A-10:junction,no link,,,,,
+position,09,10,no link | unresolved,,,,,
+assignment,C/G88-A-09:junction-junction,A/G88-A-11:none,no link,,,,,
+assignment,C/G88-A-09:junction-junction,D/G88-A-11:none,no link,,,,,
+assignment,C/G88-A-09:junction-crossing,A/G88-A-11:none,unresolved,,,,,
+assignment,C/G88-A-09:junction-crossing,D/G88-A-11:none,unresolved,,,,,
+assignment,C/G88-A-09:crossing-junction,A/G88-A-11:none,unresolved,,,,,
+assignment,C/G88-A-09:crossing-junction,D/G88-A-11:none,unresolved,,,,,
+assignment,C/G88-A-09:crossing-crossing,A/G88-A-11:none,unresolved,,,,,
+assignment,C/G88-A-09:crossing-crossing,D/G88-A-11:none,unresolved,,,,,
+assignment,D/G88-A-09:junction-junction,A/G88-A-11:none,no link,,,,,
+assignment,D/G88-A-09:junction-junction,D/G88-A-11:none,no link,,,,,
+position,09,11,no link | unresolved,,,,,
+assignment,C/G88-A-09:junction-junction,E/G88-A-17:junction,no link,,,,,
+assignment,C/G88-A-09:junction-junction,F/G88-A-17:junction,no link,,,,,
+assignment,C/G88-A-09:junction-crossing,E/G88-A-17:junction,unresolved,,,,,
+assignment,C/G88-A-09:junction-crossing,F/G88-A-17:junction,unresolved,,,,,
+assignment,C/G88-A-09:crossing-junction,E/G88-A-17:junction,unresolved,,,,,
+assignment,C/G88-A-09:crossing-junction,F/G88-A-17:junction,unresolved,,,,,
+assignment,C/G88-A-09:crossing-crossing,E/G88-A-17:junction,unresolved,,,,,
+assignment,C/G88-A-09:crossing-crossing,F/G88-A-17:junction,unresolved,,,,,
+assignment,D/G88-A-09:junction-junction,E/G88-A-17:junction,no link,,,,,
+assignment,D/G88-A-09:junction-junction,F/G88-A-17:junction,no link,,,,,
+position,09,17,no link | unresolved,,,,,
+assignment,C/G88-A-09:junction-junction,E/G88-A-22:junction-junction-junction-junction,incompatible topology,,,,,
+assignment,C/G88-A-09:junction-crossing,E/G88-A-22:junction-junction-junction-junction,unresolved,,,,,
+assignment,C/G88-A-09:crossing-junction,E/G88-A-22:junction-junction-junction-junction,unresolved,,,,,
+assignment,C/G88-A-09:crossing-crossing,E/G88-A-22:junction-junction-junction-junction,unresolved,,,,,
+assignment,D/G88-A-09:junction-junction,E/G88-A-22:junction-junction-junction-junction,incompatible topology,,,,,
+position,09,22,incompatible topology | unresolved,,,,,
+assignment,C/G88-A-09:junction-junction,E/G88-A-24:junction-junction-junction-junction-crossing,incompatible topology,,,,,
+assignment,C/G88-A-09:junction-junction,E/G88-A-24:junction-junction-junction-junction-junction,incompatible topology,,,,,
+assignment,C/G88-A-09:junction-crossing,E/G88-A-24:junction-junction-junction-junction-crossing,unresolved,,,,,
+assignment,C/G88-A-09:junction-crossing,E/G88-A-24:junction-junction-junction-junction-junction,unresolved,,,,,
+assignment,C/G88-A-09:crossing-junction,E/G88-A-24:junction-junction-junction-junction-crossing,unresolved,,,,,
+assignment,C/G88-A-09:crossing-junction,E/G88-A-24:junction-junction-junction-junction-junction,unresolved,,,,,
+assignment,C/G88-A-09:crossing-crossing,E/G88-A-24:junction-junction-junction-junction-crossing,unresolved,,,,,
+assignment,C/G88-A-09:crossing-crossing,E/G88-A-24:junction-junction-junction-junction-junction,unresolved,,,,,
+assignment,D/G88-A-09:junction-junction,E/G88-A-24:junction-junction-junction-junction-crossing,incompatible topology,,,,,
+assignment,D/G88-A-09:junction-junction,E/G88-A-24:junction-junction-junction-junction-junction,incompatible topology,,,,,
+position,09,24,incompatible topology | unresolved,,,,,
+assignment,D/G88-A-10:crossing,A/G88-A-11:none,no link,,,,,
+assignment,D/G88-A-10:crossing,D/G88-A-11:none,no link,,,,,
+assignment,D/G88-A-10:junction,A/G88-A-11:none,no link,,,,,
+assignment,D/G88-A-10:junction,D/G88-A-11:none,no link,,,,,
+position,10,11,no link,,,,,
+assignment,D/G88-A-10:crossing,E/G88-A-17:junction,no link,,,,,
+assignment,D/G88-A-10:crossing,F/G88-A-17:junction,no link,,,,,
+assignment,D/G88-A-10:junction,E/G88-A-17:junction,no link,,,,,
+assignment,D/G88-A-10:junction,F/G88-A-17:junction,no link,,,,,
+position,10,17,no link,,,,,
+assignment,D/G88-A-10:crossing,E/G88-A-22:junction-junction-junction-junction,no link,,,,,
+assignment,D/G88-A-10:junction,E/G88-A-22:junction-junction-junction-junction,no link,,,,,
+position,10,22,no link,,,,,
+assignment,D/G88-A-10:crossing,E/G88-A-24:junction-junction-junction-junction-crossing,no link,,,,,
+assignment,D/G88-A-10:crossing,E/G88-A-24:junction-junction-junction-junction-junction,no link,,,,,
+assignment,D/G88-A-10:junction,E/G88-A-24:junction-junction-junction-junction-crossing,no link,,,,,
+assignment,D/G88-A-10:junction,E/G88-A-24:junction-junction-junction-junction-junction,no link,,,,,
+position,10,24,no link,,,,,
+assignment,A/G88-A-11:none,E/G88-A-17:junction,no link,,,,,
+assignment,A/G88-A-11:none,F/G88-A-17:junction,no link,,,,,
+assignment,D/G88-A-11:none,E/G88-A-17:junction,no link,,,,,
+assignment,D/G88-A-11:none,F/G88-A-17:junction,no link,,,,,
+position,11,17,no link,,,,,
+assignment,A/G88-A-11:none,E/G88-A-22:junction-junction-junction-junction,no link,,,,,
+assignment,D/G88-A-11:none,E/G88-A-22:junction-junction-junction-junction,no link,,,,,
+position,11,22,no link,,,,,
+assignment,A/G88-A-11:none,E/G88-A-24:junction-junction-junction-junction-crossing,no link,,,,,
+assignment,A/G88-A-11:none,E/G88-A-24:junction-junction-junction-junction-junction,no link,,,,,
+assignment,D/G88-A-11:none,E/G88-A-24:junction-junction-junction-junction-crossing,no link,,,,,
+assignment,D/G88-A-11:none,E/G88-A-24:junction-junction-junction-junction-junction,no link,,,,,
+position,11,24,no link,,,,,
+assignment,E/G88-A-17:junction,E/G88-A-22:junction-junction-junction-junction,no link,,,,,
+assignment,F/G88-A-17:junction,E/G88-A-22:junction-junction-junction-junction,no link,,,,,
+position,17,22,no link,,,,,
+assignment,E/G88-A-17:junction,E/G88-A-24:junction-junction-junction-junction-crossing,no link,,,,,
+assignment,E/G88-A-17:junction,E/G88-A-24:junction-junction-junction-junction-junction,no link,,,,,
+assignment,F/G88-A-17:junction,E/G88-A-24:junction-junction-junction-junction-crossing,no link,,,,,
+assignment,F/G88-A-17:junction,E/G88-A-24:junction-junction-junction-junction-junction,no link,,,,,
+position,17,24,no link,,,,,
+assignment,E/G88-A-22:junction-junction-junction-junction,E/G88-A-24:junction-junction-junction-junction-crossing,incompatible topology,,,,,
+assignment,E/G88-A-22:junction-junction-junction-junction,E/G88-A-24:junction-junction-junction-junction-junction,incompatible topology,,,,,
+position,22,24,incompatible topology,,,,,
