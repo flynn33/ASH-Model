@@ -6,6 +6,8 @@
 
 2027-01-01 · [Stage 1 catalogue](../studies/ARG-01/README.md) complete. The [stage 2 pilot](../studies/ARG-01/transcription.md) now has a [reversible development export](../studies/ARG-01/reconciliation.md) for 28 Kylver readings across 11 crops. The [Grumpan comparison](../studies/ARG-01/comparison.md) adds eight photographic readings and keeps the eight illustration readings separate. The [Lundberg follow-up](../studies/ARG-01/second-view.md) adds eight readings on a second photograph of the same object. The pilot still needs opposing connectivity decisions at the same contact.
 
+The [corrected geometry study](../studies/ARG-01/scaling.md) scales the saved segments without additional image acquisition. Its 549 reversible checks cover 58 development records and three constructed controls. Next, test sensitivity to endpoint and graph choices while holding scale fixed. This work leaves the pilot acceptance criteria unchanged.
+
 Build a source atlas that preserves enough evidence to repeat every transcription independently.
 
 No approved glyph atlas exists. Every later study depends on distinguishing historical geometry, [corrected geometry](../studies/ARG-01/correction.md) and the later ASH encoding.

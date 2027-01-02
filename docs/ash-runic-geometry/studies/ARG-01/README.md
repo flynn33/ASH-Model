@@ -4,7 +4,7 @@
 
 **2027-01-01 · Stage 1 complete · Stage 2 in progress**
 
-[Two blind machine readings and the scale test](machine.md) · [Drawing, museum photograph and RuneS observations](history.md)
+[Scale the corrected geometry directly](scaling.md) · [Two blind machine readings and the scale test](machine.md) · [Drawing, museum photograph and RuneS observations](history.md)
 
 The first inventory covers 24 identities in four published rows. Each identity has at least one unmarked catalogue reading. **No stroke geometry has been accepted.** The 96 positions include damage, unidentified marks and editorial reconstructions. They cannot be treated as 96 independent samples.
 

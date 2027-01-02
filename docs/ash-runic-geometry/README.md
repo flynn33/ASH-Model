@@ -24,6 +24,8 @@ The [Kylver example](studies/ARG-01/correction.md) demonstrates how to straighte
 
 The [blind machine readings](studies/ARG-01/machine.md) compare three Kylver marks and test uniform resizing. The [follow-up](studies/ARG-01/reconciliation.md) checks the source pixels and measures the effect of pixel grid alignment on all 28 readings. The [historical comparison](studies/ARG-01/history.md) measures a drawing and a separate museum photograph.
 
+[Scale a corrected rune](studies/ARG-01/scaling.md) directly from its endpoints. The worked Tiwaz example shows which measurements stay fixed. The six partial-stroke corrections show how changing an endpoint can change a proportion.
+
 ### Check the mathematics
 
 From the research branch root, run these standard-library checks with Python 3.12.
