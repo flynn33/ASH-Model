@@ -1,0 +1,59 @@
+{
+  "roadmap": "0.5.0",
+  "date": "2027-01-02",
+  "input_commit": "2f8c8ca55fbab45fe2641cf0f1ffb5492c65f373",
+  "path_base": "repository root",
+  "first_plan": "ARG-21",
+  "drawings": {
+    "source": "docs/ash-runic-geometry/studies/ARG-15/witnesses.json",
+    "selection": "readings.*.placement",
+    "variants": "readings.*.alternatives",
+    "positions": [
+      "06",
+      "07",
+      "09",
+      "10",
+      "11",
+      "17",
+      "22",
+      "24"
+    ],
+    "group_by": "position",
+    "reading_count": 15,
+    "contact_records": 26,
+    "sector_count": 70,
+    "redundant_subdivisions": 4,
+    "complete_assignments": 17,
+    "unresolved_assignments": 7
+  },
+  "controls_only": {
+    "source": "docs/ash-runic-geometry/studies/ARG-20/bounds.json",
+    "placement_groups": [
+      "straight_x",
+      "common"
+    ],
+    "selection": "placements"
+  },
+  "uniform_scale_factors": [
+    "1/1000",
+    "1/16",
+    "1/8",
+    "1/4",
+    "1/2",
+    "2",
+    "7/3",
+    "16",
+    "1000"
+  ],
+  "input_sha256": {
+    "docs/ash-runic-geometry/studies/ARG-15/witnesses.json": "f28ba7b28f4b5beabdda5fdcadfbdd2369d997dc1d0ae07d3c1f7ebae8e09c80",
+    "docs/ash-runic-geometry/studies/ARG-15/runs.csv": "26274e93251b242329ec7778a57ff03d01a55b8cc119c0ef934001c62b7066b5",
+    "docs/ash-runic-geometry/studies/ARG-20/contacts.json": "5ca2c63cda8fd1b8e00db2047b3ec7e061b853ac9d06cae6da62a6667e37494c",
+    "docs/ash-runic-geometry/studies/ARG-20/bounds.json": "4514af90ef1202b016b05d5cc2a033c50a65e84f536533a9432dfaa4116ece8a",
+    "docs/ash-runic-geometry/studies/ARG-20/controls.json": "5091ec14e238119e1589fb2c86054193ec475fcac5403219f1148fba50cb4fc3",
+    "docs/ash-runic-geometry/baseline.json": "e3c091f2d1cbe706e95ac59eeb5998b688da101a2f61a422ea07065727adef05",
+    "tools/runic/junction_order.py": "fe8bf00a0793906030a4865942c0e48e7b1c1993b57ce86225ddf304647e880e",
+    "tools/runic/angles/sectors.py": "ea7396750c3d8b91fe949e6727d69e0d1f3224f44516440ad81a4265b40dd0e0",
+    "tools/runic/angles/controls.py": "32dffd3bc190e2a92ce6c6e1503a93cd22d77cb98728fdb2551df96977547adf"
+  }
+}

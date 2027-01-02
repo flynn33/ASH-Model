@@ -134,15 +134,20 @@ Primary roadmap sources:
 | R-015 | Locked prospective or held-out scientific predictions | `complete` | 2026-06-28 | [`src/ash_model/locked_predictions.py`](src/ash_model/locked_predictions.py), [`tests/test_locked_predictions.py`](tests/test_locked_predictions.py), [`tools/generate_locked_predictions.py`](tools/generate_locked_predictions.py), [`config/ash_r015_prediction_lock_contract.json`](config/ash_r015_prediction_lock_contract.json), [`predictions/locked/r015_prediction_ledger.locked.json`](predictions/locked/r015_prediction_ledger.locked.json), [`predictions/locked/r015_lock_certificate.json`](predictions/locked/r015_lock_certificate.json), [`data/ash-cosmology/locked-predictions/v0.1/`](data/ash-cosmology/locked-predictions/v0.1/), [`docs/ash-cosmology/locked-predictions/roadmap-015/README.md`](docs/ash-cosmology/locked-predictions/roadmap-015/README.md), [`validation/locked-predictions/roadmap-015/outputs/verification.json`](validation/locked-predictions/roadmap-015/outputs/verification.json) |
 | R-016 | Branch-centered cosmology model closure | `complete` | 2026-06-28 | [`src/ash_model/branch_centered_closure.py`](src/ash_model/branch_centered_closure.py), [`tests/test_branch_centered_closure.py`](tests/test_branch_centered_closure.py), [`tools/generate_branch_centered_closure.py`](tools/generate_branch_centered_closure.py), [`config/ash_r016_branch_centered_closure_contract.json`](config/ash_r016_branch_centered_closure_contract.json), [`docs/ash-cosmology/branch-centered-closure/roadmap-016/README.md`](docs/ash-cosmology/branch-centered-closure/roadmap-016/README.md), [`data/ash-cosmology/branch-centered-closure/v0.1/`](data/ash-cosmology/branch-centered-closure/v0.1/), [`figures/ash-cosmology/branch-centered-closure/v0.1/`](figures/ash-cosmology/branch-centered-closure/v0.1/), [`validation/branch-centered-closure/roadmap-016/outputs/r016_closure_certificate.json`](validation/branch-centered-closure/roadmap-016/outputs/r016_closure_certificate.json), [`validation/branch-centered-closure/roadmap-016/outputs/runtime_verification.json`](validation/branch-centered-closure/roadmap-016/outputs/runtime_verification.json) |
 | ARG-00 | ASH Runic Geometry finite baseline | `complete` | 2026-12-30 | [Research plan](docs/ash-runic-geometry/README.md), [math](docs/ash-runic-geometry/MATHEMATICS.md), [checks](docs/ash-runic-geometry/verify_baseline.py) |
-| ARG-01 | Source atlas and independent transcription | `active` | 2027-01-02 | [Catalogue and verification commands](docs/ash-runic-geometry/studies/ARG-01/README.md), [pilot protocol](docs/ash-runic-geometry/studies/ARG-01/transcription.md), [corrected geometry example](docs/ash-runic-geometry/studies/ARG-01/correction.md), [measurement review and scaling](docs/ash-runic-geometry/studies/ARG-01/reconciliation.md), [Kylver and Grumpan comparison](docs/ash-runic-geometry/studies/ARG-01/comparison.md), [second photograph and Arlon review](docs/ash-runic-geometry/studies/ARG-01/second-view.md), [scaling corrected geometry](docs/ash-runic-geometry/studies/ARG-01/scaling.md), [endpoint and contact sensitivity](docs/ash-runic-geometry/studies/ARG-01/sensitivity.md), [rotation, reflection and subdivision](docs/ash-runic-geometry/studies/ARG-01/invariance.md), [endpoint bounds and paired scores](docs/ash-runic-geometry/studies/ARG-01/bounds.md), [Kylver position comparisons](docs/ash-runic-geometry/studies/ARG-01/positions.md), [length and three-score separation](docs/ash-runic-geometry/studies/ARG-01/length.md), [all-phase evidence review](docs/ash-runic-geometry/studies/progress.md) |
-| ARG-02–06 | Measurement, classification, controls, construction and replication | `open` | 2027-01-01 | [Runic Geometry roadmap](docs/ash-runic-geometry/ROADMAP.md) |
-| ARG-07–14 | Projections, ætt algebra, Fano incidence, operators, semantics, dimensional controls, Adinkra graphs and prediction | `open` | 2027-01-01 | [Additional studies](docs/ash-runic-geometry/ROADMAP.md#additional-studies) |
+| ARG-01 | Source atlas and independent transcription | `deferred` | 2027-01-02 | [Catalogue and verification commands](docs/ash-runic-geometry/studies/ARG-01/README.md), [pilot protocol](docs/ash-runic-geometry/studies/ARG-01/transcription.md), [corrected geometry example](docs/ash-runic-geometry/studies/ARG-01/correction.md), [measurement review and scaling](docs/ash-runic-geometry/studies/ARG-01/reconciliation.md), [Kylver and Grumpan comparison](docs/ash-runic-geometry/studies/ARG-01/comparison.md), [second photograph and Arlon review](docs/ash-runic-geometry/studies/ARG-01/second-view.md), [scaling corrected geometry](docs/ash-runic-geometry/studies/ARG-01/scaling.md), [endpoint and contact sensitivity](docs/ash-runic-geometry/studies/ARG-01/sensitivity.md), [rotation, reflection and subdivision](docs/ash-runic-geometry/studies/ARG-01/invariance.md), [endpoint bounds and paired scores](docs/ash-runic-geometry/studies/ARG-01/bounds.md), [Kylver position comparisons](docs/ash-runic-geometry/studies/ARG-01/positions.md), [length and three-score separation](docs/ash-runic-geometry/studies/ARG-01/length.md), [all-phase evidence review](docs/ash-runic-geometry/studies/progress.md) |
+| ARG-02–06 | Measurement, classification, controls, construction and replication | `deferred` | 2027-01-02 | [Runic Geometry roadmap](docs/ash-runic-geometry/ROADMAP.md) |
+| ARG-07–14 | Projections, ætt algebra, Fano incidence, operators, semantics, dimensional controls, Adinkra graphs and prediction | `deferred` | 2027-01-02 | [Additional studies](docs/ash-runic-geometry/ROADMAP.md#additional-studies) |
 | ARG-15 | Junction position and order on controls and Kylver | `complete` | 2027-01-02 | [Exact comparisons](docs/ash-runic-geometry/studies/ARG-15/README.md) |
-| ARG-16 | Identification across inscriptions | `active` | 2027-01-02 | [Stage 1 identity audit](docs/ash-runic-geometry/studies/ARG-16/README.md) |
-| ARG-17 | Stability of the eight geometric bits | `open` | 2027-01-02 | [Finite examples only](docs/ash-runic-geometry/studies/ARG-17/README.md) |
+| ARG-16 | Identification across inscriptions | `deferred` | 2027-01-02 | [Stage 1 identity audit](docs/ash-runic-geometry/studies/ARG-16/README.md) |
+| ARG-17 | Stability of the eight geometric bits | `deferred` | 2027-01-02 | [Finite examples only](docs/ash-runic-geometry/studies/ARG-17/README.md) |
 | ARG-18 | Connected paths and projection equivalence on constructed diagrams | `complete` | 2027-01-02 | [Assignments and limitations](docs/ash-runic-geometry/studies/ARG-18/equivalence.md) |
-| ARG-19 | Predictive value of the ASH constraint | `open` | 2027-01-02 | [Candidate feasibility only](docs/ash-runic-geometry/studies/ARG-19/README.md) |
+| ARG-19 | Predictive value of the ASH constraint | `deferred` | 2027-01-02 | [Candidate feasibility only](docs/ash-runic-geometry/studies/ARG-19/README.md) |
 | ARG-20 | Intersection angles in corrected geometry | `complete` | 2027-01-02 | [Constructions, bounds and controls](docs/ash-runic-geometry/studies/ARG-20/README.md) |
+| ARG-21 | Angles on a shared line | `open` | 2027-01-02 | [Plan](docs/ash-runic-geometry/plans/ARG-21.md) |
+| ARG-22 | Repeated turns and symmetry | `open` | 2027-01-02 | [Plan](docs/ash-runic-geometry/plans/ARG-22.md) |
+| ARG-23 | Reconstruction from angles | `open` | 2027-01-02 | [Plan](docs/ash-runic-geometry/plans/ARG-23.md) |
+| ARG-24 | ASH comparison against geometric relationships | `open` | 2027-01-02 | [Plan](docs/ash-runic-geometry/plans/ARG-24.md) |
+| ARG-25 | Masked direction prediction | `open` | 2027-01-02 | [Plan](docs/ash-runic-geometry/plans/ARG-25.md) |
 
 Supplemental R012-R016 science-remediation evidence:
 
@@ -154,16 +159,19 @@ Supplemental R012-R016 science-remediation evidence:
 
 ## Active priority queue
 
+The runic queue uses the [published corrected geometry](docs/ash-runic-geometry/plans/geometry-inputs.json). On 2027-01-02, roadmap v0.5.0 moved the remaining source-dependent studies to deferred status. The new tests are planned and require no additional collection.
+
 | Priority | Roadmap item | Required closure evidence |
 |---:|---|---|
-| 1 | ARG-01 · [Source atlas](docs/ash-runic-geometry/studies/ARG-01/README.md) | Resolve the pilot evidence gaps, document context, partition source families and replay the release |
-| 2 | ARG-16 · [Identification](docs/ash-runic-geometry/plans/ARG-16.md) | Allocate independent families after atlas review and protect the ARG-04 replication sample |
+| 1 | [ARG-21 · Linked angles](docs/ash-runic-geometry/plans/ARG-21.md) | Verify the fixed inputs and distinguish equal local openings from equal arrangements |
+| 2 | [ARG-22 · Recurrence](docs/ash-runic-geometry/plans/ARG-22.md) and [ARG-23 · Reconstruction](docs/ash-runic-geometry/plans/ARG-23.md) | After 21, enumerate repeated patterns and test what angles determine in parallel |
+| 3 | [ARG-24 · ASH](docs/ash-runic-geometry/plans/ARG-24.md) and [ARG-25 · Prediction](docs/ash-runic-geometry/plans/ARG-25.md) | After 22 and 23, test a fixed encoding and compare masked direction predictions. The ASH arm also requires 24. |
 | - | No active R-001 through R-016 integration item | Remaining work is scientific external validation, reviewed physical calibration, and independent replication rather than an open package in this tracker. |
 
 For the 2027-01-02 runic roadmap update, run `python3.12 tools/run_proof_suite.py`
 and `python3.12 -m pytest tests/runic tests/test_local_verification.py` from the
 repository root. These checks cover the current evidence and repository integrity.
-See the [follow-up results](docs/ash-runic-geometry/studies/progress.md#follow-up-questions) for the scope of each decision.
+See the [current geometry plan](docs/ash-runic-geometry/ROADMAP.md#next-research-phases) and [follow-up results](docs/ash-runic-geometry/studies/progress.md#follow-up-questions) for the scope of each decision.
 
 Priority interpretation:
 
@@ -175,7 +183,7 @@ Priority interpretation:
 
 ### 2027-01-02
 
-- Completed ARG-15 for the registered geometry comparisons and ARG-18 for constructed paths. Run `python3.12 -m tools.runic.arg15 --check`, `python3.12 -m tools.runic.arg18 --check` and `python3.12 -m tools.runic.followup --check`. The [historical contact review](docs/ash-runic-geometry/studies/ARG-01/contact-followup.md) leaves ARG-01 active. No historical encoding or dimensional preference follows.
+- Completed ARG-15 for the registered geometry comparisons and ARG-18 for constructed paths. Run `python3.12 -m tools.runic.arg15 --check`, `python3.12 -m tools.runic.arg18 --check` and `python3.12 -m tools.runic.followup --check`. The [contact review](docs/ash-runic-geometry/studies/ARG-01/contact-followup.md) recorded an unresolved case. No historical encoding or dimensional preference follows.
 - Completed ARG-20 on published Kylver geometry and constructed controls. Run `python3.12 -m tools.runic.angles.arg20 --check` and `python3.12 -m pytest tests/runic/test_arg20.py`. [Angle feasibility](docs/ash-runic-geometry/studies/ARG-20/README.md) leaves historical connectivity and ASH encoding open.
 
 ### 2026-12-30

@@ -2,7 +2,9 @@
 
 [Roadmap](../../ROADMAP.md) · [Phase plan](../../plans/ARG-01.md) · [Transcription pilot](transcription.md)
 
-**2027-01-02 · Stage 1 complete · Stage 2 in progress**
+**2027-01-02 · Stage 1 complete · Further catalogue work deferred**
+
+This page preserves the earlier study. The [current roadmap](../../ROADMAP.md#next-research-phases) uses existing corrected geometry and has no catalogue prerequisite.
 
 [Length and diameter](length.md) · [Junction review](junction-review.md) · [Context and negative controls](source-review.md) · [Compare eight Kylver positions](positions.md) · [Compare scores under endpoint uncertainty](bounds.md) · [Test rotation, reflection and subdivision](invariance.md) · [Check endpoint and contact sensitivity](sensitivity.md) · [Scale the corrected geometry directly](scaling.md) · [Two blind machine readings and the scale test](machine.md) · [Drawing, museum photograph and RuneS observations](history.md)
 
