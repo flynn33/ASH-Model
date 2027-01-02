@@ -40,7 +40,7 @@ Run `python3 docs/ash-runic-geometry/verify_baseline.py` from the repository roo
 
 ## ARG-01 · Source atlas
 
-The [Kylver and Grumpan comparison](studies/ARG-01/comparison.md) reserves STONE-G88 and DIE-260 for development. The historical accounts disagree on continuity. The pilot still requires an explicit crossing versus junction dispute.
+The [Kylver and Grumpan comparison](studies/ARG-01/comparison.md) reserves STONE-G88 and DIE-260 for development. The [second exposure and Arlon review](studies/ARG-01/second-view.md) preserves all exclusions. The historical accounts disagree on continuity. The pilot still requires an explicit crossing versus junction dispute.
 
 **First work package.** Build `atlas.json` and a transcription guide. Start with 24 Elder Futhark identities. Assign a separate record to every variant. Prefer dated inscriptions, museum catalogues and scholarly editions with stable identifiers. Retain source links where reproduction rights are unclear.
 

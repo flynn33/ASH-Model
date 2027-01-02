@@ -76,6 +76,6 @@ python3.12 tools/runic/arg01.py --check-digests --verify-pilot /path/to/curator
 
 The raster was decoded with macOS sips-316 using `-s format png`. Each extract used `-c height width --cropOffset top left` on that raster. JPEG decoders can differ slightly, so the supplied raster fixes the comparison pixels. The geometry tests also replay all 52,864 pixel centers without the photographs.
 
-**Grumpan screen.** The [historical contact review and cross-inscription comparison](comparison.md) adds two machine readings of four Grumpan crops and a separate comparison of the printed rows. STONE-G88 and DIE-260 are reserved for development. A disputed junction remains outstanding.
+**Grumpan screen.** The [historical contact review and cross-inscription comparison](comparison.md) adds two machine readings of four Grumpan crops and a separate comparison of the printed rows. STONE-G88 and DIE-260 are reserved for development. The [second photograph and Arlon source review](second-view.md) adds eight readings of a separate exposure of Grumpan. A disputed junction remains outstanding.
 
 **Kylver review open.** The [first pair](machine.md) and [two follow-up pairs](reconciliation.md) supplied 28 readings across 11 crops. The [development atlas](atlas.json) preserves the follow-up cases and references the first pair by digest. Preserve the private receipts and curator keys. No form is approved for ASH classification.

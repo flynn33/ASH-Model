@@ -4,6 +4,8 @@
 
 **1 January 2027 · Development only · Pilot open**
 
+[Follow-up with a second Grumpan photograph and the Arlon excavation record](second-view.md)
+
 The historical accounts disagree about whether the two parts of Grumpan 12 meet. At Arlon, scholars disagree about whether a diagonal belongs to a sign. Neither case establishes the two opposing decisions the pilot requires at one intersection. The intact Kylver 17 and damaged Kylver 01 remain available for review.
 
 **The photographs do not yet tell us whether the two inscriptions share the same proportions.** All 12 planned reader pairs lacked a usable Grumpan measurement. In a separate exploratory comparison, the printed Grumpan 07 opens wider than the printed Kylver 07 under both measurement methods. Uniform enlargement or reduction alone cannot account for that difference in the drawings.

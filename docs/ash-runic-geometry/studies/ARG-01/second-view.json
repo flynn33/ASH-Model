@@ -1,0 +1,239 @@
+{
+  "protocol": "ARG-01-pilot-2",
+  "candidate_image": {
+    "source_id": "RUNOR-VG207",
+    "family_id": "DIE-260",
+    "use": "development",
+    "accession": "SHM 14392",
+    "url": "https://pub.raa.se/dokumentation/957b4fe6-f40a-4e09-bf12-c7fb144bd5a4",
+    "original_url": "https://pub.raa.se/dokumentation/957b4fe6-f40a-4e09-bf12-c7fb144bd5a4/visning/1",
+    "archive_id": "KMB_16000300020628_ff980307",
+    "credit": "Bengt A. Lundberg, Riksantikvarieämbetet",
+    "license": "https://creativecommons.org/licenses/by/4.0/",
+    "date": "1997-10-23",
+    "file_created_as_listed": "2020-12-08 21:18:38",
+    "bytes": 508983,
+    "listed_pixels": [
+      3072,
+      2048
+    ],
+    "orientation_exif": null,
+    "decoder": "Pillow 13.0.0 RGB8, original axes",
+    "jpeg_sha256": "1ada151d6b06042226369488ba389745c0e7d2b1a1d22a87946faeec4b7e81c7",
+    "raster_rgb_sha256": "44e68b157c9476d4a90736baf422a04f66f8bc79eccab77818591d324083ac94",
+    "physical_scale": null,
+    "registered_utc": "2027-01-02T00:54:54.828851+00:00"
+  },
+  "candidates": [
+    {
+      "form_id": "VG207-R-07",
+      "rect_xyxy": [
+        1725,
+        1508,
+        1880,
+        1675
+      ],
+      "crop_sha256": "3ecd9a64cdbc83458e8bd18576f7044b19cac92b536923e5653fab62ab8609dc",
+      "rgb_sha256": "f624cf131fa60351c802c94a3864c37007841a4fae920bcc6d6b1bbf78a6312b"
+    },
+    {
+      "form_id": "VG207-R-12",
+      "rect_xyxy": [
+        1795,
+        610,
+        1948,
+        763
+      ],
+      "crop_sha256": "e69c458b43745906236ab3b98b133447b8531d85195c529cbe527c597a94ed5f",
+      "rgb_sha256": "24a2e2578e6f6b898ce85211a13a3df660189d969204847616193190f18f9329"
+    },
+    {
+      "form_id": "VG207-R-17",
+      "rect_xyxy": [
+        992,
+        655,
+        1134,
+        811
+      ],
+      "crop_sha256": "34fbff7d469b068c858144f6ded11fa1658becf7df3230cbd6d7c3aa9be48372",
+      "rgb_sha256": "0d3370242328bad25ae90be67d46db8ae3fd8e2d3d7ae65317bef31340517116"
+    },
+    {
+      "form_id": "VG207-R-24",
+      "rect_xyxy": [
+        894,
+        1311,
+        1048,
+        1463
+      ],
+      "crop_sha256": "b4b969c643230c1533e16278cb9d9f38856a80155f1df20cd2080bf35bfc4051",
+      "rgb_sha256": "4ca697c6086f614bb163aa69efa24440477fec26e8500b19bc9a8cdf2e78602e"
+    }
+  ],
+  "registration_sha256": "a608cf4e33154c69e3410795bb9463694e416571c65d86d3e47de614bf0e9543",
+  "analysis_utc": "2027-01-02T00:33:37Z",
+  "registered_utc": "2027-01-02T00:56:16.829270+00:00",
+  "plan_sha256": "d95e39b59001d3085762f6b608c492db4c999f8cab81c6a3f13462586c0ad7a3",
+  "readings": [
+    {
+      "set": "K",
+      "kind": "machine",
+      "reader_id": "machine-K",
+      "received_utc": "2027-01-02T00:59:02.398989+00:00",
+      "locked_sha256": "a1cefb99f3b4f9455537bfc0fb004e67cdf1e1431929b547079f5046cfd14c82",
+      "export": "lundberg.json"
+    },
+    {
+      "set": "L",
+      "kind": "machine",
+      "reader_id": "machine-L",
+      "received_utc": "2027-01-02T00:59:02.421696+00:00",
+      "locked_sha256": "7708cb587076ace00eb9de1c02db91ba2f709824202ee5fd82bb9fc62ab702cf",
+      "export": "lundberg.json"
+    }
+  ],
+  "kylver_registry_sha256": "56538f3ee188713bd9c0a06cce6ef8dbbfd7bb639c4a089873b550a159da59a3",
+  "approved_forms": [],
+  "first_registry_sha256": "337ea3c04dc187706908b8f9d2e7861380bc4c0d86ec6f9923ad741621fa9479",
+  "readers_sha256": "73f411edeee4a78a53ae5ada4a613b56f204cd46606646ab71287421e0bd7b9e",
+  "placement": {
+    "07": {
+      "Bruxe": [
+        1868,
+        1426
+      ],
+      "Lundberg": [
+        1818,
+        1585
+      ]
+    },
+    "12": {
+      "Bruxe": [
+        1882,
+        717
+      ],
+      "Lundberg": [
+        1876,
+        698
+      ]
+    },
+    "17": {
+      "Bruxe": [
+        1230,
+        775
+      ],
+      "Lundberg": [
+        1053,
+        723
+      ]
+    },
+    "24": {
+      "Bruxe": [
+        1194,
+        1311
+      ],
+      "Lundberg": [
+        962,
+        1393
+      ]
+    }
+  },
+  "outer_tips": {
+    "K": null,
+    "L": null
+  },
+  "landmarks": {
+    "07": {
+      "upper tip": [
+        "s2:1",
+        "s1:0"
+      ],
+      "upper break": [
+        "s2:0",
+        "s1:1"
+      ],
+      "lower break": [
+        "s1:1",
+        "s2:0"
+      ],
+      "lower tip": [
+        "s1:0",
+        "s2:1"
+      ]
+    },
+    "12": {
+      "upper diagonal start": [
+        "s1:0",
+        "s1:0"
+      ],
+      "upper diagonal end": [
+        "s1:1",
+        "s1:1"
+      ],
+      "inner start": [
+        "s6:0",
+        "s3:0"
+      ],
+      "inner end": [
+        "s6:1",
+        "s3:1"
+      ],
+      "outer start": [
+        "s5:0",
+        "s4:0"
+      ],
+      "outer end": [
+        "s5:1",
+        "s4:1"
+      ]
+    },
+    "17": {
+      "diagonal start": [
+        "s1:0",
+        "s1:0"
+      ],
+      "diagonal end": [
+        "s1:1",
+        "s1:1"
+      ],
+      "steep trace start": [
+        "s2:0",
+        "s2:0"
+      ],
+      "lowest point of rising edge": [
+        "s5:0",
+        "s3:0"
+      ],
+      "right end": [
+        "s5:1",
+        "s4:1"
+      ]
+    },
+    "24": {
+      "left end": [
+        "s3:0",
+        "s1:0"
+      ],
+      "turn": [
+        "s3:1",
+        "s1:1"
+      ],
+      "upper end": [
+        "s4:1",
+        "s2:1"
+      ],
+      "bottom": [
+        "s5:0",
+        "s3:1"
+      ],
+      "right start": [
+        "s6:0",
+        "s4:0"
+      ],
+      "right end": [
+        "s6:1",
+        "s4:1"
+      ]
+    }
+  }
+}

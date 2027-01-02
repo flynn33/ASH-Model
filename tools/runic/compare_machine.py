@@ -86,7 +86,7 @@ def validate_readers(registry, batch, readers, labels, forms, receipts=None, *, 
             raise ValueError("invalid machine receipt")
         if receipts is not None:
             raw = json.loads(checked_bytes(receipts / f"{label}.json", entry["locked_sha256"]))
-            if label in "AB":
+            if label in ("A", "B", "L"):
                 # Keep raw provider attribution in the private receipt.
                 _, viewer, versions = raw["viewer_and_version"].partition("tools.view_image")
                 if not viewer:
