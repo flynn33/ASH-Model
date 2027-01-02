@@ -1,0 +1,77 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="840" height="534" viewBox="0 0 840 534" role="img">
+<title>Two solutions for each of three angle packets</title>
+<desc>Three fixed drawings and other possible shapes. Each pair has exactly the same relative directions and different proportions.</desc>
+<rect width="840" height="534" fill="#f7f6ef"/>
+<g fill="#173f42" font-family="Arial, sans-serif" text-anchor="middle">
+<text x="260" y="32" font-size="19">Corrected drawing</text>
+<text x="625" y="32" font-size="19">Same angles, different proportions</text>
+<path d="M20 48H820" stroke="#bdcdcb"/>
+<text x="54" y="136" font-size="23">09</text>
+<polyline points="245.38,89.43 248.46,120.69 252.94,166.06" fill="none" stroke="#006c63" stroke-width="3.5"/>
+<polyline points="265.04,93.47 270.46,134.81 274.62,166.57" fill="none" stroke="#006c63" stroke-width="3.5"/>
+<polyline points="248.46,120.69 270.46,134.81" fill="none" stroke="#006c63" stroke-width="3.5"/>
+<circle cx="245.38" cy="89.43" r="3.4" fill="#006c63"/>
+<circle cx="248.46" cy="120.69" r="3.4" fill="#006c63"/>
+<circle cx="252.94" cy="166.06" r="3.4" fill="#006c63"/>
+<circle cx="265.04" cy="93.47" r="3.4" fill="#006c63"/>
+<circle cx="270.46" cy="134.81" r="3.4" fill="#006c63"/>
+<circle cx="274.62" cy="166.57" r="3.4" fill="#006c63"/>
+<polyline points="610.38,67.00 613.46,98.26 622.42,189.00" fill="none" stroke="#b34410" stroke-width="3.5"/>
+<polyline points="630.04,71.03 635.46,112.37 639.62,144.13" fill="none" stroke="#b34410" stroke-width="3.5"/>
+<polyline points="613.46,98.26 635.46,112.37" fill="none" stroke="#b34410" stroke-width="3.5"/>
+<circle cx="610.38" cy="67.00" r="3.4" fill="#b34410"/>
+<circle cx="613.46" cy="98.26" r="3.4" fill="#b34410"/>
+<circle cx="622.42" cy="189.00" r="3.4" fill="#b34410"/>
+<circle cx="630.04" cy="71.03" r="3.4" fill="#b34410"/>
+<circle cx="635.46" cy="112.37" r="3.4" fill="#b34410"/>
+<circle cx="639.62" cy="144.13" r="3.4" fill="#b34410"/>
+<path d="M20 208H820" stroke="#bdcdcb"/>
+<text x="54" y="296" font-size="23">22</text>
+<polyline points="239.70,256.66 283.83,257.55" fill="none" stroke="#006c63" stroke-width="3.5"/>
+<polyline points="283.83,257.55 283.83,316.69" fill="none" stroke="#006c63" stroke-width="3.5"/>
+<polyline points="283.83,316.69 236.17,319.34" fill="none" stroke="#006c63" stroke-width="3.5"/>
+<polyline points="236.17,319.34 239.70,256.66" fill="none" stroke="#006c63" stroke-width="3.5"/>
+<circle cx="239.70" cy="256.66" r="3.4" fill="#006c63"/>
+<circle cx="283.83" cy="257.55" r="3.4" fill="#006c63"/>
+<circle cx="283.83" cy="316.69" r="3.4" fill="#006c63"/>
+<circle cx="236.17" cy="319.34" r="3.4" fill="#006c63"/>
+<polyline points="606.37,227.00 650.50,227.88" fill="none" stroke="#b34410" stroke-width="3.5"/>
+<polyline points="650.50,227.88 650.50,346.17" fill="none" stroke="#b34410" stroke-width="3.5"/>
+<polyline points="650.50,346.17 599.50,349.00" fill="none" stroke="#b34410" stroke-width="3.5"/>
+<polyline points="599.50,349.00 606.37,227.00" fill="none" stroke="#b34410" stroke-width="3.5"/>
+<circle cx="606.37" cy="227.00" r="3.4" fill="#b34410"/>
+<circle cx="650.50" cy="227.88" r="3.4" fill="#b34410"/>
+<circle cx="650.50" cy="346.17" r="3.4" fill="#b34410"/>
+<circle cx="599.50" cy="349.00" r="3.4" fill="#b34410"/>
+<path d="M20 368H820" stroke="#bdcdcb"/>
+<text x="54" y="456" font-size="23">24</text>
+<polyline points="266.47,410.51 250.80,397.56" fill="none" stroke="#006c63" stroke-width="3.5"/>
+<polyline points="250.80,397.56 239.21,418.69" fill="none" stroke="#006c63" stroke-width="3.5"/>
+<polyline points="239.21,418.69 239.21,425.51" fill="none" stroke="#006c63" stroke-width="3.5"/>
+<polyline points="239.21,425.51 253.53,447.32" fill="none" stroke="#006c63" stroke-width="3.5"/>
+<polyline points="253.53,447.32 261.70,457.54 280.79,481.40" fill="none" stroke="#006c63" stroke-width="3.5"/>
+<polyline points="271.79,430.28 261.70,457.54 246.57,498.44" fill="none" stroke="#006c63" stroke-width="3.5"/>
+<circle cx="266.47" cy="410.51" r="3.4" fill="#006c63"/>
+<circle cx="250.80" cy="397.56" r="3.4" fill="#006c63"/>
+<circle cx="239.21" cy="418.69" r="3.4" fill="#006c63"/>
+<circle cx="239.21" cy="425.51" r="3.4" fill="#006c63"/>
+<circle cx="253.53" cy="447.32" r="3.4" fill="#006c63"/>
+<circle cx="280.79" cy="481.40" r="3.4" fill="#006c63"/>
+<circle cx="271.79" cy="430.28" r="3.4" fill="#006c63"/>
+<circle cx="246.57" cy="498.44" r="3.4" fill="#006c63"/>
+<polyline points="643.06,399.95 627.39,387.00" fill="none" stroke="#b34410" stroke-width="3.5"/>
+<polyline points="627.39,387.00 604.21,429.26" fill="none" stroke="#b34410" stroke-width="3.5"/>
+<polyline points="604.21,429.26 604.21,436.07" fill="none" stroke="#b34410" stroke-width="3.5"/>
+<polyline points="604.21,436.07 618.53,457.88" fill="none" stroke="#b34410" stroke-width="3.5"/>
+<polyline points="618.53,457.88 626.70,468.11 645.79,491.96" fill="none" stroke="#b34410" stroke-width="3.5"/>
+<polyline points="636.79,440.84 626.70,468.11 611.57,509.00" fill="none" stroke="#b34410" stroke-width="3.5"/>
+<circle cx="643.06" cy="399.95" r="3.4" fill="#b34410"/>
+<circle cx="627.39" cy="387.00" r="3.4" fill="#b34410"/>
+<circle cx="604.21" cy="429.26" r="3.4" fill="#b34410"/>
+<circle cx="604.21" cy="436.07" r="3.4" fill="#b34410"/>
+<circle cx="618.53" cy="457.88" r="3.4" fill="#b34410"/>
+<circle cx="645.79" cy="491.96" r="3.4" fill="#b34410"/>
+<circle cx="636.79" cy="440.84" r="3.4" fill="#b34410"/>
+<circle cx="611.57" cy="509.00" r="3.4" fill="#b34410"/>
+</g>
+</svg>
