@@ -113,7 +113,7 @@ Of 135 contacts, 93 specify junction alone and 42 leave the choice open. The 52 
 
 ## Consequence for the ASH study
 
-Retain the presence of both slants as a candidate for further testing. Keep raw segment count, arm ordering and the acute-angle test out of any automatic encoding decision on this evidence. The next development test should vary orientation and subdivision separately, preserve gaps, and measure when the answer becomes unresolved. Use separate source families before considering confirmation.
+Retain the presence of both slants as a candidate for further testing. Keep raw segment count, arm ordering and the acute-angle test out of any automatic encoding decision on this evidence. The [follow-up study](invariance.md) tests all orientations and exact subdivisions separately. It finds opposite definite slant answers under rotation in 11 of 52 readings. Use separate source families before considering confirmation.
 
 No feature position, bit value, threshold for acceptance or orbit comparison has been selected. Existing exclusions and the [historical pilot](transcription.md#reconciliation-and-export) remain in force. The [feature-map phase](../../plans/ARG-02.md) still requires a reviewed atlas.
 

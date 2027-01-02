@@ -1,0 +1,62 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1120" height="612" viewBox="0 0 1120 612" role="img" aria-labelledby="title desc">
+<title id="title">The slant verdict changes when the axes rotate</title>
+<desc id="desc">Kylver 09 begins with three positive slants. A frame rotation leaves two positive and one negative. Reflection exchanges their signs. The direction and hull measurements stay fixed.</desc>
+<rect width="1120" height="612" fill="#f0f5f5"/>
+<g font-family="Arial, Helvetica, sans-serif">
+<text x="28" y="36" text-anchor="start" fill="#405d68" font-weight="700" font-size="15">ARG-01    /    KYLVER 09    /    MACHINE READER C</text>
+<text x="28" y="80" text-anchor="start" fill="#153440" font-weight="700" font-size="33">The same three lines can give different slant answers</text>
+<rect x="29" y="108" rx="10" width="342" height="384" fill="#fff"/>
+<text x="200" y="143" text-anchor="middle" fill="#153440" font-weight="700" font-size="21">Recorded axes</text>
+<path d="M88 169v224 M60 169h280" stroke="#e0e9e9" stroke-width="1" fill="none"/>
+<path d="M116 169v224 M60 197h280" stroke="#e0e9e9" stroke-width="1" fill="none"/>
+<path d="M144 169v224 M60 225h280" stroke="#e0e9e9" stroke-width="1" fill="none"/>
+<path d="M172 169v224 M60 253h280" stroke="#e0e9e9" stroke-width="1" fill="none"/>
+<path d="M200 169v224 M60 281h280" stroke="#e0e9e9" stroke-width="1" fill="none"/>
+<path d="M228 169v224 M60 309h280" stroke="#e0e9e9" stroke-width="1" fill="none"/>
+<path d="M256 169v224 M60 337h280" stroke="#e0e9e9" stroke-width="1" fill="none"/>
+<path d="M284 169v224 M60 365h280" stroke="#e0e9e9" stroke-width="1" fill="none"/>
+<path d="M312 169v224 M60 393h280" stroke="#e0e9e9" stroke-width="1" fill="none"/>
+<path d="M158.700 173.900L179.700 388.100" stroke="#00746a" stroke-width="5" stroke-linecap="round"/>
+<path d="M213.300 185.100L241.300 388.100" stroke="#00746a" stroke-width="5" stroke-linecap="round"/>
+<path d="M167.100 262.100L228.700 299.900" stroke="#00746a" stroke-width="5" stroke-linecap="round"/>
+<text x="200" y="431" text-anchor="middle" fill="#405d68" font-weight="400" font-size="18">Slants     +   +   +</text>
+<text x="200" y="467" text-anchor="middle" fill="#153440" font-weight="700" font-size="21">Both directions?   No</text>
+<rect x="389" y="108" rx="10" width="342" height="384" fill="#fff"/>
+<text x="560" y="143" text-anchor="middle" fill="#153440" font-weight="700" font-size="21">Axes turned 53.13°</text>
+<path d="M448 169v224 M420 169h280" stroke="#e0e9e9" stroke-width="1" fill="none"/>
+<path d="M476 169v224 M420 197h280" stroke="#e0e9e9" stroke-width="1" fill="none"/>
+<path d="M504 169v224 M420 225h280" stroke="#e0e9e9" stroke-width="1" fill="none"/>
+<path d="M532 169v224 M420 253h280" stroke="#e0e9e9" stroke-width="1" fill="none"/>
+<path d="M560 169v224 M420 281h280" stroke="#e0e9e9" stroke-width="1" fill="none"/>
+<path d="M588 169v224 M420 309h280" stroke="#e0e9e9" stroke-width="1" fill="none"/>
+<path d="M616 169v224 M420 337h280" stroke="#e0e9e9" stroke-width="1" fill="none"/>
+<path d="M644 169v224 M420 365h280" stroke="#e0e9e9" stroke-width="1" fill="none"/>
+<path d="M672 169v224 M420 393h280" stroke="#e0e9e9" stroke-width="1" fill="none"/>
+<path d="M449.540 243.620L633.500 355.340" stroke="#00746a" stroke-width="5" stroke-linecap="round"/>
+<path d="M491.260 206.660L670.460 306.060" stroke="#00746a" stroke-width="5" stroke-linecap="round"/>
+<path d="M525.140 289.820L592.340 263.220" stroke="#ae4415" stroke-width="5" stroke-linecap="round"/>
+<text x="560" y="431" text-anchor="middle" fill="#405d68" font-weight="400" font-size="18">Slants     +   +   −</text>
+<text x="560" y="467" text-anchor="middle" fill="#153440" font-weight="700" font-size="21">Both directions?   Yes</text>
+<rect x="749" y="108" rx="10" width="342" height="384" fill="#fff"/>
+<text x="920" y="143" text-anchor="middle" fill="#153440" font-weight="700" font-size="21">Turned, then mirrored</text>
+<path d="M808 169v224 M780 169h280" stroke="#e0e9e9" stroke-width="1" fill="none"/>
+<path d="M836 169v224 M780 197h280" stroke="#e0e9e9" stroke-width="1" fill="none"/>
+<path d="M864 169v224 M780 225h280" stroke="#e0e9e9" stroke-width="1" fill="none"/>
+<path d="M892 169v224 M780 253h280" stroke="#e0e9e9" stroke-width="1" fill="none"/>
+<path d="M920 169v224 M780 281h280" stroke="#e0e9e9" stroke-width="1" fill="none"/>
+<path d="M948 169v224 M780 309h280" stroke="#e0e9e9" stroke-width="1" fill="none"/>
+<path d="M976 169v224 M780 337h280" stroke="#e0e9e9" stroke-width="1" fill="none"/>
+<path d="M1004 169v224 M780 365h280" stroke="#e0e9e9" stroke-width="1" fill="none"/>
+<path d="M1032 169v224 M780 393h280" stroke="#e0e9e9" stroke-width="1" fill="none"/>
+<path d="M809.540 318.380L993.500 206.660" stroke="#ae4415" stroke-width="5" stroke-linecap="round"/>
+<path d="M851.260 355.340L1030.460 255.940" stroke="#ae4415" stroke-width="5" stroke-linecap="round"/>
+<path d="M885.140 272.180L952.340 298.780" stroke="#00746a" stroke-width="5" stroke-linecap="round"/>
+<text x="920" y="431" text-anchor="middle" fill="#405d68" font-weight="400" font-size="18">Slants     −   −   +</text>
+<text x="920" y="467" text-anchor="middle" fill="#153440" font-weight="700" font-size="21">Both directions?   Yes</text>
+<text x="245" y="544" text-anchor="start" fill="#405d68" font-weight="400" font-size="19">Direction score</text>
+<text x="415" y="544" text-anchor="start" fill="#153440" font-weight="700" font-size="23">13052/68985</text>
+<text x="730" y="544" text-anchor="start" fill="#405d68" font-weight="400" font-size="19">Hull score</text>
+<text x="900" y="544" text-anchor="start" fill="#153440" font-weight="700" font-size="23">6127/13445</text>
+<text x="560" y="585" text-anchor="middle" fill="#405d68" font-weight="400" font-size="18">Both scores stay fixed. Each grid step is 20 units. The two contact decisions remain open.</text>
+</g>
+</svg>

@@ -28,6 +28,8 @@ The [blind machine readings](studies/ARG-01/machine.md) compare three Kylver mar
 
 The [fixed-scale sensitivity study](studies/ARG-01/sensitivity.md) shows which measurements survive endpoint and contact uncertainty. It includes the exact distances that reverse two Tiwaz measurements and compares 26 pairs of machine readings.
 
+The [orientation study](studies/ARG-01/invariance.md) finds that 11 of 52 readings can give opposite definite answers about slant under rotation. It derives two ratios that survive turning, mirroring, resizing and subdividing the same straight lines. Both change under an allowed movement of the Kylver 17 junction.
+
 ### Check the mathematics
 
 From the research branch root, run these standard-library checks with Python 3.12.
