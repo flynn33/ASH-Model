@@ -1,0 +1,1222 @@
+{
+  "alphabet": [
+    -3,
+    -2,
+    -1,
+    1,
+    2,
+    3
+  ],
+  "controls": {
+    "branch_answers": 5,
+    "branch_masks": 625,
+    "forced": [
+      129,
+      3554
+    ],
+    "visible": [
+      [
+        1,
+        50
+      ],
+      [
+        1,
+        18
+      ],
+      [
+        -11,
+        98
+      ]
+    ]
+  },
+  "packets": [
+    {
+      "abstain": true,
+      "ash": [],
+      "candidate_words": [
+        "111000100",
+        "011000101",
+        "011000101",
+        "011000101",
+        "011000101",
+        "111000100"
+      ],
+      "decisions": [
+        "no unique reference",
+        "no unique reference",
+        "no unique reference",
+        "no unique reference",
+        "no unique reference",
+        "no unique reference"
+      ],
+      "linked": [
+        -2
+      ],
+      "linked_counts": [
+        1,
+        4,
+        0,
+        1,
+        0,
+        2
+      ],
+      "local": [
+        -3,
+        3
+      ],
+      "local_counts": [
+        192,
+        124,
+        180,
+        180,
+        124,
+        192
+      ],
+      "matching_drawings": 4,
+      "reference": null,
+      "reference_word": null,
+      "suffix": [
+        -2,
+        -2
+      ],
+      "survivors": [],
+      "visible": [
+        1,
+        -2,
+        -2
+      ]
+    },
+    {
+      "abstain": true,
+      "ash": [],
+      "candidate_words": [
+        "111000100",
+        "011000101",
+        "011000000",
+        "011000101",
+        "011000101",
+        "111000001"
+      ],
+      "decisions": [
+        "no unique reference",
+        "no unique reference",
+        "no unique reference",
+        "no unique reference",
+        "no unique reference",
+        "no unique reference"
+      ],
+      "linked": [
+        -3
+      ],
+      "linked_counts": [
+        3,
+        2,
+        1,
+        1,
+        1,
+        2
+      ],
+      "local": [
+        -3,
+        3
+      ],
+      "local_counts": [
+        192,
+        124,
+        180,
+        180,
+        124,
+        192
+      ],
+      "matching_drawings": 9,
+      "reference": null,
+      "reference_word": null,
+      "suffix": [
+        -2,
+        -1
+      ],
+      "survivors": [],
+      "visible": [
+        1,
+        -2,
+        -1
+      ]
+    },
+    {
+      "abstain": true,
+      "ash": [],
+      "candidate_words": [
+        "110000000",
+        "011000000",
+        "010000100",
+        "010000001",
+        "011000000",
+        "110000101"
+      ],
+      "decisions": [
+        "no unique reference",
+        "no unique reference",
+        "no unique reference",
+        "no unique reference",
+        "no unique reference",
+        "no unique reference"
+      ],
+      "linked": [
+        -2
+      ],
+      "linked_counts": [
+        3,
+        6,
+        2,
+        0,
+        1,
+        4
+      ],
+      "local": [
+        -3,
+        3
+      ],
+      "local_counts": [
+        192,
+        124,
+        180,
+        180,
+        124,
+        192
+      ],
+      "matching_drawings": 13,
+      "reference": null,
+      "reference_word": null,
+      "suffix": [
+        1,
+        1
+      ],
+      "survivors": [],
+      "visible": [
+        1,
+        1,
+        1
+      ]
+    },
+    {
+      "abstain": true,
+      "ash": [],
+      "candidate_words": [
+        "111000001",
+        "111000001",
+        "111000100",
+        "111000001",
+        "111000001",
+        "111000100"
+      ],
+      "decisions": [
+        "no unique reference",
+        "no unique reference",
+        "no unique reference",
+        "no unique reference",
+        "no unique reference",
+        "no unique reference"
+      ],
+      "linked": [
+        1
+      ],
+      "linked_counts": [
+        3,
+        1,
+        1,
+        7,
+        4,
+        2
+      ],
+      "local": [
+        -3,
+        3
+      ],
+      "local_counts": [
+        192,
+        124,
+        180,
+        180,
+        124,
+        192
+      ],
+      "matching_drawings": 15,
+      "reference": null,
+      "reference_word": null,
+      "suffix": [
+        2,
+        -3
+      ],
+      "survivors": [],
+      "visible": [
+        1,
+        2,
+        -3
+      ]
+    },
+    {
+      "abstain": true,
+      "ash": [],
+      "candidate_words": [
+        "111000001",
+        "011000000",
+        "011000101",
+        "011000000",
+        "011000000",
+        "111000100"
+      ],
+      "decisions": [
+        "no unique reference",
+        "no unique reference",
+        "no unique reference",
+        "no unique reference",
+        "no unique reference",
+        "no unique reference"
+      ],
+      "linked": [
+        3
+      ],
+      "linked_counts": [
+        2,
+        1,
+        1,
+        1,
+        2,
+        3
+      ],
+      "local": [
+        -3,
+        3
+      ],
+      "local_counts": [
+        192,
+        124,
+        180,
+        180,
+        124,
+        192
+      ],
+      "matching_drawings": 9,
+      "reference": null,
+      "reference_word": null,
+      "suffix": [
+        2,
+        1
+      ],
+      "survivors": [],
+      "visible": [
+        1,
+        2,
+        1
+      ]
+    },
+    {
+      "abstain": true,
+      "ash": [],
+      "candidate_words": [
+        "111000100",
+        "011000101",
+        "011000101",
+        "011000101",
+        "011000101",
+        "111000100"
+      ],
+      "decisions": [
+        "no unique reference",
+        "no unique reference",
+        "no unique reference",
+        "no unique reference",
+        "no unique reference",
+        "no unique reference"
+      ],
+      "linked": [
+        2
+      ],
+      "linked_counts": [
+        2,
+        0,
+        1,
+        0,
+        4,
+        1
+      ],
+      "local": [
+        -3,
+        3
+      ],
+      "local_counts": [
+        192,
+        124,
+        180,
+        180,
+        124,
+        192
+      ],
+      "matching_drawings": 4,
+      "reference": null,
+      "reference_word": null,
+      "suffix": [
+        2,
+        2
+      ],
+      "survivors": [],
+      "visible": [
+        1,
+        2,
+        2
+      ]
+    },
+    {
+      "abstain": true,
+      "ash": [],
+      "candidate_words": [
+        "110000101",
+        "111000100",
+        "110000101",
+        "110000101",
+        "111000100",
+        "110000101"
+      ],
+      "decisions": [
+        "no unique reference",
+        "no unique reference",
+        "no unique reference",
+        "no unique reference",
+        "no unique reference",
+        "no unique reference"
+      ],
+      "linked": [
+        3
+      ],
+      "linked_counts": [
+        3,
+        2,
+        3,
+        1,
+        1,
+        4
+      ],
+      "local": [
+        -3,
+        3
+      ],
+      "local_counts": [
+        192,
+        124,
+        180,
+        180,
+        124,
+        192
+      ],
+      "matching_drawings": 11,
+      "reference": null,
+      "reference_word": null,
+      "suffix": [
+        3,
+        -1
+      ],
+      "survivors": [],
+      "visible": [
+        1,
+        3,
+        -1
+      ]
+    },
+    {
+      "abstain": true,
+      "ash": [],
+      "candidate_words": [
+        "101000101",
+        "001000100",
+        "011000101",
+        "011000101",
+        "001000100",
+        "101000101"
+      ],
+      "decisions": [
+        "no unique reference",
+        "no unique reference",
+        "no unique reference",
+        "no unique reference",
+        "no unique reference",
+        "no unique reference"
+      ],
+      "linked": [
+        -2
+      ],
+      "linked_counts": [
+        1,
+        4,
+        0,
+        1,
+        0,
+        2
+      ],
+      "local": [
+        -3,
+        3
+      ],
+      "local_counts": [
+        192,
+        124,
+        180,
+        180,
+        124,
+        192
+      ],
+      "matching_drawings": 4,
+      "reference": null,
+      "reference_word": null,
+      "suffix": [
+        -2,
+        -2
+      ],
+      "survivors": [],
+      "visible": [
+        2,
+        -2,
+        -2
+      ]
+    },
+    {
+      "abstain": true,
+      "ash": [],
+      "candidate_words": [
+        "101000101",
+        "001000100",
+        "011000101",
+        "011000101",
+        "001000100",
+        "101000101"
+      ],
+      "decisions": [
+        "no unique reference",
+        "no unique reference",
+        "no unique reference",
+        "no unique reference",
+        "no unique reference",
+        "no unique reference"
+      ],
+      "linked": [
+        -1,
+        3
+      ],
+      "linked_counts": [
+        0,
+        0,
+        1,
+        0,
+        0,
+        1
+      ],
+      "local": [
+        -3,
+        3
+      ],
+      "local_counts": [
+        192,
+        124,
+        180,
+        180,
+        124,
+        192
+      ],
+      "matching_drawings": 2,
+      "reference": null,
+      "reference_word": null,
+      "suffix": [
+        -2,
+        2
+      ],
+      "survivors": [],
+      "visible": [
+        2,
+        -2,
+        2
+      ]
+    },
+    {
+      "abstain": true,
+      "ash": [],
+      "candidate_words": [
+        "111000100",
+        "011000000",
+        "011000000",
+        "011000101",
+        "011000000",
+        "111000001"
+      ],
+      "decisions": [
+        "no unique reference",
+        "no unique reference",
+        "no unique reference",
+        "no unique reference",
+        "no unique reference",
+        "no unique reference"
+      ],
+      "linked": [
+        2
+      ],
+      "linked_counts": [
+        4,
+        1,
+        0,
+        2,
+        6,
+        3
+      ],
+      "local": [
+        -3,
+        3
+      ],
+      "local_counts": [
+        192,
+        124,
+        180,
+        180,
+        124,
+        192
+      ],
+      "matching_drawings": 13,
+      "reference": null,
+      "reference_word": null,
+      "suffix": [
+        -1,
+        -1
+      ],
+      "survivors": [],
+      "visible": [
+        2,
+        -1,
+        -1
+      ]
+    },
+    {
+      "abstain": true,
+      "ash": [],
+      "candidate_words": [
+        "111000100",
+        "011000101",
+        "011000000",
+        "011000101",
+        "011000101",
+        "111000001"
+      ],
+      "decisions": [
+        "no unique reference",
+        "no unique reference",
+        "no unique reference",
+        "no unique reference",
+        "no unique reference",
+        "no unique reference"
+      ],
+      "linked": [
+        -1,
+        3
+      ],
+      "linked_counts": [
+        1,
+        1,
+        2,
+        1,
+        1,
+        2
+      ],
+      "local": [
+        -3,
+        3
+      ],
+      "local_counts": [
+        192,
+        124,
+        180,
+        180,
+        124,
+        192
+      ],
+      "matching_drawings": 7,
+      "reference": null,
+      "reference_word": null,
+      "suffix": [
+        -1,
+        2
+      ],
+      "survivors": [],
+      "visible": [
+        2,
+        -1,
+        2
+      ]
+    },
+    {
+      "abstain": true,
+      "ash": [],
+      "candidate_words": [
+        "111000001",
+        "011000000",
+        "011000101",
+        "011000000",
+        "011000000",
+        "111000100"
+      ],
+      "decisions": [
+        "no unique reference",
+        "no unique reference",
+        "no unique reference",
+        "no unique reference",
+        "no unique reference",
+        "no unique reference"
+      ],
+      "linked": [
+        -2
+      ],
+      "linked_counts": [
+        3,
+        6,
+        2,
+        0,
+        1,
+        4
+      ],
+      "local": [
+        -3,
+        3
+      ],
+      "local_counts": [
+        192,
+        124,
+        180,
+        180,
+        124,
+        192
+      ],
+      "matching_drawings": 13,
+      "reference": null,
+      "reference_word": null,
+      "suffix": [
+        1,
+        1
+      ],
+      "survivors": [],
+      "visible": [
+        2,
+        1,
+        1
+      ]
+    },
+    {
+      "abstain": true,
+      "ash": [],
+      "candidate_words": [
+        "101000101",
+        "101000000",
+        "111000001",
+        "111000100",
+        "101000000",
+        "101000000"
+      ],
+      "decisions": [
+        "no unique reference",
+        "no unique reference",
+        "no unique reference",
+        "no unique reference",
+        "no unique reference",
+        "no unique reference"
+      ],
+      "linked": [
+        -3,
+        -2
+      ],
+      "linked_counts": [
+        3,
+        3,
+        2,
+        2,
+        0,
+        0
+      ],
+      "local": [
+        -3,
+        3
+      ],
+      "local_counts": [
+        192,
+        124,
+        180,
+        180,
+        124,
+        192
+      ],
+      "matching_drawings": 6,
+      "reference": null,
+      "reference_word": null,
+      "suffix": [
+        3,
+        3
+      ],
+      "survivors": [],
+      "visible": [
+        2,
+        3,
+        3
+      ]
+    },
+    {
+      "abstain": true,
+      "ash": [],
+      "candidate_words": [
+        "110000101",
+        "111000100",
+        "110000101",
+        "110000101",
+        "111000100",
+        "110000101"
+      ],
+      "decisions": [
+        "no unique reference",
+        "no unique reference",
+        "no unique reference",
+        "no unique reference",
+        "no unique reference",
+        "no unique reference"
+      ],
+      "linked": [
+        -3
+      ],
+      "linked_counts": [
+        4,
+        1,
+        1,
+        3,
+        2,
+        3
+      ],
+      "local": [
+        -3,
+        3
+      ],
+      "local_counts": [
+        192,
+        124,
+        180,
+        180,
+        124,
+        192
+      ],
+      "matching_drawings": 11,
+      "reference": null,
+      "reference_word": null,
+      "suffix": [
+        -3,
+        1
+      ],
+      "survivors": [],
+      "visible": [
+        3,
+        -3,
+        1
+      ]
+    },
+    {
+      "abstain": true,
+      "ash": [],
+      "candidate_words": [
+        "101000101",
+        "101000101",
+        "111000100",
+        "111000100",
+        "101000101",
+        "101000101"
+      ],
+      "decisions": [
+        "no unique reference",
+        "no unique reference",
+        "no unique reference",
+        "no unique reference",
+        "no unique reference",
+        "no unique reference"
+      ],
+      "linked": [
+        -1,
+        3
+      ],
+      "linked_counts": [
+        0,
+        0,
+        1,
+        0,
+        0,
+        1
+      ],
+      "local": [
+        -3,
+        3
+      ],
+      "local_counts": [
+        192,
+        124,
+        180,
+        180,
+        124,
+        192
+      ],
+      "matching_drawings": 2,
+      "reference": null,
+      "reference_word": null,
+      "suffix": [
+        -2,
+        2
+      ],
+      "survivors": [],
+      "visible": [
+        3,
+        -2,
+        2
+      ]
+    },
+    {
+      "abstain": true,
+      "ash": [],
+      "candidate_words": [
+        "111000001",
+        "111000100",
+        "111000001",
+        "111000001",
+        "111000100",
+        "111000001"
+      ],
+      "decisions": [
+        "no unique reference",
+        "no unique reference",
+        "no unique reference",
+        "no unique reference",
+        "no unique reference",
+        "no unique reference"
+      ],
+      "linked": [
+        -1,
+        3
+      ],
+      "linked_counts": [
+        1,
+        1,
+        2,
+        1,
+        1,
+        2
+      ],
+      "local": [
+        -3,
+        3
+      ],
+      "local_counts": [
+        192,
+        124,
+        180,
+        180,
+        124,
+        192
+      ],
+      "matching_drawings": 7,
+      "reference": null,
+      "reference_word": null,
+      "suffix": [
+        -1,
+        2
+      ],
+      "survivors": [],
+      "visible": [
+        3,
+        -1,
+        2
+      ]
+    },
+    {
+      "abstain": true,
+      "ash": [],
+      "candidate_words": [
+        "110000101",
+        "111000100",
+        "110000101",
+        "110000101",
+        "111000100",
+        "110000101"
+      ],
+      "decisions": [
+        "no unique reference",
+        "no unique reference",
+        "no unique reference",
+        "no unique reference",
+        "no unique reference",
+        "no unique reference"
+      ],
+      "linked": [
+        1
+      ],
+      "linked_counts": [
+        2,
+        1,
+        2,
+        4,
+        0,
+        1
+      ],
+      "local": [
+        -3,
+        3
+      ],
+      "local_counts": [
+        192,
+        124,
+        180,
+        180,
+        124,
+        192
+      ],
+      "matching_drawings": 6,
+      "reference": null,
+      "reference_word": null,
+      "suffix": [
+        1,
+        -1
+      ],
+      "survivors": [],
+      "visible": [
+        3,
+        1,
+        -1
+      ]
+    },
+    {
+      "abstain": true,
+      "ash": [],
+      "candidate_words": [
+        "101000101",
+        "101000101",
+        "111000100",
+        "111000100",
+        "101000101",
+        "101000101"
+      ],
+      "decisions": [
+        "no unique reference",
+        "no unique reference",
+        "no unique reference",
+        "no unique reference",
+        "no unique reference",
+        "no unique reference"
+      ],
+      "linked": [
+        2
+      ],
+      "linked_counts": [
+        2,
+        0,
+        1,
+        0,
+        4,
+        1
+      ],
+      "local": [
+        -3,
+        3
+      ],
+      "local_counts": [
+        192,
+        124,
+        180,
+        180,
+        124,
+        192
+      ],
+      "matching_drawings": 4,
+      "reference": null,
+      "reference_word": null,
+      "suffix": [
+        2,
+        2
+      ],
+      "survivors": [],
+      "visible": [
+        3,
+        2,
+        2
+      ]
+    },
+    {
+      "abstain": true,
+      "ash": [],
+      "candidate_words": [
+        "101000101",
+        "101000000",
+        "111000001",
+        "111000100",
+        "101000000",
+        "101000000"
+      ],
+      "decisions": [
+        "outside orbit",
+        "outside orbit",
+        "collision",
+        "outside orbit",
+        "outside orbit",
+        "outside orbit"
+      ],
+      "linked": [
+        -1
+      ],
+      "linked_counts": [
+        0,
+        0,
+        1,
+        0,
+        0,
+        0
+      ],
+      "local": [
+        -3,
+        3
+      ],
+      "local_counts": [
+        192,
+        124,
+        180,
+        180,
+        124,
+        192
+      ],
+      "matching_drawings": 1,
+      "reference": [
+        1,
+        -3,
+        -2,
+        -3
+      ],
+      "reference_word": "111000001",
+      "suffix": [
+        3,
+        2,
+        3
+      ],
+      "survivors": [],
+      "visible": [
+        3,
+        2,
+        3
+      ]
+    },
+    {
+      "abstain": true,
+      "ash": [],
+      "candidate_words": [
+        "110000101",
+        "111000001",
+        "110000000",
+        "110000101",
+        "111000001",
+        "110000000"
+      ],
+      "decisions": [
+        "no unique reference",
+        "no unique reference",
+        "no unique reference",
+        "no unique reference",
+        "no unique reference",
+        "no unique reference"
+      ],
+      "linked": [
+        3
+      ],
+      "linked_counts": [
+        3,
+        2,
+        3,
+        1,
+        1,
+        4
+      ],
+      "local": [
+        -3,
+        3
+      ],
+      "local_counts": [
+        192,
+        124,
+        180,
+        180,
+        124,
+        192
+      ],
+      "matching_drawings": 11,
+      "reference": null,
+      "reference_word": null,
+      "suffix": [
+        3,
+        -1
+      ],
+      "survivors": [],
+      "visible": [
+        3,
+        3,
+        -1
+      ]
+    },
+    {
+      "abstain": true,
+      "ash": [],
+      "candidate_words": [
+        "100000100",
+        "101000000",
+        "110000000",
+        "110000101",
+        "101000000",
+        "100000001"
+      ],
+      "decisions": [
+        "no unique reference",
+        "no unique reference",
+        "no unique reference",
+        "no unique reference",
+        "no unique reference",
+        "no unique reference"
+      ],
+      "linked": [
+        -3,
+        -2
+      ],
+      "linked_counts": [
+        3,
+        3,
+        2,
+        2,
+        0,
+        0
+      ],
+      "local": [
+        -3,
+        3
+      ],
+      "local_counts": [
+        192,
+        124,
+        180,
+        180,
+        124,
+        192
+      ],
+      "matching_drawings": 6,
+      "reference": null,
+      "reference_word": null,
+      "suffix": [
+        3,
+        3
+      ],
+      "survivors": [],
+      "visible": [
+        3,
+        3,
+        3
+      ]
+    }
+  ]
+}

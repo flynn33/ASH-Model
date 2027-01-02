@@ -1,0 +1,14 @@
+{
+  "docs/ash-runic-geometry/studies/ARG-24/checks.json": "e8ef8568fa54b457683f709190da8e4dea13e3ef88e5b210b814a5c9023aaa62",
+  "docs/ash-runic-geometry/studies/ARG-24/feature-map.json": "55d4f103441bcf3ae96477566682fe7aeeb78d4b700085015cc283c64e5b8b32",
+  "docs/ash-runic-geometry/studies/ARG-24/manifest.json": "b75e50999c1de55db3dec476b7f65ceedc071ede3013c5378ef9dd818be971e7",
+  "docs/ash-runic-geometry/studies/ARG-25/commitment.json": "e0a12cac949b8682e2c88758e4b7f8575bd5f777806e77943eb20d100f06b98a",
+  "docs/ash-runic-geometry/studies/ARG-25/generator.json": "1af0fe205eeab4ca2cad874f9f4823b11745f62b4372604824faaac31529113f",
+  "docs/ash-runic-geometry/studies/ARG-25/inputs.json": "631d1d1ee0f72ae4d681da6e9a8e02e4a9cb375f9758f0a4ea487f92285c78fe",
+  "docs/ash-runic-geometry/studies/ARG-25/masked.json": "2f60a0f99af1e3c637ac825f187120f0d5a6bc87bb90a7fde4ce3127c31f9b71",
+  "docs/ash-runic-geometry/studies/ARG-25/protocol.md": "44c97bb1242f983df250804de87a9602a8c46b900be18aff7b874c57c529b6a2",
+  "src/ash_model/bits.py": "cdcc9027da11b4dcae5d6bd53dda404d021dee10b01bbf0f86dd9be1c9d481cb",
+  "src/ash_model/code.py": "272a91ad1af3e51d6b9fe2545212448cefb404e0818d55c5623441ae636ba992",
+  "tools/runic/geometry/arg24.py": "7efdfff6295d9f61095055dc64d9cfcbe9958eedd2573bd770483b452bb59c2e",
+  "tools/runic/geometry/challenge.py": "8deee9f2abe4a063b9d8de3ce08599991c88f6bcb4fb11081d47a710ece31966"
+}

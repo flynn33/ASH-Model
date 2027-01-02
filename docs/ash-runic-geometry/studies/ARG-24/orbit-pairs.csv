@@ -1,0 +1,29 @@
+left,right,pattern,first,second,k,equal8,collision,nonzero,reason,translated_orders
+06,07,empty,100000001,,,,,,empty | unknown word,
+06,09,empty,100000001,,,,,,empty | unknown word,
+06,10,empty,100000001,000001001,2,1,0,0,empty | constant under relabeling,0
+06,11,empty,100000001,000000000,1,1,0,0,empty | constant under relabeling,0
+06,17,empty,100000001,000010001,2,1,0,0,empty | constant under relabeling,0
+06,22,empty,100000001,110000011,1,0,0,0,empty | different closure,0
+06,24,empty,100000001,110001001,2,1,0,0,empty | constant under relabeling,0
+07,09,unresolved,,,,,,,unresolved | unknown word,
+07,10,empty,,000001001,,,,,empty | unknown word,
+07,11,empty,,000000000,,,,,empty | unknown word,
+07,17,empty,,000010001,,,,,empty | unknown word,
+07,22,unresolved,,110000011,,,,,unresolved | unknown word,
+07,24,unresolved,,110001001,,,,,unresolved | unknown word,
+09,10,empty,,000001001,,,,,empty | unknown word,
+09,11,empty,,000000000,,,,,empty | unknown word,
+09,17,empty,,000010001,,,,,empty | unknown word,
+09,22,unresolved,,110000011,,,,,unresolved | unknown word,
+09,24,unresolved,,110001001,,,,,unresolved | unknown word,
+10,11,empty,000001001,000000000,1,1,0,0,empty | constant under relabeling,0
+10,17,empty,000001001,000010001,2,1,0,0,empty | constant under relabeling,0
+10,22,empty,000001001,110000011,3,0,0,0,empty | different closure,0
+10,24,empty,000001001,110001001,2,1,0,0,empty | constant under relabeling,0
+11,17,empty,000000000,000010001,1,1,0,0,empty | constant under relabeling,0
+11,22,empty,000000000,110000011,2,0,0,0,empty | different closure,0
+11,24,empty,000000000,110001001,3,1,0,0,empty,1008
+17,22,empty,000010001,110000011,3,0,0,0,empty | different closure,0
+17,24,empty,000010001,110001001,4,1,0,1,empty,1008
+22,24,negative,110000011,110001001,1,0,0,0,different closure,0
