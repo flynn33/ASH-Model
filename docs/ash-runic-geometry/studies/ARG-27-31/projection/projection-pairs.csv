@@ -1,0 +1,301 @@
+left,name_a,meaning_a,right,name_b,meaning_b,through,joined
+I01,Fehu,"Cattle, wealth",I02,Uruz,"Wild ox, aurochs",unreachable,unreachable
+I01,Fehu,"Cattle, wealth",I03,Thurisaz,"Giant, thorn",unreachable,unreachable
+I01,Fehu,"Cattle, wealth",I04,Ansuz,"A god, divine power",unreachable,unreachable
+I01,Fehu,"Cattle, wealth",I05,Raidho,"Riding, a journey",unreachable,unreachable
+I01,Fehu,"Cattle, wealth",I06,Kenaz,Torch or ulcer,0011,0011
+I01,Fehu,"Cattle, wealth",I07,Gebo,"Gift, generosity",unreachable,unreachable
+I01,Fehu,"Cattle, wealth",I08,Wunjo,"Joy, well-being",unreachable,unreachable
+I01,Fehu,"Cattle, wealth",I09,Hagalaz,Hail,0000,0000
+I01,Fehu,"Cattle, wealth",I10,Nauthiz,"Need, constraint",unreachable,unreachable
+I01,Fehu,"Cattle, wealth",I11,Isa,Ice,unreachable,unreachable
+I01,Fehu,"Cattle, wealth",I12,Jera,"Year, good harvest",unreachable,unreachable
+I01,Fehu,"Cattle, wealth",I13,Eihwaz,Yew tree,unreachable,unreachable
+I01,Fehu,"Cattle, wealth",I14,Perthro,Meaning uncertain,unreachable,unreachable
+I01,Fehu,"Cattle, wealth",I15,Algiz,Possibly elk,0011,0011
+I01,Fehu,"Cattle, wealth",I16,Sowilo,Sun,unreachable,unreachable
+I01,Fehu,"Cattle, wealth",I17,Tiwaz,The god Týr,unreachable,unreachable
+I01,Fehu,"Cattle, wealth",I18,Berkano,"Birch, birch twig",unreachable,unreachable
+I01,Fehu,"Cattle, wealth",I19,Ehwaz,Horse,unreachable,unreachable
+I01,Fehu,"Cattle, wealth",I20,Mannaz,Human being,unreachable,unreachable
+I01,Fehu,"Cattle, wealth",I21,Laguz,"Water, sea",unreachable,unreachable
+I01,Fehu,"Cattle, wealth",I22,Ingwaz,"Ing, god or hero",unreachable,unreachable
+I01,Fehu,"Cattle, wealth",I23,Othala,"Inherited land, estate",unreachable,unreachable
+I01,Fehu,"Cattle, wealth",I24,Dagaz,"Day, daylight",unreachable,unreachable
+I01,Fehu,"Cattle, wealth",I25,Swastika,"Luck or sun, proposed",unreachable,unreachable
+I02,Uruz,"Wild ox, aurochs",I03,Thurisaz,"Giant, thorn",unreachable,unreachable
+I02,Uruz,"Wild ox, aurochs",I04,Ansuz,"A god, divine power",unreachable,unreachable
+I02,Uruz,"Wild ox, aurochs",I05,Raidho,"Riding, a journey",unreachable,unreachable
+I02,Uruz,"Wild ox, aurochs",I06,Kenaz,Torch or ulcer,unreachable,unreachable
+I02,Uruz,"Wild ox, aurochs",I07,Gebo,"Gift, generosity",unreachable,unreachable
+I02,Uruz,"Wild ox, aurochs",I08,Wunjo,"Joy, well-being",unreachable,unreachable
+I02,Uruz,"Wild ox, aurochs",I09,Hagalaz,Hail,unreachable,unreachable
+I02,Uruz,"Wild ox, aurochs",I10,Nauthiz,"Need, constraint",unreachable,unreachable
+I02,Uruz,"Wild ox, aurochs",I11,Isa,Ice,1011,1011
+I02,Uruz,"Wild ox, aurochs",I12,Jera,"Year, good harvest",unreachable,unreachable
+I02,Uruz,"Wild ox, aurochs",I13,Eihwaz,Yew tree,unreachable,unreachable
+I02,Uruz,"Wild ox, aurochs",I14,Perthro,Meaning uncertain,unreachable,unreachable
+I02,Uruz,"Wild ox, aurochs",I15,Algiz,Possibly elk,unreachable,unreachable
+I02,Uruz,"Wild ox, aurochs",I16,Sowilo,Sun,unreachable,unreachable
+I02,Uruz,"Wild ox, aurochs",I17,Tiwaz,The god Týr,unreachable,unreachable
+I02,Uruz,"Wild ox, aurochs",I18,Berkano,"Birch, birch twig",unreachable,unreachable
+I02,Uruz,"Wild ox, aurochs",I19,Ehwaz,Horse,unreachable,unreachable
+I02,Uruz,"Wild ox, aurochs",I20,Mannaz,Human being,unreachable,unreachable
+I02,Uruz,"Wild ox, aurochs",I21,Laguz,"Water, sea",unreachable,unreachable
+I02,Uruz,"Wild ox, aurochs",I22,Ingwaz,"Ing, god or hero",unreachable,unreachable
+I02,Uruz,"Wild ox, aurochs",I23,Othala,"Inherited land, estate",unreachable,unreachable
+I02,Uruz,"Wild ox, aurochs",I24,Dagaz,"Day, daylight",unreachable,unreachable
+I02,Uruz,"Wild ox, aurochs",I25,Swastika,"Luck or sun, proposed",unreachable,unreachable
+I03,Thurisaz,"Giant, thorn",I04,Ansuz,"A god, divine power",unreachable,unreachable
+I03,Thurisaz,"Giant, thorn",I05,Raidho,"Riding, a journey",unreachable,unreachable
+I03,Thurisaz,"Giant, thorn",I06,Kenaz,Torch or ulcer,unreachable,unreachable
+I03,Thurisaz,"Giant, thorn",I07,Gebo,"Gift, generosity",unreachable,unreachable
+I03,Thurisaz,"Giant, thorn",I08,Wunjo,"Joy, well-being",unreachable,unreachable
+I03,Thurisaz,"Giant, thorn",I09,Hagalaz,Hail,unreachable,unreachable
+I03,Thurisaz,"Giant, thorn",I10,Nauthiz,"Need, constraint",unreachable,unreachable
+I03,Thurisaz,"Giant, thorn",I11,Isa,Ice,unreachable,unreachable
+I03,Thurisaz,"Giant, thorn",I12,Jera,"Year, good harvest",unreachable,unreachable
+I03,Thurisaz,"Giant, thorn",I13,Eihwaz,Yew tree,unreachable,unreachable
+I03,Thurisaz,"Giant, thorn",I14,Perthro,Meaning uncertain,unreachable,unreachable
+I03,Thurisaz,"Giant, thorn",I15,Algiz,Possibly elk,unreachable,unreachable
+I03,Thurisaz,"Giant, thorn",I16,Sowilo,Sun,unreachable,unreachable
+I03,Thurisaz,"Giant, thorn",I17,Tiwaz,The god Týr,unreachable,unreachable
+I03,Thurisaz,"Giant, thorn",I18,Berkano,"Birch, birch twig",unreachable,unreachable
+I03,Thurisaz,"Giant, thorn",I19,Ehwaz,Horse,unreachable,unreachable
+I03,Thurisaz,"Giant, thorn",I20,Mannaz,Human being,unreachable,unreachable
+I03,Thurisaz,"Giant, thorn",I21,Laguz,"Water, sea",unreachable,unreachable
+I03,Thurisaz,"Giant, thorn",I22,Ingwaz,"Ing, god or hero",unreachable,unreachable
+I03,Thurisaz,"Giant, thorn",I23,Othala,"Inherited land, estate",unreachable,unreachable
+I03,Thurisaz,"Giant, thorn",I24,Dagaz,"Day, daylight",1110,1110
+I03,Thurisaz,"Giant, thorn",I25,Swastika,"Luck or sun, proposed",unreachable,unreachable
+I04,Ansuz,"A god, divine power",I05,Raidho,"Riding, a journey",unreachable,unreachable
+I04,Ansuz,"A god, divine power",I06,Kenaz,Torch or ulcer,unreachable,unreachable
+I04,Ansuz,"A god, divine power",I07,Gebo,"Gift, generosity",1110,1110
+I04,Ansuz,"A god, divine power",I08,Wunjo,"Joy, well-being",unreachable,unreachable
+I04,Ansuz,"A god, divine power",I09,Hagalaz,Hail,unreachable,unreachable
+I04,Ansuz,"A god, divine power",I10,Nauthiz,"Need, constraint",1110,1110
+I04,Ansuz,"A god, divine power",I11,Isa,Ice,unreachable,unreachable
+I04,Ansuz,"A god, divine power",I12,Jera,"Year, good harvest",unreachable,unreachable
+I04,Ansuz,"A god, divine power",I13,Eihwaz,Yew tree,unreachable,unreachable
+I04,Ansuz,"A god, divine power",I14,Perthro,Meaning uncertain,unreachable,unreachable
+I04,Ansuz,"A god, divine power",I15,Algiz,Possibly elk,unreachable,unreachable
+I04,Ansuz,"A god, divine power",I16,Sowilo,Sun,unreachable,unreachable
+I04,Ansuz,"A god, divine power",I17,Tiwaz,The god Týr,unreachable,unreachable
+I04,Ansuz,"A god, divine power",I18,Berkano,"Birch, birch twig",unreachable,unreachable
+I04,Ansuz,"A god, divine power",I19,Ehwaz,Horse,unreachable,unreachable
+I04,Ansuz,"A god, divine power",I20,Mannaz,Human being,unreachable,unreachable
+I04,Ansuz,"A god, divine power",I21,Laguz,"Water, sea",unreachable,unreachable
+I04,Ansuz,"A god, divine power",I22,Ingwaz,"Ing, god or hero",unreachable,unreachable
+I04,Ansuz,"A god, divine power",I23,Othala,"Inherited land, estate",unreachable,unreachable
+I04,Ansuz,"A god, divine power",I24,Dagaz,"Day, daylight",unreachable,unreachable
+I04,Ansuz,"A god, divine power",I25,Swastika,"Luck or sun, proposed",unreachable,unreachable
+I05,Raidho,"Riding, a journey",I06,Kenaz,Torch or ulcer,unreachable,unreachable
+I05,Raidho,"Riding, a journey",I07,Gebo,"Gift, generosity",unreachable,unreachable
+I05,Raidho,"Riding, a journey",I08,Wunjo,"Joy, well-being",unreachable,unreachable
+I05,Raidho,"Riding, a journey",I09,Hagalaz,Hail,unreachable,unreachable
+I05,Raidho,"Riding, a journey",I10,Nauthiz,"Need, constraint",unreachable,unreachable
+I05,Raidho,"Riding, a journey",I11,Isa,Ice,unreachable,unreachable
+I05,Raidho,"Riding, a journey",I12,Jera,"Year, good harvest",unreachable,unreachable
+I05,Raidho,"Riding, a journey",I13,Eihwaz,Yew tree,unreachable,unreachable
+I05,Raidho,"Riding, a journey",I14,Perthro,Meaning uncertain,unreachable,unreachable
+I05,Raidho,"Riding, a journey",I15,Algiz,Possibly elk,unreachable,unreachable
+I05,Raidho,"Riding, a journey",I16,Sowilo,Sun,unreachable,unreachable
+I05,Raidho,"Riding, a journey",I17,Tiwaz,The god Týr,unreachable,unreachable
+I05,Raidho,"Riding, a journey",I18,Berkano,"Birch, birch twig",0000,0000
+I05,Raidho,"Riding, a journey",I19,Ehwaz,Horse,unreachable,unreachable
+I05,Raidho,"Riding, a journey",I20,Mannaz,Human being,unreachable,unreachable
+I05,Raidho,"Riding, a journey",I21,Laguz,"Water, sea",unreachable,unreachable
+I05,Raidho,"Riding, a journey",I22,Ingwaz,"Ing, god or hero",unreachable,unreachable
+I05,Raidho,"Riding, a journey",I23,Othala,"Inherited land, estate",unreachable,unreachable
+I05,Raidho,"Riding, a journey",I24,Dagaz,"Day, daylight",unreachable,unreachable
+I05,Raidho,"Riding, a journey",I25,Swastika,"Luck or sun, proposed",unreachable,unreachable
+I06,Kenaz,Torch or ulcer,I07,Gebo,"Gift, generosity",unreachable,unreachable
+I06,Kenaz,Torch or ulcer,I08,Wunjo,"Joy, well-being",unreachable,unreachable
+I06,Kenaz,Torch or ulcer,I09,Hagalaz,Hail,0011,0011
+I06,Kenaz,Torch or ulcer,I10,Nauthiz,"Need, constraint",unreachable,unreachable
+I06,Kenaz,Torch or ulcer,I11,Isa,Ice,unreachable,unreachable
+I06,Kenaz,Torch or ulcer,I12,Jera,"Year, good harvest",unreachable,unreachable
+I06,Kenaz,Torch or ulcer,I13,Eihwaz,Yew tree,unreachable,unreachable
+I06,Kenaz,Torch or ulcer,I14,Perthro,Meaning uncertain,unreachable,unreachable
+I06,Kenaz,Torch or ulcer,I15,Algiz,Possibly elk,0000,0000
+I06,Kenaz,Torch or ulcer,I16,Sowilo,Sun,unreachable,unreachable
+I06,Kenaz,Torch or ulcer,I17,Tiwaz,The god Týr,unreachable,unreachable
+I06,Kenaz,Torch or ulcer,I18,Berkano,"Birch, birch twig",unreachable,unreachable
+I06,Kenaz,Torch or ulcer,I19,Ehwaz,Horse,unreachable,unreachable
+I06,Kenaz,Torch or ulcer,I20,Mannaz,Human being,unreachable,unreachable
+I06,Kenaz,Torch or ulcer,I21,Laguz,"Water, sea",unreachable,unreachable
+I06,Kenaz,Torch or ulcer,I22,Ingwaz,"Ing, god or hero",unreachable,unreachable
+I06,Kenaz,Torch or ulcer,I23,Othala,"Inherited land, estate",unreachable,unreachable
+I06,Kenaz,Torch or ulcer,I24,Dagaz,"Day, daylight",unreachable,unreachable
+I06,Kenaz,Torch or ulcer,I25,Swastika,"Luck or sun, proposed",unreachable,unreachable
+I07,Gebo,"Gift, generosity",I08,Wunjo,"Joy, well-being",unreachable,unreachable
+I07,Gebo,"Gift, generosity",I09,Hagalaz,Hail,unreachable,unreachable
+I07,Gebo,"Gift, generosity",I10,Nauthiz,"Need, constraint",0000,0000
+I07,Gebo,"Gift, generosity",I11,Isa,Ice,unreachable,unreachable
+I07,Gebo,"Gift, generosity",I12,Jera,"Year, good harvest",unreachable,unreachable
+I07,Gebo,"Gift, generosity",I13,Eihwaz,Yew tree,unreachable,unreachable
+I07,Gebo,"Gift, generosity",I14,Perthro,Meaning uncertain,unreachable,unreachable
+I07,Gebo,"Gift, generosity",I15,Algiz,Possibly elk,unreachable,unreachable
+I07,Gebo,"Gift, generosity",I16,Sowilo,Sun,unreachable,unreachable
+I07,Gebo,"Gift, generosity",I17,Tiwaz,The god Týr,unreachable,unreachable
+I07,Gebo,"Gift, generosity",I18,Berkano,"Birch, birch twig",unreachable,unreachable
+I07,Gebo,"Gift, generosity",I19,Ehwaz,Horse,unreachable,unreachable
+I07,Gebo,"Gift, generosity",I20,Mannaz,Human being,unreachable,unreachable
+I07,Gebo,"Gift, generosity",I21,Laguz,"Water, sea",unreachable,unreachable
+I07,Gebo,"Gift, generosity",I22,Ingwaz,"Ing, god or hero",unreachable,unreachable
+I07,Gebo,"Gift, generosity",I23,Othala,"Inherited land, estate",unreachable,unreachable
+I07,Gebo,"Gift, generosity",I24,Dagaz,"Day, daylight",unreachable,unreachable
+I07,Gebo,"Gift, generosity",I25,Swastika,"Luck or sun, proposed",unreachable,unreachable
+I08,Wunjo,"Joy, well-being",I09,Hagalaz,Hail,unreachable,unreachable
+I08,Wunjo,"Joy, well-being",I10,Nauthiz,"Need, constraint",unreachable,unreachable
+I08,Wunjo,"Joy, well-being",I11,Isa,Ice,unreachable,unreachable
+I08,Wunjo,"Joy, well-being",I12,Jera,"Year, good harvest",unreachable,unreachable
+I08,Wunjo,"Joy, well-being",I13,Eihwaz,Yew tree,unreachable,unreachable
+I08,Wunjo,"Joy, well-being",I14,Perthro,Meaning uncertain,unreachable,unreachable
+I08,Wunjo,"Joy, well-being",I15,Algiz,Possibly elk,unreachable,unreachable
+I08,Wunjo,"Joy, well-being",I16,Sowilo,Sun,unreachable,unreachable
+I08,Wunjo,"Joy, well-being",I17,Tiwaz,The god Týr,unreachable,unreachable
+I08,Wunjo,"Joy, well-being",I18,Berkano,"Birch, birch twig",unreachable,unreachable
+I08,Wunjo,"Joy, well-being",I19,Ehwaz,Horse,unreachable,unreachable
+I08,Wunjo,"Joy, well-being",I20,Mannaz,Human being,unreachable,unreachable
+I08,Wunjo,"Joy, well-being",I21,Laguz,"Water, sea",unreachable,unreachable
+I08,Wunjo,"Joy, well-being",I22,Ingwaz,"Ing, god or hero",unreachable,unreachable
+I08,Wunjo,"Joy, well-being",I23,Othala,"Inherited land, estate",unreachable,1110
+I08,Wunjo,"Joy, well-being",I24,Dagaz,"Day, daylight",unreachable,unreachable
+I08,Wunjo,"Joy, well-being",I25,Swastika,"Luck or sun, proposed",unreachable,unreachable
+I09,Hagalaz,Hail,I10,Nauthiz,"Need, constraint",unreachable,unreachable
+I09,Hagalaz,Hail,I11,Isa,Ice,unreachable,unreachable
+I09,Hagalaz,Hail,I12,Jera,"Year, good harvest",unreachable,unreachable
+I09,Hagalaz,Hail,I13,Eihwaz,Yew tree,unreachable,unreachable
+I09,Hagalaz,Hail,I14,Perthro,Meaning uncertain,unreachable,unreachable
+I09,Hagalaz,Hail,I15,Algiz,Possibly elk,0011,0011
+I09,Hagalaz,Hail,I16,Sowilo,Sun,unreachable,unreachable
+I09,Hagalaz,Hail,I17,Tiwaz,The god Týr,unreachable,unreachable
+I09,Hagalaz,Hail,I18,Berkano,"Birch, birch twig",unreachable,unreachable
+I09,Hagalaz,Hail,I19,Ehwaz,Horse,unreachable,unreachable
+I09,Hagalaz,Hail,I20,Mannaz,Human being,unreachable,unreachable
+I09,Hagalaz,Hail,I21,Laguz,"Water, sea",unreachable,unreachable
+I09,Hagalaz,Hail,I22,Ingwaz,"Ing, god or hero",unreachable,unreachable
+I09,Hagalaz,Hail,I23,Othala,"Inherited land, estate",unreachable,unreachable
+I09,Hagalaz,Hail,I24,Dagaz,"Day, daylight",unreachable,unreachable
+I09,Hagalaz,Hail,I25,Swastika,"Luck or sun, proposed",unreachable,unreachable
+I10,Nauthiz,"Need, constraint",I11,Isa,Ice,unreachable,unreachable
+I10,Nauthiz,"Need, constraint",I12,Jera,"Year, good harvest",unreachable,unreachable
+I10,Nauthiz,"Need, constraint",I13,Eihwaz,Yew tree,unreachable,unreachable
+I10,Nauthiz,"Need, constraint",I14,Perthro,Meaning uncertain,unreachable,unreachable
+I10,Nauthiz,"Need, constraint",I15,Algiz,Possibly elk,unreachable,unreachable
+I10,Nauthiz,"Need, constraint",I16,Sowilo,Sun,unreachable,unreachable
+I10,Nauthiz,"Need, constraint",I17,Tiwaz,The god Týr,unreachable,unreachable
+I10,Nauthiz,"Need, constraint",I18,Berkano,"Birch, birch twig",unreachable,unreachable
+I10,Nauthiz,"Need, constraint",I19,Ehwaz,Horse,unreachable,unreachable
+I10,Nauthiz,"Need, constraint",I20,Mannaz,Human being,unreachable,unreachable
+I10,Nauthiz,"Need, constraint",I21,Laguz,"Water, sea",unreachable,unreachable
+I10,Nauthiz,"Need, constraint",I22,Ingwaz,"Ing, god or hero",unreachable,unreachable
+I10,Nauthiz,"Need, constraint",I23,Othala,"Inherited land, estate",unreachable,unreachable
+I10,Nauthiz,"Need, constraint",I24,Dagaz,"Day, daylight",unreachable,unreachable
+I10,Nauthiz,"Need, constraint",I25,Swastika,"Luck or sun, proposed",unreachable,unreachable
+I11,Isa,Ice,I12,Jera,"Year, good harvest",unreachable,unreachable
+I11,Isa,Ice,I13,Eihwaz,Yew tree,unreachable,unreachable
+I11,Isa,Ice,I14,Perthro,Meaning uncertain,unreachable,unreachable
+I11,Isa,Ice,I15,Algiz,Possibly elk,unreachable,unreachable
+I11,Isa,Ice,I16,Sowilo,Sun,unreachable,unreachable
+I11,Isa,Ice,I17,Tiwaz,The god Týr,unreachable,unreachable
+I11,Isa,Ice,I18,Berkano,"Birch, birch twig",unreachable,unreachable
+I11,Isa,Ice,I19,Ehwaz,Horse,unreachable,unreachable
+I11,Isa,Ice,I20,Mannaz,Human being,unreachable,unreachable
+I11,Isa,Ice,I21,Laguz,"Water, sea",unreachable,unreachable
+I11,Isa,Ice,I22,Ingwaz,"Ing, god or hero",unreachable,unreachable
+I11,Isa,Ice,I23,Othala,"Inherited land, estate",unreachable,unreachable
+I11,Isa,Ice,I24,Dagaz,"Day, daylight",unreachable,unreachable
+I11,Isa,Ice,I25,Swastika,"Luck or sun, proposed",unreachable,unreachable
+I12,Jera,"Year, good harvest",I13,Eihwaz,Yew tree,unreachable,unreachable
+I12,Jera,"Year, good harvest",I14,Perthro,Meaning uncertain,unreachable,unreachable
+I12,Jera,"Year, good harvest",I15,Algiz,Possibly elk,unreachable,unreachable
+I12,Jera,"Year, good harvest",I16,Sowilo,Sun,0000,0000
+I12,Jera,"Year, good harvest",I17,Tiwaz,The god Týr,unreachable,unreachable
+I12,Jera,"Year, good harvest",I18,Berkano,"Birch, birch twig",unreachable,unreachable
+I12,Jera,"Year, good harvest",I19,Ehwaz,Horse,unreachable,unreachable
+I12,Jera,"Year, good harvest",I20,Mannaz,Human being,unreachable,unreachable
+I12,Jera,"Year, good harvest",I21,Laguz,"Water, sea",unreachable,unreachable
+I12,Jera,"Year, good harvest",I22,Ingwaz,"Ing, god or hero",unreachable,unreachable
+I12,Jera,"Year, good harvest",I23,Othala,"Inherited land, estate",unreachable,unreachable
+I12,Jera,"Year, good harvest",I24,Dagaz,"Day, daylight",unreachable,unreachable
+I12,Jera,"Year, good harvest",I25,Swastika,"Luck or sun, proposed",unreachable,unreachable
+I13,Eihwaz,Yew tree,I14,Perthro,Meaning uncertain,unreachable,unreachable
+I13,Eihwaz,Yew tree,I15,Algiz,Possibly elk,unreachable,unreachable
+I13,Eihwaz,Yew tree,I16,Sowilo,Sun,unreachable,unreachable
+I13,Eihwaz,Yew tree,I17,Tiwaz,The god Týr,0010,0010
+I13,Eihwaz,Yew tree,I18,Berkano,"Birch, birch twig",unreachable,unreachable
+I13,Eihwaz,Yew tree,I19,Ehwaz,Horse,unreachable,unreachable
+I13,Eihwaz,Yew tree,I20,Mannaz,Human being,unreachable,unreachable
+I13,Eihwaz,Yew tree,I21,Laguz,"Water, sea",unreachable,unreachable
+I13,Eihwaz,Yew tree,I22,Ingwaz,"Ing, god or hero",unreachable,unreachable
+I13,Eihwaz,Yew tree,I23,Othala,"Inherited land, estate",1101,unreachable
+I13,Eihwaz,Yew tree,I24,Dagaz,"Day, daylight",unreachable,unreachable
+I13,Eihwaz,Yew tree,I25,Swastika,"Luck or sun, proposed",1101,1101
+I14,Perthro,Meaning uncertain,I15,Algiz,Possibly elk,unreachable,unreachable
+I14,Perthro,Meaning uncertain,I16,Sowilo,Sun,unreachable,unreachable
+I14,Perthro,Meaning uncertain,I17,Tiwaz,The god Týr,unreachable,unreachable
+I14,Perthro,Meaning uncertain,I18,Berkano,"Birch, birch twig",unreachable,unreachable
+I14,Perthro,Meaning uncertain,I19,Ehwaz,Horse,0000,0000
+I14,Perthro,Meaning uncertain,I20,Mannaz,Human being,unreachable,unreachable
+I14,Perthro,Meaning uncertain,I21,Laguz,"Water, sea",unreachable,unreachable
+I14,Perthro,Meaning uncertain,I22,Ingwaz,"Ing, god or hero",unreachable,unreachable
+I14,Perthro,Meaning uncertain,I23,Othala,"Inherited land, estate",unreachable,unreachable
+I14,Perthro,Meaning uncertain,I24,Dagaz,"Day, daylight",unreachable,unreachable
+I14,Perthro,Meaning uncertain,I25,Swastika,"Luck or sun, proposed",unreachable,unreachable
+I15,Algiz,Possibly elk,I16,Sowilo,Sun,unreachable,unreachable
+I15,Algiz,Possibly elk,I17,Tiwaz,The god Týr,unreachable,unreachable
+I15,Algiz,Possibly elk,I18,Berkano,"Birch, birch twig",unreachable,unreachable
+I15,Algiz,Possibly elk,I19,Ehwaz,Horse,unreachable,unreachable
+I15,Algiz,Possibly elk,I20,Mannaz,Human being,unreachable,unreachable
+I15,Algiz,Possibly elk,I21,Laguz,"Water, sea",unreachable,unreachable
+I15,Algiz,Possibly elk,I22,Ingwaz,"Ing, god or hero",unreachable,unreachable
+I15,Algiz,Possibly elk,I23,Othala,"Inherited land, estate",unreachable,unreachable
+I15,Algiz,Possibly elk,I24,Dagaz,"Day, daylight",unreachable,unreachable
+I15,Algiz,Possibly elk,I25,Swastika,"Luck or sun, proposed",unreachable,unreachable
+I16,Sowilo,Sun,I17,Tiwaz,The god Týr,unreachable,unreachable
+I16,Sowilo,Sun,I18,Berkano,"Birch, birch twig",unreachable,unreachable
+I16,Sowilo,Sun,I19,Ehwaz,Horse,unreachable,unreachable
+I16,Sowilo,Sun,I20,Mannaz,Human being,unreachable,unreachable
+I16,Sowilo,Sun,I21,Laguz,"Water, sea",unreachable,unreachable
+I16,Sowilo,Sun,I22,Ingwaz,"Ing, god or hero",unreachable,unreachable
+I16,Sowilo,Sun,I23,Othala,"Inherited land, estate",unreachable,unreachable
+I16,Sowilo,Sun,I24,Dagaz,"Day, daylight",unreachable,unreachable
+I16,Sowilo,Sun,I25,Swastika,"Luck or sun, proposed",unreachable,unreachable
+I17,Tiwaz,The god Týr,I18,Berkano,"Birch, birch twig",unreachable,unreachable
+I17,Tiwaz,The god Týr,I19,Ehwaz,Horse,unreachable,unreachable
+I17,Tiwaz,The god Týr,I20,Mannaz,Human being,unreachable,unreachable
+I17,Tiwaz,The god Týr,I21,Laguz,"Water, sea",unreachable,unreachable
+I17,Tiwaz,The god Týr,I22,Ingwaz,"Ing, god or hero",unreachable,unreachable
+I17,Tiwaz,The god Týr,I23,Othala,"Inherited land, estate",1111,unreachable
+I17,Tiwaz,The god Týr,I24,Dagaz,"Day, daylight",unreachable,unreachable
+I17,Tiwaz,The god Týr,I25,Swastika,"Luck or sun, proposed",1111,1111
+I18,Berkano,"Birch, birch twig",I19,Ehwaz,Horse,unreachable,unreachable
+I18,Berkano,"Birch, birch twig",I20,Mannaz,Human being,unreachable,unreachable
+I18,Berkano,"Birch, birch twig",I21,Laguz,"Water, sea",unreachable,unreachable
+I18,Berkano,"Birch, birch twig",I22,Ingwaz,"Ing, god or hero",unreachable,unreachable
+I18,Berkano,"Birch, birch twig",I23,Othala,"Inherited land, estate",unreachable,unreachable
+I18,Berkano,"Birch, birch twig",I24,Dagaz,"Day, daylight",unreachable,unreachable
+I18,Berkano,"Birch, birch twig",I25,Swastika,"Luck or sun, proposed",unreachable,unreachable
+I19,Ehwaz,Horse,I20,Mannaz,Human being,unreachable,unreachable
+I19,Ehwaz,Horse,I21,Laguz,"Water, sea",unreachable,unreachable
+I19,Ehwaz,Horse,I22,Ingwaz,"Ing, god or hero",unreachable,unreachable
+I19,Ehwaz,Horse,I23,Othala,"Inherited land, estate",unreachable,unreachable
+I19,Ehwaz,Horse,I24,Dagaz,"Day, daylight",unreachable,unreachable
+I19,Ehwaz,Horse,I25,Swastika,"Luck or sun, proposed",unreachable,unreachable
+I20,Mannaz,Human being,I21,Laguz,"Water, sea",unreachable,unreachable
+I20,Mannaz,Human being,I22,Ingwaz,"Ing, god or hero",unreachable,unreachable
+I20,Mannaz,Human being,I23,Othala,"Inherited land, estate",unreachable,unreachable
+I20,Mannaz,Human being,I24,Dagaz,"Day, daylight",unreachable,unreachable
+I20,Mannaz,Human being,I25,Swastika,"Luck or sun, proposed",unreachable,unreachable
+I21,Laguz,"Water, sea",I22,Ingwaz,"Ing, god or hero",unreachable,unreachable
+I21,Laguz,"Water, sea",I23,Othala,"Inherited land, estate",unreachable,unreachable
+I21,Laguz,"Water, sea",I24,Dagaz,"Day, daylight",unreachable,unreachable
+I21,Laguz,"Water, sea",I25,Swastika,"Luck or sun, proposed",unreachable,unreachable
+I22,Ingwaz,"Ing, god or hero",I23,Othala,"Inherited land, estate",unreachable,unreachable
+I22,Ingwaz,"Ing, god or hero",I24,Dagaz,"Day, daylight",unreachable,unreachable
+I22,Ingwaz,"Ing, god or hero",I25,Swastika,"Luck or sun, proposed",unreachable,unreachable
+I23,Othala,"Inherited land, estate",I24,Dagaz,"Day, daylight",unreachable,unreachable
+I23,Othala,"Inherited land, estate",I25,Swastika,"Luck or sun, proposed",0000,unreachable
+I24,Dagaz,"Day, daylight",I25,Swastika,"Luck or sun, proposed",unreachable,unreachable

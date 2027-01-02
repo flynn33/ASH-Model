@@ -20,6 +20,8 @@ The earlier repository overstated self-duality in nine dimensions, error correct
 
 [Research plan](docs/ash-runic-geometry/README.md) · [Mathematics](docs/ash-runic-geometry/MATHEMATICS.md) · [Roadmap](docs/ash-runic-geometry/ROADMAP.md)
 
+[Geometric execution and memory trials](docs/ash-runic-geometry/studies/ARG-27-31/README.md) replayed all 800 ASH register translations in C++ and tested native ASH-Net and AME components. The [300-pair table](docs/ash-runic-geometry/studies/ARG-27-31/projection/projection-pairs.csv) distinguishes reachable states from shared encodings. A vertex plus four bits identifies an admissible state. A separate ID identifies the source record.
+
 [Four ASH application tests](docs/ash-runic-geometry/studies/ARG-26/README.md) produced a [visual chart of all 16 operations](docs/ash-runic-geometry/studies/ARG-26/operators.svg). Ordered contacts recovered every expected record in a controlled search. Geometric ranking tied the strongest fixed image operator. The reference model remains unchanged.
 
 The [five corrected-geometry studies](docs/ash-runic-geometry/studies/findings.md) recovered every relative direction in 17 complete graph assignments. Seven of eight positions admitted multiple shapes. The tested ASH filter abstained throughout a separate masked prediction challenge.

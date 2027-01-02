@@ -1,0 +1,49 @@
+arm,id,source,vertex,context,packed,occupants
+direct,case00,synthetic/00,0,13,01010000ff,case00
+direct,case01,synthetic/01,29,13,01010e80ff,case01
+direct,case02,synthetic/02,101,13,01013280ff,case02
+direct,case03,synthetic/03,120,13,01013c00ff,case03
+direct,case04,synthetic/04,169,13,01015480ff,case04
+direct,case05,synthetic/05,180,13,01015a00ff,case05
+direct,case06,synthetic/06,204,13,01016600ff,case06
+direct,case07,synthetic/07,209,13,01016880ff,case07
+direct,case08,synthetic/08,3,13,01010180ff,case08
+direct,case09,synthetic/09,30,13,01010f00ff,case09
+direct,case10,synthetic/10,102,13,01013300ff,case10
+direct,case11,synthetic/11,123,13,01013d80ff,case11
+direct,case12,synthetic/12,170,13,01015500ff,case12
+direct,case13,synthetic/13,183,13,01015b80ff,case13
+direct,case14,synthetic/14,207,13,01016780ff,case14
+direct,case15,synthetic/15,210,13,01016900ff,case15
+staff,case00,synthetic/00,0,13,01010000ff,case00
+staff,case01,synthetic/01,29,13,01010e80ff,case01
+staff,case02,synthetic/02,101,13,01013280ff,case02
+staff,case03,synthetic/03,120,13,01013c00ff,case03
+staff,case04,synthetic/04,169,13,01015480ff,case04
+staff,case05,synthetic/05,180,13,01015a00ff,case05
+staff,case06,synthetic/06,204,13,01016600ff,case06
+staff,case07,synthetic/07,209,13,01016880ff,case07
+staff,case08,synthetic/08,3,13,01010180ff,case08
+staff,case09,synthetic/09,30,13,01010f00ff,case09
+staff,case10,synthetic/10,102,13,01013300ff,case10
+staff,case11,synthetic/11,123,13,01013d80ff,case11
+staff,case12,synthetic/12,170,13,01015500ff,case12
+staff,case13,synthetic/13,183,13,01015b80ff,case13
+staff,case14,synthetic/14,207,13,01016780ff,case14
+staff,case15,synthetic/15,210,13,01016900ff,case15
+orbit,case00,synthetic/00,0,13,01010000ff,case00 case01 case02 case03 case04 case05 case06 case07
+orbit,case01,synthetic/01,0,13,01010000ff,case00 case01 case02 case03 case04 case05 case06 case07
+orbit,case02,synthetic/02,0,13,01010000ff,case00 case01 case02 case03 case04 case05 case06 case07
+orbit,case03,synthetic/03,0,13,01010000ff,case00 case01 case02 case03 case04 case05 case06 case07
+orbit,case04,synthetic/04,0,13,01010000ff,case00 case01 case02 case03 case04 case05 case06 case07
+orbit,case05,synthetic/05,0,13,01010000ff,case00 case01 case02 case03 case04 case05 case06 case07
+orbit,case06,synthetic/06,0,13,01010000ff,case00 case01 case02 case03 case04 case05 case06 case07
+orbit,case07,synthetic/07,0,13,01010000ff,case00 case01 case02 case03 case04 case05 case06 case07
+orbit,case08,synthetic/08,3,13,01010180ff,case08 case09 case10 case11 case12 case13 case14 case15
+orbit,case09,synthetic/09,3,13,01010180ff,case08 case09 case10 case11 case12 case13 case14 case15
+orbit,case10,synthetic/10,3,13,01010180ff,case08 case09 case10 case11 case12 case13 case14 case15
+orbit,case11,synthetic/11,3,13,01010180ff,case08 case09 case10 case11 case12 case13 case14 case15
+orbit,case12,synthetic/12,3,13,01010180ff,case08 case09 case10 case11 case12 case13 case14 case15
+orbit,case13,synthetic/13,3,13,01010180ff,case08 case09 case10 case11 case12 case13 case14 case15
+orbit,case14,synthetic/14,3,13,01010180ff,case08 case09 case10 case11 case12 case13 case14 case15
+orbit,case15,synthetic/15,3,13,01010180ff,case08 case09 case10 case11 case12 case13 case14 case15

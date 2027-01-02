@@ -1,0 +1,90 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1080 546" width="1080" height="546" role="img"><title>From Fehu and Hagalaz through two geometric instructions to the state shared by Kenaz and Algiz</title>
+<rect width="1080" height="546" rx="16" fill="#f5f8f6"/>
+<text x="36" y="40" font-family="DejaVu Sans, sans-serif" font-size="17" font-weight="700" text-anchor="start" fill="#006960">ARG–27  /  EXECUTION   ·   ADINKRA VERTEX 10</text>
+<text x="35" y="84" font-family="DejaVu Sans, sans-serif" font-size="30" font-weight="700" text-anchor="start" fill="#172e43">Two instructions change the state within one orbit</text>
+<rect x="35" y="113" width="302" height="356" rx="13" fill="white" stroke="#d3dedb"/>
+<text x="186" y="150" font-family="DejaVu Sans, sans-serif" font-size="20" font-weight="700" text-anchor="middle" fill="#172e43">S036  ·  shared</text>
+<path d="M96.8393 176.5 L96.8393 255.5" fill="none" stroke="#172e43" stroke-width="5" stroke-linecap="round"/>
+<path d="M96.8393 199.071 L119.411 176.5" fill="none" stroke="#172e43" stroke-width="5" stroke-linecap="round"/>
+<path d="M96.8393 220.232 L139.161 177.911" fill="none" stroke="#172e43" stroke-width="5" stroke-linecap="round"/>
+<text x="118" y="285" font-family="DejaVu Sans, sans-serif" font-size="17" font-weight="400" text-anchor="middle" fill="#496176">Fehu</text>
+<path d="M235.661 176.5 L235.661 255.5" fill="none" stroke="#172e43" stroke-width="5" stroke-linecap="round"/>
+<path d="M272.339 176.5 L272.339 255.5" fill="none" stroke="#172e43" stroke-width="5" stroke-linecap="round"/>
+<path d="M235.661 196.955 L272.339 233.634" fill="none" stroke="#172e43" stroke-width="5" stroke-linecap="round"/>
+<text x="254" y="285" font-family="DejaVu Sans, sans-serif" font-size="17" font-weight="400" text-anchor="middle" fill="#496176">Hagalaz</text>
+<path d="M65 305 L307 305" fill="none" stroke="#d3dedb" stroke-width="2" stroke-linecap="round"/>
+<path d="M70.5 353 L301.5 353" fill="none" stroke="#172e43" stroke-width="3.5" stroke-linecap="round"/>
+<path d="M91.5 332 L91.5 353" fill="none" stroke="#006960" stroke-width="4" stroke-linecap="round"/>
+<path d="M112.5 332 L112.5 353" fill="none" stroke="#006960" stroke-width="4" stroke-linecap="round"/>
+<path d="M133.5 332 L133.5 353" fill="none" stroke="#006960" stroke-width="4" stroke-linecap="round"/>
+<path d="M154.5 332 L154.5 374" fill="none" stroke="#b84b17" stroke-width="4" stroke-linecap="round"/>
+<path d="M175.5 332 L175.5 353" fill="none" stroke="#006960" stroke-width="4" stroke-linecap="round"/>
+<path d="M196.5 332 L196.5 353" fill="none" stroke="#006960" stroke-width="4" stroke-linecap="round"/>
+<path d="M217.5 332 L217.5 374" fill="none" stroke="#b84b17" stroke-width="4" stroke-linecap="round"/>
+<path d="M238.5 332 L238.5 353" fill="none" stroke="#006960" stroke-width="4" stroke-linecap="round"/>
+<path d="M259.5 332 L259.5 353" fill="none" stroke="#006960" stroke-width="4" stroke-linecap="round"/>
+<text x="186" y="411" font-family="DejaVu Sans Mono, monospace" font-size="23" font-weight="700" text-anchor="middle" fill="#172e43">000100100</text>
+<text x="186" y="444" font-family="DejaVu Sans, sans-serif" font-size="18" font-weight="700" text-anchor="middle" fill="#006960">Residual  0000</text>
+<rect x="389" y="113" width="302" height="356" rx="13" fill="white" stroke="#d3dedb"/>
+<text x="540" y="150" font-family="DejaVu Sans, sans-serif" font-size="20" font-weight="700" text-anchor="middle" fill="#172e43">S277  ·  unnamed</text>
+<path d="M464.1 255.5 L464.1 176.5" fill="none" stroke="#172e43" stroke-width="5" stroke-linecap="round"/>
+<path d="M464.1 255.5 L448.3 239.7" fill="none" stroke="#172e43" stroke-width="5" stroke-linecap="round"/>
+<path d="M464.1 176.5 L479.9 192.3" fill="none" stroke="#172e43" stroke-width="5" stroke-linecap="round"/>
+<path d="M464.1 255.5 L495.7 239.7" fill="none" stroke="#172e43" stroke-width="5" stroke-linecap="round"/>
+<text x="472" y="285" font-family="DejaVu Sans, sans-serif" font-size="17" font-weight="400" text-anchor="middle" fill="#496176">Example A</text>
+<path d="M608 255.5 L608 176.5" fill="none" stroke="#172e43" stroke-width="5" stroke-linecap="round"/>
+<path d="M608 176.5 L585.429 199.071" fill="none" stroke="#172e43" stroke-width="5" stroke-linecap="round"/>
+<path d="M585.429 199.071 L585.429 176.5" fill="none" stroke="#172e43" stroke-width="5" stroke-linecap="round"/>
+<path d="M608 176.5 L630.571 187.786" fill="none" stroke="#172e43" stroke-width="5" stroke-linecap="round"/>
+<text x="608" y="285" font-family="DejaVu Sans, sans-serif" font-size="17" font-weight="400" text-anchor="middle" fill="#496176">Example B</text>
+<path d="M419 305 L661 305" fill="none" stroke="#d3dedb" stroke-width="2" stroke-linecap="round"/>
+<path d="M424.5 353 L655.5 353" fill="none" stroke="#172e43" stroke-width="3.5" stroke-linecap="round"/>
+<path d="M445.5 332 L445.5 374" fill="none" stroke="#b84b17" stroke-width="4" stroke-linecap="round"/>
+<path d="M466.5 332 L466.5 353" fill="none" stroke="#006960" stroke-width="4" stroke-linecap="round"/>
+<path d="M487.5 332 L487.5 353" fill="none" stroke="#006960" stroke-width="4" stroke-linecap="round"/>
+<path d="M508.5 332 L508.5 353" fill="none" stroke="#006960" stroke-width="4" stroke-linecap="round"/>
+<path d="M529.5 332 L529.5 374" fill="none" stroke="#b84b17" stroke-width="4" stroke-linecap="round"/>
+<path d="M550.5 332 L550.5 353" fill="none" stroke="#006960" stroke-width="4" stroke-linecap="round"/>
+<path d="M571.5 332 L571.5 374" fill="none" stroke="#b84b17" stroke-width="4" stroke-linecap="round"/>
+<path d="M592.5 332 L592.5 353" fill="none" stroke="#006960" stroke-width="4" stroke-linecap="round"/>
+<path d="M613.5 332 L613.5 374" fill="none" stroke="#b84b17" stroke-width="4" stroke-linecap="round"/>
+<text x="540" y="411" font-family="DejaVu Sans Mono, monospace" font-size="23" font-weight="700" text-anchor="middle" fill="#172e43">100010101</text>
+<text x="540" y="444" font-family="DejaVu Sans, sans-serif" font-size="18" font-weight="700" text-anchor="middle" fill="#006960">Residual  0001</text>
+<rect x="743" y="113" width="302" height="356" rx="13" fill="white" stroke="#d3dedb"/>
+<text x="894" y="150" font-family="DejaVu Sans, sans-serif" font-size="20" font-weight="700" text-anchor="middle" fill="#172e43">S065  ·  shared</text>
+<path d="M846.006 176.5 L805.994 216.513" fill="none" stroke="#172e43" stroke-width="5" stroke-linecap="round"/>
+<path d="M805.994 216.513 L844.981 255.5" fill="none" stroke="#172e43" stroke-width="5" stroke-linecap="round"/>
+<text x="826" y="285" font-family="DejaVu Sans, sans-serif" font-size="17" font-weight="400" text-anchor="middle" fill="#496176">Kenaz</text>
+<path d="M962 176.5 L962 255.5" fill="none" stroke="#172e43" stroke-width="5" stroke-linecap="round"/>
+<path d="M934.243 176.5 L962 204.257" fill="none" stroke="#172e43" stroke-width="5" stroke-linecap="round"/>
+<path d="M962 204.257 L989.757 176.5" fill="none" stroke="#172e43" stroke-width="5" stroke-linecap="round"/>
+<text x="962" y="285" font-family="DejaVu Sans, sans-serif" font-size="17" font-weight="400" text-anchor="middle" fill="#496176">Algiz</text>
+<path d="M773 305 L1015 305" fill="none" stroke="#d3dedb" stroke-width="2" stroke-linecap="round"/>
+<path d="M778.5 353 L1009.5 353" fill="none" stroke="#172e43" stroke-width="3.5" stroke-linecap="round"/>
+<path d="M799.5 332 L799.5 353" fill="none" stroke="#006960" stroke-width="4" stroke-linecap="round"/>
+<path d="M820.5 332 L820.5 353" fill="none" stroke="#006960" stroke-width="4" stroke-linecap="round"/>
+<path d="M841.5 332 L841.5 374" fill="none" stroke="#b84b17" stroke-width="4" stroke-linecap="round"/>
+<path d="M862.5 332 L862.5 353" fill="none" stroke="#006960" stroke-width="4" stroke-linecap="round"/>
+<path d="M883.5 332 L883.5 353" fill="none" stroke="#006960" stroke-width="4" stroke-linecap="round"/>
+<path d="M904.5 332 L904.5 353" fill="none" stroke="#006960" stroke-width="4" stroke-linecap="round"/>
+<path d="M925.5 332 L925.5 353" fill="none" stroke="#006960" stroke-width="4" stroke-linecap="round"/>
+<path d="M946.5 332 L946.5 353" fill="none" stroke="#006960" stroke-width="4" stroke-linecap="round"/>
+<path d="M967.5 332 L967.5 374" fill="none" stroke="#b84b17" stroke-width="4" stroke-linecap="round"/>
+<text x="894" y="411" font-family="DejaVu Sans Mono, monospace" font-size="23" font-weight="700" text-anchor="middle" fill="#172e43">001000001</text>
+<text x="894" y="444" font-family="DejaVu Sans, sans-serif" font-size="18" font-weight="700" text-anchor="middle" fill="#006960">Residual  0011</text>
+<text x="363" y="180" font-family="DejaVu Sans Mono, monospace" font-size="16" font-weight="700" text-anchor="middle" fill="#006960">0001</text>
+<path d="M346 215 L378 215" fill="none" stroke="#006960" stroke-width="3" stroke-linecap="round"/>
+<path d="M370 207 L378 215" fill="none" stroke="#006960" stroke-width="3" stroke-linecap="round"/>
+<path d="M370 223 L378 215" fill="none" stroke="#006960" stroke-width="3" stroke-linecap="round"/>
+<text x="717" y="180" font-family="DejaVu Sans Mono, monospace" font-size="16" font-weight="700" text-anchor="middle" fill="#006960">0010</text>
+<path d="M700 215 L732 215" fill="none" stroke="#006960" stroke-width="3" stroke-linecap="round"/>
+<path d="M724 207 L732 215" fill="none" stroke="#006960" stroke-width="3" stroke-linecap="round"/>
+<path d="M724 223 L732 215" fill="none" stroke="#006960" stroke-width="3" stroke-linecap="round"/>
+<path d="M40 510 L66 510" fill="none" stroke="#172e43" stroke-width="3" stroke-linecap="round"/>
+<path d="M53 497 L53 510" fill="none" stroke="#006960" stroke-width="4" stroke-linecap="round"/>
+<text x="82" y="516" font-family="DejaVu Sans, sans-serif" font-size="18" font-weight="600" text-anchor="start" fill="#006960">0   Ends on the line</text>
+<path d="M312 510 L338 510" fill="none" stroke="#172e43" stroke-width="3" stroke-linecap="round"/>
+<path d="M325 497 L325 523" fill="none" stroke="#b84b17" stroke-width="4" stroke-linecap="round"/>
+<text x="354" y="516" font-family="DejaVu Sans, sans-serif" font-size="18" font-weight="600" text-anchor="start" fill="#b84b17">1   Crosses the line</text>
+<text x="1044" y="516" font-family="DejaVu Sans, sans-serif" font-size="18" font-weight="400" text-anchor="end" fill="#496176">Read from the shorter margin.</text>
+</svg>

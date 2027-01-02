@@ -1,0 +1,86 @@
+{
+  "arms": {
+    "joined": {
+      "direct": {
+        "empty_expected": 23,
+        "exact": 118,
+        "extra_ids": 0,
+        "first_changed": 95,
+        "ids": 190,
+        "queries": 118,
+        "ties": 95,
+        "true_ids": 190,
+        "unsupported_nonempty": 0,
+        "verified_exact": 118
+      },
+      "orbit": {
+        "empty_expected": 23,
+        "exact": 23,
+        "extra_ids": 592,
+        "first_changed": 113,
+        "ids": 782,
+        "queries": 118,
+        "ties": 113,
+        "true_ids": 190,
+        "unsupported_nonempty": 18,
+        "verified_exact": 118
+      },
+      "staff": {
+        "empty_expected": 23,
+        "exact": 118,
+        "extra_ids": 0,
+        "first_changed": 95,
+        "ids": 190,
+        "queries": 118,
+        "ties": 95,
+        "true_ids": 190,
+        "unsupported_nonempty": 0,
+        "verified_exact": 118
+      }
+    },
+    "through": {
+      "direct": {
+        "empty_expected": 23,
+        "exact": 118,
+        "extra_ids": 0,
+        "first_changed": 95,
+        "ids": 190,
+        "queries": 118,
+        "ties": 95,
+        "true_ids": 190,
+        "unsupported_nonempty": 0,
+        "verified_exact": 118
+      },
+      "orbit": {
+        "empty_expected": 23,
+        "exact": 23,
+        "extra_ids": 592,
+        "first_changed": 113,
+        "ids": 782,
+        "queries": 118,
+        "ties": 113,
+        "true_ids": 190,
+        "unsupported_nonempty": 18,
+        "verified_exact": 118
+      },
+      "staff": {
+        "empty_expected": 23,
+        "exact": 118,
+        "extra_ids": 0,
+        "first_changed": 95,
+        "ids": 190,
+        "queries": 118,
+        "ties": 95,
+        "true_ids": 190,
+        "unsupported_nonempty": 0,
+        "verified_exact": 118
+      }
+    }
+  },
+  "pins": {
+    "Native/Apple/Sources/AMECore/RecognitionEngine.swift": "7816a276b80faf12624ff279aeac737f54457b960ef7155ee82154f0bf3fcec3",
+    "plugins/*/2.4.6/plugin/source/Windows/AMEPattern/Recognition.cpp": "13bdeee28b62b0d2186e975fb986211d5abc4d669702149f23accb7306aa9a7c",
+    "plugins/*/2.4.6/plugin/source/Windows/AMEPattern/Recognition.hpp": "6a39ccb6cd99bf613fa3b7530117518824bcd8d25f9052e3ec002f78ac016540"
+  },
+  "revision": "0deebd82061947b55558c1fc186eedd633a9dd16"
+}

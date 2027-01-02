@@ -1,0 +1,69 @@
+{
+  "arms": {
+    "direct": {
+      "absent_id_empty": 16,
+      "distinct_cues": 16,
+      "occupants_per_address": 1,
+      "records": 16,
+      "reopened_by_id": 16,
+      "returned_ids": {
+        "distinct": 16,
+        "empty": 0,
+        "reopened": 16,
+        "reopenedAfterWithdrawal": 0,
+        "repeated": 0,
+        "single": 0,
+        "withdrawn": 0
+      },
+      "unsupported_empty": 7,
+      "wrong_context_empty": 16
+    },
+    "orbit": {
+      "absent_id_empty": 16,
+      "distinct_cues": 2,
+      "occupants_per_address": 8,
+      "records": 16,
+      "reopened_by_id": 16,
+      "returned_ids": {
+        "distinct": 0,
+        "empty": 0,
+        "reopened": 0,
+        "reopenedAfterWithdrawal": 0,
+        "repeated": 0,
+        "single": 0,
+        "withdrawn": 0
+      },
+      "unsupported_empty": 7,
+      "wrong_context_empty": 16
+    },
+    "staff": {
+      "absent_id_empty": 16,
+      "distinct_cues": 16,
+      "occupants_per_address": 1,
+      "records": 16,
+      "reopened_by_id": 16,
+      "returned_ids": {
+        "distinct": 16,
+        "empty": 0,
+        "reopened": 16,
+        "reopenedAfterWithdrawal": 0,
+        "repeated": 0,
+        "single": 0,
+        "withdrawn": 0
+      },
+      "unsupported_empty": 7,
+      "wrong_context_empty": 16
+    }
+  },
+  "processes": 9,
+  "revision": "eef17dc023732c8897193345d1c3e89f56a3a21f",
+  "transport": "native Swift",
+  "upstream_sha256": {
+    "AssociativeNetwork.swift": "de70e6f75a888ccc87ca046f4e516764f42f92763a22e2bb6bee8c1c08af700a",
+    "Geometry.swift": "0d399127ec26360edc12a30189f492d9d99433b303f2052acf9afa1a012098d6",
+    "MemoryRecord.swift": "7083bd421e05af1ced8eeae61cd242e20de8fce2bb9598c1b35460f674995f88",
+    "PrototypeBrain.swift": "dd3665844fb8b2eb82d3a4cf79d428a85af10363b9a898b7b8c775da6c2d73bf",
+    "VaultStore.swift": "ae29c6d3ca29dc5dfcad2c5b2b51038c25855ed42f33d4732e15529db13837f6"
+  },
+  "vaults": 3
+}

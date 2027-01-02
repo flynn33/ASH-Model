@@ -1,0 +1,260 @@
+arm,process,stage,cue,qualified,origins,ids,sources
+direct,seed,empty,signal0,0,,,
+direct,seed,empty,signal101,0,,,
+direct,seed,empty,signal102,0,,,
+direct,seed,empty,signal120,0,,,
+direct,seed,empty,signal123,0,,,
+direct,seed,empty,signal169,0,,,
+direct,seed,empty,signal170,0,,,
+direct,seed,empty,signal180,0,,,
+direct,seed,empty,signal183,0,,,
+direct,seed,empty,signal204,0,,,
+direct,seed,empty,signal207,0,,,
+direct,seed,empty,signal209,0,,,
+direct,seed,empty,signal210,0,,,
+direct,seed,empty,signal29,0,,,
+direct,seed,empty,signal3,0,,,
+direct,seed,empty,signal30,0,,,
+direct,seed,empty,unseen999,0,,,
+direct,seed,single,signal0,0,trialA,,
+direct,seed,single,signal101,0,trialA,,
+direct,seed,single,signal102,0,trialA,,
+direct,seed,single,signal120,0,trialA,,
+direct,seed,single,signal123,0,trialA,,
+direct,seed,single,signal169,0,trialA,,
+direct,seed,single,signal170,0,trialA,,
+direct,seed,single,signal180,0,trialA,,
+direct,seed,single,signal183,0,trialA,,
+direct,seed,single,signal204,0,trialA,,
+direct,seed,single,signal207,0,trialA,,
+direct,seed,single,signal209,0,trialA,,
+direct,seed,single,signal210,0,trialA,,
+direct,seed,single,signal29,0,trialA,,
+direct,seed,single,signal3,0,trialA,,
+direct,seed,single,signal30,0,trialA,,
+direct,seed,single,unseen999,0,,,
+direct,seed,repeated,signal0,0,trialA,,
+direct,seed,repeated,signal101,0,trialA,,
+direct,seed,repeated,signal102,0,trialA,,
+direct,seed,repeated,signal120,0,trialA,,
+direct,seed,repeated,signal123,0,trialA,,
+direct,seed,repeated,signal169,0,trialA,,
+direct,seed,repeated,signal170,0,trialA,,
+direct,seed,repeated,signal180,0,trialA,,
+direct,seed,repeated,signal183,0,trialA,,
+direct,seed,repeated,signal204,0,trialA,,
+direct,seed,repeated,signal207,0,trialA,,
+direct,seed,repeated,signal209,0,trialA,,
+direct,seed,repeated,signal210,0,trialA,,
+direct,seed,repeated,signal29,0,trialA,,
+direct,seed,repeated,signal3,0,trialA,,
+direct,seed,repeated,signal30,0,trialA,,
+direct,seed,repeated,unseen999,0,,,
+direct,seed,distinct,signal0,1,trialA trialB,case00,synthetic/00
+direct,seed,distinct,signal101,1,trialA trialB,case02,synthetic/02
+direct,seed,distinct,signal102,1,trialA trialB,case10,synthetic/10
+direct,seed,distinct,signal120,1,trialA trialB,case03,synthetic/03
+direct,seed,distinct,signal123,1,trialA trialB,case11,synthetic/11
+direct,seed,distinct,signal169,1,trialA trialB,case04,synthetic/04
+direct,seed,distinct,signal170,1,trialA trialB,case12,synthetic/12
+direct,seed,distinct,signal180,1,trialA trialB,case05,synthetic/05
+direct,seed,distinct,signal183,1,trialA trialB,case13,synthetic/13
+direct,seed,distinct,signal204,1,trialA trialB,case06,synthetic/06
+direct,seed,distinct,signal207,1,trialA trialB,case14,synthetic/14
+direct,seed,distinct,signal209,1,trialA trialB,case07,synthetic/07
+direct,seed,distinct,signal210,1,trialA trialB,case15,synthetic/15
+direct,seed,distinct,signal29,1,trialA trialB,case01,synthetic/01
+direct,seed,distinct,signal3,1,trialA trialB,case08,synthetic/08
+direct,seed,distinct,signal30,1,trialA trialB,case09,synthetic/09
+direct,seed,distinct,unseen999,0,,,
+direct,reopen,reopened,signal0,1,trialA trialB,case00,synthetic/00
+direct,reopen,reopened,signal101,1,trialA trialB,case02,synthetic/02
+direct,reopen,reopened,signal102,1,trialA trialB,case10,synthetic/10
+direct,reopen,reopened,signal120,1,trialA trialB,case03,synthetic/03
+direct,reopen,reopened,signal123,1,trialA trialB,case11,synthetic/11
+direct,reopen,reopened,signal169,1,trialA trialB,case04,synthetic/04
+direct,reopen,reopened,signal170,1,trialA trialB,case12,synthetic/12
+direct,reopen,reopened,signal180,1,trialA trialB,case05,synthetic/05
+direct,reopen,reopened,signal183,1,trialA trialB,case13,synthetic/13
+direct,reopen,reopened,signal204,1,trialA trialB,case06,synthetic/06
+direct,reopen,reopened,signal207,1,trialA trialB,case14,synthetic/14
+direct,reopen,reopened,signal209,1,trialA trialB,case07,synthetic/07
+direct,reopen,reopened,signal210,1,trialA trialB,case15,synthetic/15
+direct,reopen,reopened,signal29,1,trialA trialB,case01,synthetic/01
+direct,reopen,reopened,signal3,1,trialA trialB,case08,synthetic/08
+direct,reopen,reopened,signal30,1,trialA trialB,case09,synthetic/09
+direct,reopen,reopened,unseen999,0,,,
+direct,reopen,withdrawn,signal0,0,trialA,,
+direct,reopen,withdrawn,signal101,0,trialA,,
+direct,reopen,withdrawn,signal102,0,trialA,,
+direct,reopen,withdrawn,signal120,0,trialA,,
+direct,reopen,withdrawn,signal123,0,trialA,,
+direct,reopen,withdrawn,signal169,0,trialA,,
+direct,reopen,withdrawn,signal170,0,trialA,,
+direct,reopen,withdrawn,signal180,0,trialA,,
+direct,reopen,withdrawn,signal183,0,trialA,,
+direct,reopen,withdrawn,signal204,0,trialA,,
+direct,reopen,withdrawn,signal207,0,trialA,,
+direct,reopen,withdrawn,signal209,0,trialA,,
+direct,reopen,withdrawn,signal210,0,trialA,,
+direct,reopen,withdrawn,signal29,0,trialA,,
+direct,reopen,withdrawn,signal3,0,trialA,,
+direct,reopen,withdrawn,signal30,0,trialA,,
+direct,reopen,withdrawn,unseen999,0,,,
+direct,confirm,reopenedAfterWithdrawal,signal0,0,trialA,,
+direct,confirm,reopenedAfterWithdrawal,signal101,0,trialA,,
+direct,confirm,reopenedAfterWithdrawal,signal102,0,trialA,,
+direct,confirm,reopenedAfterWithdrawal,signal120,0,trialA,,
+direct,confirm,reopenedAfterWithdrawal,signal123,0,trialA,,
+direct,confirm,reopenedAfterWithdrawal,signal169,0,trialA,,
+direct,confirm,reopenedAfterWithdrawal,signal170,0,trialA,,
+direct,confirm,reopenedAfterWithdrawal,signal180,0,trialA,,
+direct,confirm,reopenedAfterWithdrawal,signal183,0,trialA,,
+direct,confirm,reopenedAfterWithdrawal,signal204,0,trialA,,
+direct,confirm,reopenedAfterWithdrawal,signal207,0,trialA,,
+direct,confirm,reopenedAfterWithdrawal,signal209,0,trialA,,
+direct,confirm,reopenedAfterWithdrawal,signal210,0,trialA,,
+direct,confirm,reopenedAfterWithdrawal,signal29,0,trialA,,
+direct,confirm,reopenedAfterWithdrawal,signal3,0,trialA,,
+direct,confirm,reopenedAfterWithdrawal,signal30,0,trialA,,
+direct,confirm,reopenedAfterWithdrawal,unseen999,0,,,
+staff,seed,empty,signal0,0,,,
+staff,seed,empty,signal101,0,,,
+staff,seed,empty,signal102,0,,,
+staff,seed,empty,signal120,0,,,
+staff,seed,empty,signal123,0,,,
+staff,seed,empty,signal169,0,,,
+staff,seed,empty,signal170,0,,,
+staff,seed,empty,signal180,0,,,
+staff,seed,empty,signal183,0,,,
+staff,seed,empty,signal204,0,,,
+staff,seed,empty,signal207,0,,,
+staff,seed,empty,signal209,0,,,
+staff,seed,empty,signal210,0,,,
+staff,seed,empty,signal29,0,,,
+staff,seed,empty,signal3,0,,,
+staff,seed,empty,signal30,0,,,
+staff,seed,empty,unseen999,0,,,
+staff,seed,single,signal0,0,trialA,,
+staff,seed,single,signal101,0,trialA,,
+staff,seed,single,signal102,0,trialA,,
+staff,seed,single,signal120,0,trialA,,
+staff,seed,single,signal123,0,trialA,,
+staff,seed,single,signal169,0,trialA,,
+staff,seed,single,signal170,0,trialA,,
+staff,seed,single,signal180,0,trialA,,
+staff,seed,single,signal183,0,trialA,,
+staff,seed,single,signal204,0,trialA,,
+staff,seed,single,signal207,0,trialA,,
+staff,seed,single,signal209,0,trialA,,
+staff,seed,single,signal210,0,trialA,,
+staff,seed,single,signal29,0,trialA,,
+staff,seed,single,signal3,0,trialA,,
+staff,seed,single,signal30,0,trialA,,
+staff,seed,single,unseen999,0,,,
+staff,seed,repeated,signal0,0,trialA,,
+staff,seed,repeated,signal101,0,trialA,,
+staff,seed,repeated,signal102,0,trialA,,
+staff,seed,repeated,signal120,0,trialA,,
+staff,seed,repeated,signal123,0,trialA,,
+staff,seed,repeated,signal169,0,trialA,,
+staff,seed,repeated,signal170,0,trialA,,
+staff,seed,repeated,signal180,0,trialA,,
+staff,seed,repeated,signal183,0,trialA,,
+staff,seed,repeated,signal204,0,trialA,,
+staff,seed,repeated,signal207,0,trialA,,
+staff,seed,repeated,signal209,0,trialA,,
+staff,seed,repeated,signal210,0,trialA,,
+staff,seed,repeated,signal29,0,trialA,,
+staff,seed,repeated,signal3,0,trialA,,
+staff,seed,repeated,signal30,0,trialA,,
+staff,seed,repeated,unseen999,0,,,
+staff,seed,distinct,signal0,1,trialA trialB,case00,synthetic/00
+staff,seed,distinct,signal101,1,trialA trialB,case02,synthetic/02
+staff,seed,distinct,signal102,1,trialA trialB,case10,synthetic/10
+staff,seed,distinct,signal120,1,trialA trialB,case03,synthetic/03
+staff,seed,distinct,signal123,1,trialA trialB,case11,synthetic/11
+staff,seed,distinct,signal169,1,trialA trialB,case04,synthetic/04
+staff,seed,distinct,signal170,1,trialA trialB,case12,synthetic/12
+staff,seed,distinct,signal180,1,trialA trialB,case05,synthetic/05
+staff,seed,distinct,signal183,1,trialA trialB,case13,synthetic/13
+staff,seed,distinct,signal204,1,trialA trialB,case06,synthetic/06
+staff,seed,distinct,signal207,1,trialA trialB,case14,synthetic/14
+staff,seed,distinct,signal209,1,trialA trialB,case07,synthetic/07
+staff,seed,distinct,signal210,1,trialA trialB,case15,synthetic/15
+staff,seed,distinct,signal29,1,trialA trialB,case01,synthetic/01
+staff,seed,distinct,signal3,1,trialA trialB,case08,synthetic/08
+staff,seed,distinct,signal30,1,trialA trialB,case09,synthetic/09
+staff,seed,distinct,unseen999,0,,,
+staff,reopen,reopened,signal0,1,trialA trialB,case00,synthetic/00
+staff,reopen,reopened,signal101,1,trialA trialB,case02,synthetic/02
+staff,reopen,reopened,signal102,1,trialA trialB,case10,synthetic/10
+staff,reopen,reopened,signal120,1,trialA trialB,case03,synthetic/03
+staff,reopen,reopened,signal123,1,trialA trialB,case11,synthetic/11
+staff,reopen,reopened,signal169,1,trialA trialB,case04,synthetic/04
+staff,reopen,reopened,signal170,1,trialA trialB,case12,synthetic/12
+staff,reopen,reopened,signal180,1,trialA trialB,case05,synthetic/05
+staff,reopen,reopened,signal183,1,trialA trialB,case13,synthetic/13
+staff,reopen,reopened,signal204,1,trialA trialB,case06,synthetic/06
+staff,reopen,reopened,signal207,1,trialA trialB,case14,synthetic/14
+staff,reopen,reopened,signal209,1,trialA trialB,case07,synthetic/07
+staff,reopen,reopened,signal210,1,trialA trialB,case15,synthetic/15
+staff,reopen,reopened,signal29,1,trialA trialB,case01,synthetic/01
+staff,reopen,reopened,signal3,1,trialA trialB,case08,synthetic/08
+staff,reopen,reopened,signal30,1,trialA trialB,case09,synthetic/09
+staff,reopen,reopened,unseen999,0,,,
+staff,reopen,withdrawn,signal0,0,trialA,,
+staff,reopen,withdrawn,signal101,0,trialA,,
+staff,reopen,withdrawn,signal102,0,trialA,,
+staff,reopen,withdrawn,signal120,0,trialA,,
+staff,reopen,withdrawn,signal123,0,trialA,,
+staff,reopen,withdrawn,signal169,0,trialA,,
+staff,reopen,withdrawn,signal170,0,trialA,,
+staff,reopen,withdrawn,signal180,0,trialA,,
+staff,reopen,withdrawn,signal183,0,trialA,,
+staff,reopen,withdrawn,signal204,0,trialA,,
+staff,reopen,withdrawn,signal207,0,trialA,,
+staff,reopen,withdrawn,signal209,0,trialA,,
+staff,reopen,withdrawn,signal210,0,trialA,,
+staff,reopen,withdrawn,signal29,0,trialA,,
+staff,reopen,withdrawn,signal3,0,trialA,,
+staff,reopen,withdrawn,signal30,0,trialA,,
+staff,reopen,withdrawn,unseen999,0,,,
+staff,confirm,reopenedAfterWithdrawal,signal0,0,trialA,,
+staff,confirm,reopenedAfterWithdrawal,signal101,0,trialA,,
+staff,confirm,reopenedAfterWithdrawal,signal102,0,trialA,,
+staff,confirm,reopenedAfterWithdrawal,signal120,0,trialA,,
+staff,confirm,reopenedAfterWithdrawal,signal123,0,trialA,,
+staff,confirm,reopenedAfterWithdrawal,signal169,0,trialA,,
+staff,confirm,reopenedAfterWithdrawal,signal170,0,trialA,,
+staff,confirm,reopenedAfterWithdrawal,signal180,0,trialA,,
+staff,confirm,reopenedAfterWithdrawal,signal183,0,trialA,,
+staff,confirm,reopenedAfterWithdrawal,signal204,0,trialA,,
+staff,confirm,reopenedAfterWithdrawal,signal207,0,trialA,,
+staff,confirm,reopenedAfterWithdrawal,signal209,0,trialA,,
+staff,confirm,reopenedAfterWithdrawal,signal210,0,trialA,,
+staff,confirm,reopenedAfterWithdrawal,signal29,0,trialA,,
+staff,confirm,reopenedAfterWithdrawal,signal3,0,trialA,,
+staff,confirm,reopenedAfterWithdrawal,signal30,0,trialA,,
+staff,confirm,reopenedAfterWithdrawal,unseen999,0,,,
+orbit,seed,empty,signal0,0,,,
+orbit,seed,empty,signal3,0,,,
+orbit,seed,empty,unseen999,0,,,
+orbit,seed,single,signal0,0,trialA,,
+orbit,seed,single,signal3,0,trialA,,
+orbit,seed,single,unseen999,0,,,
+orbit,seed,repeated,signal0,0,trialA,,
+orbit,seed,repeated,signal3,0,trialA,,
+orbit,seed,repeated,unseen999,0,,,
+orbit,seed,distinct,signal0,8,trialA trialB,,
+orbit,seed,distinct,signal3,8,trialA trialB,,
+orbit,seed,distinct,unseen999,0,,,
+orbit,reopen,reopened,signal0,8,trialA trialB,,
+orbit,reopen,reopened,signal3,8,trialA trialB,,
+orbit,reopen,reopened,unseen999,0,,,
+orbit,reopen,withdrawn,signal0,0,trialA,,
+orbit,reopen,withdrawn,signal3,0,trialA,,
+orbit,reopen,withdrawn,unseen999,0,,,
+orbit,confirm,reopenedAfterWithdrawal,signal0,0,trialA,,
+orbit,confirm,reopenedAfterWithdrawal,signal3,0,trialA,,
+orbit,confirm,reopenedAfterWithdrawal,unseen999,0,,,

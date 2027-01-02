@@ -150,6 +150,11 @@ Primary roadmap sources:
 | ARG-25 | Masked direction prediction | `complete` | 2027-01-02 | [Results](docs/ash-runic-geometry/studies/ARG-25/report.md) |
 | Register v1 | Exploratory 25-input runic register | `complete` | 2027-01-02 | [Results and archive](docs/ash-runic-geometry/register/v1/README.md), [checks](tests/runic/test_register_v1.py) |
 | ARG-26 | Geometric operations, state representation, branch selection and retrieval | `complete` | 2027-01-02 | [Results and decisions](docs/ash-runic-geometry/studies/ARG-26/README.md), [protocol](docs/ash-runic-geometry/studies/ARG-26/protocol.md), [future work](docs/ash-runic-geometry/ROADMAP.md#saved-for-later) |
+| ARG-27 | Exact geometric interpreter | `complete` | 2027-01-02 | [Execution and rejection controls](docs/ash-runic-geometry/studies/ARG-27-31/README.md#arg-27) |
+| ARG-28 | Composition, inversion and bounded recursion | `complete` | 2027-01-02 | [Paths and inverse tests](docs/ash-runic-geometry/studies/ARG-27-31/README.md#arg-28) |
+| ARG-29 | Structural memory addressing | `complete` | 2027-01-02 | [Index and work comparisons](docs/ash-runic-geometry/studies/ARG-27-31/README.md#arg-29) |
+| ARG-30 | Native ASH-Net and AME component trials | `complete` | 2027-01-02 | [Native results and scope](docs/ash-runic-geometry/studies/ARG-27-31/README.md#arg-30) |
+| ARG-31 | Adinkra and higher-dimensional projections | `complete` | 2027-01-02 | [Reconstruction and signed walks](docs/ash-runic-geometry/studies/ARG-27-31/README.md#arg-31) |
 
 Supplemental R012-R016 science-remediation evidence:
 
@@ -170,6 +175,8 @@ The [five corrected-geometry studies](docs/ash-runic-geometry/studies/findings.m
 For the 2027-01-02 runic roadmap update, run `python3.12 tools/run_proof_suite.py`
 and `python3.12 -m pytest tests/runic tests/test_local_verification.py` from the
 repository root. These checks cover the current evidence and repository integrity.
+The [ARG-27 through ARG-31 replay](docs/ash-runic-geometry/studies/ARG-27-31/README.md#replay) checks the C++ interpreter and datasets. Supply both pinned upstream source roots to re-execute the native component trials.
+
 The [ARG-26 replay](docs/ash-runic-geometry/studies/ARG-26/README.md#replay) verifies the four application experiments. See the [current plan](docs/ash-runic-geometry/ROADMAP.md#next-research-phases) and [follow-up results](docs/ash-runic-geometry/studies/progress.md#follow-up-questions) for the scope of each decision.
 
 Priority interpretation:
@@ -182,6 +189,7 @@ Priority interpretation:
 
 ### 2027-01-02
 
+- Completed [ARG-27 through ARG-31](docs/ash-runic-geometry/studies/ARG-27-31/README.md) under the [registered plan](docs/ash-runic-geometry/studies/ARG-27-31/protocol.md). The geometric interpreter reproduced the 800 ASH events. Native trials isolated state, provenance and record identity. Run `python3.12 -m tools.runic.language.check --check --ash-net "$ASH_NET_ROOT" --ame "$AME_ROOT"` with the documented inputs. The ASH core and original register remain unchanged.
 - Completed [ARG-26](docs/ash-runic-geometry/studies/ARG-26/README.md) under the frozen protocol. Run `python3.12 -m tools.runic.applications.arg26 --check` and the runic test suite above. The engineered notation passed its exact checks. The application comparisons did not warrant a change to the ASH core.
 - Published the [exploratory runic register](docs/ash-runic-geometry/register/v1/README.md) and its original experiment archives. Run `python3.12 -m pytest tests/runic/test_register_v1.py` to check the preserved copies, input geometry, translations and comparison sets.
 - Completed ARG-21 through ARG-25. [Summary, scope and replay commands](docs/ash-runic-geometry/studies/findings.md).

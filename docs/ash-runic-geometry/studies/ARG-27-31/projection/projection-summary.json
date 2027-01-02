@@ -1,0 +1,168 @@
+{
+  "register": {
+    "through": {
+      "word": 18,
+      "vertex": 12
+    },
+    "joined": {
+      "word": 19,
+      "vertex": 12
+    }
+  },
+  "words": 512,
+  "geometric_translations": 4096,
+  "signed_edges": 64,
+  "negative_squares": 112,
+  "ordered_walks": 256,
+  "sign_reversals": 240,
+  "supplementary_signatures": 16,
+  "dimensions": [
+    {
+      "dimension": 9,
+      "words": 512,
+      "valid": 256,
+      "reconstructed": 512,
+      "translations": 8192,
+      "edges": 2304,
+      "full_vertices": 32,
+      "full_edges": 144,
+      "projected_vertices": 16,
+      "words_per_vertex": 32,
+      "valid_per_vertex": 16,
+      "collapsed_edges": 256,
+      "projected_edges": 64,
+      "multiplicity": 32
+    },
+    {
+      "dimension": 10,
+      "words": 1024,
+      "valid": 512,
+      "reconstructed": 1024,
+      "translations": 16384,
+      "edges": 5120,
+      "full_vertices": 64,
+      "full_edges": 320,
+      "projected_vertices": 16,
+      "words_per_vertex": 64,
+      "valid_per_vertex": 32,
+      "collapsed_edges": 1024,
+      "projected_edges": 64,
+      "multiplicity": 64
+    },
+    {
+      "dimension": 11,
+      "words": 2048,
+      "valid": 1024,
+      "reconstructed": 2048,
+      "translations": 32768,
+      "edges": 11264,
+      "full_vertices": 128,
+      "full_edges": 704,
+      "projected_vertices": 16,
+      "words_per_vertex": 128,
+      "valid_per_vertex": 64,
+      "collapsed_edges": 3072,
+      "projected_edges": 64,
+      "multiplicity": 128
+    },
+    {
+      "dimension": 12,
+      "words": 4096,
+      "valid": 2048,
+      "reconstructed": 4096,
+      "translations": 65536,
+      "edges": 24576,
+      "full_vertices": 256,
+      "full_edges": 1536,
+      "projected_vertices": 16,
+      "words_per_vertex": 256,
+      "valid_per_vertex": 128,
+      "collapsed_edges": 8192,
+      "projected_edges": 64,
+      "multiplicity": 256
+    }
+  ],
+  "punctures": [
+    {
+      "station": 1,
+      "distinct_masks": 16,
+      "distance": 3,
+      "even_masks": 8,
+      "doubly_even": false,
+      "bipartite": false,
+      "parity_inverse_of_512": 256
+    },
+    {
+      "station": 2,
+      "distinct_masks": 16,
+      "distance": 3,
+      "even_masks": 8,
+      "doubly_even": false,
+      "bipartite": false,
+      "parity_inverse_of_512": 256
+    },
+    {
+      "station": 3,
+      "distinct_masks": 16,
+      "distance": 3,
+      "even_masks": 8,
+      "doubly_even": false,
+      "bipartite": false,
+      "parity_inverse_of_512": 256
+    },
+    {
+      "station": 4,
+      "distinct_masks": 16,
+      "distance": 3,
+      "even_masks": 8,
+      "doubly_even": false,
+      "bipartite": false,
+      "parity_inverse_of_512": 256
+    },
+    {
+      "station": 5,
+      "distinct_masks": 16,
+      "distance": 3,
+      "even_masks": 8,
+      "doubly_even": false,
+      "bipartite": false,
+      "parity_inverse_of_512": 256
+    },
+    {
+      "station": 6,
+      "distinct_masks": 16,
+      "distance": 3,
+      "even_masks": 8,
+      "doubly_even": false,
+      "bipartite": false,
+      "parity_inverse_of_512": 256
+    },
+    {
+      "station": 7,
+      "distinct_masks": 16,
+      "distance": 3,
+      "even_masks": 8,
+      "doubly_even": false,
+      "bipartite": false,
+      "parity_inverse_of_512": 256
+    },
+    {
+      "station": 8,
+      "distinct_masks": 16,
+      "distance": 4,
+      "even_masks": 16,
+      "doubly_even": true,
+      "bipartite": true,
+      "parity_inverse_of_512": 256
+    },
+    {
+      "station": 9,
+      "distinct_masks": 16,
+      "distance": 3,
+      "even_masks": 8,
+      "doubly_even": false,
+      "bipartite": false,
+      "parity_inverse_of_512": 256
+    }
+  ]
+}

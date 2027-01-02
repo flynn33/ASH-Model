@@ -1,12 +1,26 @@
 # ASH Runic Geometry roadmap
 
-**2 January 2027 · ASH applications · ARG-26 complete**
+**2 January 2027 · ASH applications · ARG-27 through ARG-31 complete**
 
 [Phase plans](plans/README.md) · [Fixed inputs](plans/geometry-inputs.json) · [Results to date](studies/progress.md) · [ASH mathematics](MATHEMATICS.md) · [Repository tracker](../../ROADMAP.md)
 
 **What can the ASH Model do better if it retains information from corrected runic geometry?** Use the existing drawings as test cases. Keep the original inputs, both crossing conventions, every output and the canonical ASH mathematics fixed.
 
 ## Next research phases
+
+[ARG-27 through ARG-31](studies/ARG-27-31/README.md) completed the [registered plan](studies/ARG-27-31/protocol.md). The corrected drawings, ASH reference implementation and memory engines are unchanged.
+
+| Study | Evidence | Decision |
+|---|---|---|
+| [27 · Geometric instructions](studies/ARG-27-31/README.md#arg-27) | 4,096 legal transitions, 800 register events, 20 rejected controls | Keep the exact interpreter as a test tool. |
+| [28 · Composition](studies/ARG-27-31/README.md#arg-28) | 65,536 inverse checks and 81 paths | Retain traces for history. |
+| [29 · Memory](studies/ARG-27-31/README.md#arg-29) | Three full addresses tied on the new families. | Retain the ordered key as the baseline. |
+| [30 · Native trials](studies/ARG-27-31/README.md#arg-30) | Full cues survived restart. Shared addresses produced ties. | Retain stable IDs, context and sources. |
+| [31 · Adinkra](studies/ARG-27-31/README.md#arg-31) | A vertex and four bits recovered all 256 valid words. | Display both fields and retain any appended labels. |
+
+The open engineering question is whether a complete address and a stable record ID improve end-to-end retrieval on independent workloads. A useful trial would measure total lookup time, build cost, storage and ambiguous matches against the plain structural key. No deployment is scheduled.
+
+### Earlier application decisions
 
 [ARG-26 · Four completed experiments](studies/ARG-26/README.md) tested the [original proposal](ASH-APPLICATIONS.md) under a [fixed plan](studies/ARG-26/protocol.md). No production change is scheduled.
 
@@ -15,9 +29,9 @@
 | Geometric operations | One restricted connector can express message `1011`. The 25 inputs gave no nonzero message in the eligible edits. | Define a reversible physical edit and test both directions on previously unseen graphs. |
 | State representation | Keep the [nine-contact notation](studies/ARG-26/operators.svg) for exact display and testing. | Evaluate reading errors on independently produced drawings. |
 | Branch geometry | Retain the fixed training choice as a comparator. Geometric scoring never improved on it. | Require varied best operators before testing another selector. |
-| Structural retrieval | Ordered contacts worked on a family with a single backbone. | Test graphs with multiple candidate backbones, loops and ambiguous crossings against equal-cost ordinary keys. |
+| Structural retrieval | Ordered contacts worked on a family with a single backbone. | [ARG-29](studies/ARG-27-31/README.md#arg-29) extended the experiment to loops, forks and rails. |
 
-These are possible follow-ups. A result on new families would be needed before changing the ASH reference pipeline or integrating a memory index.
+The remaining ideas above are optional follow-ups. The index comparison on three new families gave no evidence for a change to the ASH reference pipeline.
 
 ## Saved for later
 

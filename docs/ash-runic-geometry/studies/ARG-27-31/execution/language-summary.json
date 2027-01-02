@@ -1,0 +1,29 @@
+{
+  "accepted_states": 256,
+  "accepted_masks": 16,
+  "rendered": 256,
+  "transitions": 4096,
+  "register": 800,
+  "rejections": {
+    "odd": "invalid state parity",
+    "noncode": "drawing is not an ASH instruction",
+    "empty-body": "empty group",
+    "unbalanced": "unrecognized or unmatched instruction",
+    "zero": "integer out of range",
+    "unknown": "unrecognized or unmatched instruction",
+    "partial": "integer out of range",
+    "trailing": "trailing token",
+    "depth": "nesting limit",
+    "size": "step limit",
+    "integer": "integer out of range",
+    "missing": "integer out of range",
+    "extra": "unrecognized or unmatched instruction",
+    "duplicate": "duplicate station",
+    "zero length": "empty segment",
+    "equal margins": "integer out of range",
+    "skew": "invalid station or skew tooth",
+    "short gap": "integer out of range",
+    "unequal arms": "invalid tooth length",
+    "inconsistent side": "mixed sides"
+  }
+}

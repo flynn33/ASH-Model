@@ -6,6 +6,10 @@
 
 [ASH applications](ASH-APPLICATIONS.md) · [Current roadmap](ROADMAP.md#next-research-phases) · [Saved for later](ROADMAP.md#saved-for-later) · [Completed plans](plans/README.md) · [Fixed geometry inputs](plans/geometry-inputs.json) · [Findings](studies/progress.md) · [ASH mathematics](MATHEMATICS.md)
 
+## [Geometric execution and memory](studies/ARG-27-31/README.md)
+
+ARG-27 through ARG-31 tested a native interpreter, reversible programs, geometric addressing, ASH-Net storage and AME recognition. The [worked example](studies/ARG-27-31/example.svg) shows why a state, its history and its source are different pieces of information. The [300 pairs](studies/ARG-27-31/projection/projection-pairs.csv) include 11 links that survive both crossing rules with a nonzero message.
+
 **First example.** Fehu and Hagalaz both encode as `000100100`. A line passes through both junctions in Fehu. The line connecting the two junctions in Hagalaz ends at each one. [ARG-26](studies/ARG-26/README.md) separated these records with one bit. It also tested [all 16 visual instructions](studies/ARG-26/operators.svg), compared candidate rankings and measured retrieval on new line diagrams.
 
 ## [ASH Runic Register v1](register/v1/README.md)
