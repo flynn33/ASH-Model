@@ -1,0 +1,63 @@
+{
+  "predicates": [
+    "acute bend",
+    "obtuse bend",
+    "perpendicular rays",
+    "three rays with continuation",
+    "three or more rays with reflex sector",
+    "two opposite pairs",
+    "distinct parallel lines",
+    "cycle"
+  ],
+  "parity": "xor",
+  "positions": 8,
+  "alternatives": {
+    "06": [
+      "100000001"
+    ],
+    "07": [
+      "000000000",
+      "unknown"
+    ],
+    "09": [
+      "000100001",
+      "unknown"
+    ],
+    "10": [
+      "000001001"
+    ],
+    "11": [
+      "000000000"
+    ],
+    "17": [
+      "000010001"
+    ],
+    "22": [
+      "110000011"
+    ],
+    "24": [
+      "110001001"
+    ]
+  },
+  "resolved": {
+    "06": "100000001",
+    "10": "000001001",
+    "11": "000000000",
+    "17": "000010001",
+    "22": "110000011",
+    "24": "110001001"
+  },
+  "distinct": 6,
+  "collisions": [],
+  "bit_ones": [
+    3,
+    2,
+    0,
+    0,
+    1,
+    2,
+    0,
+    1,
+    5
+  ]
+}
