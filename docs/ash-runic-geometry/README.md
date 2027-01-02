@@ -26,6 +26,8 @@ The [blind machine readings](studies/ARG-01/machine.md) compare three Kylver mar
 
 [Scale a corrected rune](studies/ARG-01/scaling.md) directly from its endpoints. The worked Tiwaz example shows which measurements stay fixed. The six partial-stroke corrections show how changing an endpoint can change a proportion.
 
+The [fixed-scale sensitivity study](studies/ARG-01/sensitivity.md) shows which measurements survive endpoint and contact uncertainty. It includes the exact distances that reverse two Tiwaz measurements and compares 26 pairs of machine readings.
+
 ### Check the mathematics
 
 From the research branch root, run these standard-library checks with Python 3.12.

@@ -75,7 +75,7 @@ These are exploratory comparisons of the saved representations. Some include gap
 
 ## Implication for ASH
 
-Any deterministic feature calculated solely from normalized geometry and the retained scale-independent labels will be unchanged by uniform scaling. Absolute size requires separate metadata. The next geometry test is to vary supported endpoint choices and contact alternatives independently of scale, then identify which candidate features survive those changes. No ASH bits have been assigned and no historical form has been approved.
+Any deterministic feature calculated solely from normalized geometry and the retained scale-independent labels will be unchanged by uniform scaling. Absolute size requires separate metadata. The [fixed-scale follow-up](sensitivity.md) varies supported endpoints and contact alternatives to identify which candidate features survive those changes. No ASH bits have been assigned and no historical form has been approved.
 
 ## Reproduce or choose a size
 

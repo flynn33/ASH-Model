@@ -1,0 +1,53 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1110" height="625" viewBox="0 0 1110 625" role="img" aria-labelledby="title desc">
+<title id="title">Kylver 17 at three permitted junction positions</title>
+<desc id="desc">Moving the common junction left makes the right arm longer. Moving it down makes the opening obtuse. All three tips remain fixed.</desc>
+<rect width="1110" height="625" fill="#f0f5f5"/>
+<g font-family="Arial, Helvetica, sans-serif">
+<text x="30" y="35" font-size="15" fill="#47616a" text-anchor="start" font-weight="700">ARG-01    /    KYLVER 17    /    MACHINE READERS E AND F</text>
+<text x="30" y="81" font-size="35" fill="#153440" text-anchor="start" font-weight="700">How far can the junction move?</text>
+<text x="1080" y="79" font-size="18" fill="#47616a" text-anchor="end" font-weight="400">Fixed tips    ·    One scale    ·    Radius 4</text>
+<rect x="30" y="106" width="338" height="450" rx="12" fill="#fff"/>
+<text x="199" y="142" font-size="22" fill="#153440" text-anchor="middle" font-weight="700">Recorded</text>
+<text x="199" y="168" font-size="17" fill="#47616a" text-anchor="middle" font-weight="400">(43, 22)</text>
+<circle cx="199" cy="219" r="24" fill="#e7effa" stroke="#5376a0"/>
+<path d="M199 219 L176.924528 414" stroke="#153440" stroke-width="4"/>
+<circle cx="79" cy="381" r="5" fill="#007369"/>
+<path d="M199 219 L79.000000 381" stroke="#007369" stroke-width="4"/>
+<circle cx="319" cy="345" r="5" fill="#aa4515"/>
+<path d="M199 219 L319.000000 345" stroke="#aa4515" stroke-width="4"/>
+<circle cx="199" cy="219" r="5.5" fill="#153440"/>
+<path d="M56 431 h286" stroke="#d2dfe1"/>
+<text x="199" y="465" font-size="21" fill="#007369" text-anchor="middle" font-weight="700">Left arm longer</text>
+<text x="199" y="492" font-size="17" fill="#47616a" text-anchor="middle" font-weight="400">Squared lengths    1129  |  841</text>
+<text x="199" y="533" font-size="21" fill="#153440" text-anchor="middle" font-weight="700">80.13°    Acute</text>
+<rect x="386" y="106" width="338" height="450" rx="12" fill="#fff"/>
+<text x="555" y="142" font-size="22" fill="#153440" text-anchor="middle" font-weight="700">Four units left</text>
+<text x="555" y="168" font-size="17" fill="#47616a" text-anchor="middle" font-weight="400">(39, 22)</text>
+<circle cx="555" cy="219" r="24" fill="#e7effa" stroke="#5376a0"/>
+<path d="M531 219 L513.830189 414" stroke="#153440" stroke-width="4"/>
+<circle cx="435" cy="381" r="5" fill="#007369"/>
+<path d="M531 219 L435.000000 381" stroke="#007369" stroke-width="4"/>
+<circle cx="675" cy="345" r="5" fill="#aa4515"/>
+<path d="M531 219 L675.000000 345" stroke="#aa4515" stroke-width="4"/>
+<circle cx="531" cy="219" r="5.5" fill="#153440"/>
+<path d="M412 431 h286" stroke="#d2dfe1"/>
+<text x="555" y="465" font-size="21" fill="#aa4515" text-anchor="middle" font-weight="700">Right arm longer</text>
+<text x="555" y="492" font-size="17" fill="#47616a" text-anchor="middle" font-weight="400">Squared lengths    985  |  1017</text>
+<text x="555" y="533" font-size="21" fill="#153440" text-anchor="middle" font-weight="700">79.46°    Acute</text>
+<rect x="742" y="106" width="338" height="450" rx="12" fill="#fff"/>
+<text x="911" y="142" font-size="22" fill="#153440" text-anchor="middle" font-weight="700">Four units down</text>
+<text x="911" y="168" font-size="17" fill="#47616a" text-anchor="middle" font-weight="400">(43, 26)</text>
+<circle cx="911" cy="219" r="24" fill="#e7effa" stroke="#5376a0"/>
+<path d="M911 243 L891.141935 414" stroke="#153440" stroke-width="4"/>
+<circle cx="791" cy="381" r="5" fill="#007369"/>
+<path d="M911 243 L791.000000 381" stroke="#007369" stroke-width="4"/>
+<circle cx="1031" cy="345" r="5" fill="#aa4515"/>
+<path d="M911 243 L1031.000000 345" stroke="#aa4515" stroke-width="4"/>
+<circle cx="911" cy="243" r="5.5" fill="#153440"/>
+<path d="M768 431 h286" stroke="#d2dfe1"/>
+<text x="911" y="465" font-size="21" fill="#007369" text-anchor="middle" font-weight="700">Left arm longer</text>
+<text x="911" y="492" font-size="17" fill="#47616a" text-anchor="middle" font-weight="400">Squared lengths    929  |  689</text>
+<text x="911" y="533" font-size="21" fill="#153440" text-anchor="middle" font-weight="700">90.64°    Obtuse</text>
+<text x="555" y="592" font-size="18" fill="#47616a" text-anchor="middle" font-weight="400">The disk bounds the shared junction. Each view shows the same upper section of the stem.</text>
+</g>
+</svg>

@@ -42,7 +42,7 @@ Run `python3 docs/ash-runic-geometry/verify_baseline.py` from the repository roo
 
 The [Kylver and Grumpan comparison](studies/ARG-01/comparison.md) reserves STONE-G88 and DIE-260 for development. The [second exposure and Arlon review](studies/ARG-01/second-view.md) preserves all exclusions. The historical accounts disagree on continuity. The pilot still requires an explicit crossing versus junction dispute.
 
-**Geometry work can proceed from corrected coordinates alone.** The [scale study](studies/ARG-01/scaling.md) verifies the same normalized segments at every tested size. Next, vary the supported endpoints and contact alternatives at fixed scale. Record which prospective features change before selecting any ASH encoding. The separate historical pilot retains its existing review criteria.
+**Geometry work can proceed from corrected coordinates alone.** The [scale study](studies/ARG-01/scaling.md) verifies the same normalized segments at every tested size. The [fixed-scale study](studies/ARG-01/sensitivity.md) checks endpoint uncertainty and all recorded contact choices. Next, test how rotation and segmentation affect the presence of both slant directions, including unresolved cases. No ASH feature is fixed. The separate historical pilot retains its existing review criteria.
 
 **First work package.** Build `atlas.json` and a transcription guide. Start with 24 Elder Futhark identities. Assign a separate record to every variant. Prefer dated inscriptions, museum catalogues and scholarly editions with stable identifiers. Retain source links where reproduction rights are unclear.
 
