@@ -79,7 +79,7 @@ At 10, 22 and 24 only one reader qualifies. Repeatability there is untested. The
 
 Keep $D$ and $H$ as descriptive measurements. Neither their scale invariance nor these within-position agreements establish a unique ASH encoding. The [disputed-junction requirement](transcription.md#reconciliation-and-export) remains open. The historical pilot criteria are unchanged and DIE-377 stays reserved.
 
-Next, test **total corrected segment length divided by endpoint diameter** as a third measurement. Count each submitted segment once, retaining overlap multiplicity. Use the same readers, disks and grouping. Check invariance and within-position agreement first. Then ask whether any of the three collisions can still occur with all three scores equal. A change at one displayed placement alone cannot establish separation. This candidate was chosen after seeing the results and remains exploratory.
+The [length follow-up](length.md) tests total corrected segment length divided by endpoint diameter. It resolves all three collisions within the same disks and preserves a possible common triple at each repeated position. The measurement was chosen after these results were known.
 
 ## Reproduce the results
 

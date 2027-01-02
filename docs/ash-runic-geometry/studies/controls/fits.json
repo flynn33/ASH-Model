@@ -1,0 +1,4932 @@
+{
+  "Q10": {
+    "admissible": 10,
+    "cases": {
+      "S01": {
+        "columns": [
+          1
+        ],
+        "cube_edges": [
+          [
+            0,
+            512
+          ]
+        ],
+        "failure": null,
+        "junction_error": 0,
+        "loss": 0,
+        "segments": [
+          [
+            [
+              0,
+              0
+            ],
+            [
+              0,
+              2
+            ]
+          ]
+        ],
+        "ties": 1,
+        "tip_errors_squared": [
+          0
+        ],
+        "trials": 10,
+        "unmatched": 0
+      },
+      "S02": {
+        "columns": [
+          2
+        ],
+        "cube_edges": [
+          [
+            0,
+            256
+          ]
+        ],
+        "failure": null,
+        "junction_error": 0,
+        "loss": 0,
+        "segments": [
+          [
+            [
+              0,
+              0
+            ],
+            [
+              1,
+              1
+            ]
+          ]
+        ],
+        "ties": 1,
+        "tip_errors_squared": [
+          0
+        ],
+        "trials": 10,
+        "unmatched": 0
+      },
+      "S03": {
+        "columns": [
+          3
+        ],
+        "cube_edges": [
+          [
+            0,
+            128
+          ]
+        ],
+        "failure": null,
+        "junction_error": 0,
+        "loss": 0,
+        "segments": [
+          [
+            [
+              0,
+              0
+            ],
+            [
+              2,
+              0
+            ]
+          ]
+        ],
+        "ties": 1,
+        "tip_errors_squared": [
+          0
+        ],
+        "trials": 10,
+        "unmatched": 0
+      },
+      "S04": {
+        "columns": [
+          4
+        ],
+        "cube_edges": [
+          [
+            0,
+            64
+          ]
+        ],
+        "failure": null,
+        "junction_error": 0,
+        "loss": 0,
+        "segments": [
+          [
+            [
+              0,
+              0
+            ],
+            [
+              1,
+              -1
+            ]
+          ]
+        ],
+        "ties": 1,
+        "tip_errors_squared": [
+          0
+        ],
+        "trials": 10,
+        "unmatched": 0
+      },
+      "S05": {
+        "columns": [
+          5
+        ],
+        "cube_edges": [
+          [
+            0,
+            32
+          ]
+        ],
+        "failure": null,
+        "junction_error": 0,
+        "loss": 0,
+        "segments": [
+          [
+            [
+              0,
+              0
+            ],
+            [
+              0,
+              -2
+            ]
+          ]
+        ],
+        "ties": 1,
+        "tip_errors_squared": [
+          0
+        ],
+        "trials": 10,
+        "unmatched": 0
+      },
+      "S06": {
+        "columns": [
+          6
+        ],
+        "cube_edges": [
+          [
+            0,
+            16
+          ]
+        ],
+        "failure": null,
+        "junction_error": 0,
+        "loss": 0,
+        "segments": [
+          [
+            [
+              0,
+              0
+            ],
+            [
+              -1,
+              -1
+            ]
+          ]
+        ],
+        "ties": 1,
+        "tip_errors_squared": [
+          0
+        ],
+        "trials": 10,
+        "unmatched": 0
+      },
+      "S07": {
+        "columns": [
+          7
+        ],
+        "cube_edges": [
+          [
+            0,
+            8
+          ]
+        ],
+        "failure": null,
+        "junction_error": 0,
+        "loss": 0,
+        "segments": [
+          [
+            [
+              0,
+              0
+            ],
+            [
+              -2,
+              0
+            ]
+          ]
+        ],
+        "ties": 1,
+        "tip_errors_squared": [
+          0
+        ],
+        "trials": 10,
+        "unmatched": 0
+      },
+      "S08": {
+        "columns": [
+          8
+        ],
+        "cube_edges": [
+          [
+            0,
+            4
+          ]
+        ],
+        "failure": null,
+        "junction_error": 0,
+        "loss": 0,
+        "segments": [
+          [
+            [
+              0,
+              0
+            ],
+            [
+              -1,
+              1
+            ]
+          ]
+        ],
+        "ties": 1,
+        "tip_errors_squared": [
+          0
+        ],
+        "trials": 10,
+        "unmatched": 0
+      },
+      "S09": {
+        "columns": [
+          1,
+          2
+        ],
+        "cube_edges": [
+          [
+            0,
+            512
+          ],
+          [
+            0,
+            256
+          ]
+        ],
+        "failure": null,
+        "junction_error": 0,
+        "loss": 0,
+        "segments": [
+          [
+            [
+              0,
+              0
+            ],
+            [
+              0,
+              2
+            ]
+          ],
+          [
+            [
+              0,
+              0
+            ],
+            [
+              1,
+              1
+            ]
+          ]
+        ],
+        "ties": 1,
+        "tip_errors_squared": [
+          0,
+          0
+        ],
+        "trials": 90,
+        "unmatched": 0
+      },
+      "S10": {
+        "columns": [
+          2,
+          3
+        ],
+        "cube_edges": [
+          [
+            0,
+            256
+          ],
+          [
+            0,
+            128
+          ]
+        ],
+        "failure": null,
+        "junction_error": 0,
+        "loss": 0,
+        "segments": [
+          [
+            [
+              0,
+              0
+            ],
+            [
+              1,
+              1
+            ]
+          ],
+          [
+            [
+              0,
+              0
+            ],
+            [
+              2,
+              0
+            ]
+          ]
+        ],
+        "ties": 1,
+        "tip_errors_squared": [
+          0,
+          0
+        ],
+        "trials": 90,
+        "unmatched": 0
+      },
+      "S11": {
+        "columns": [
+          3,
+          4
+        ],
+        "cube_edges": [
+          [
+            0,
+            128
+          ],
+          [
+            0,
+            64
+          ]
+        ],
+        "failure": null,
+        "junction_error": 0,
+        "loss": 0,
+        "segments": [
+          [
+            [
+              0,
+              0
+            ],
+            [
+              2,
+              0
+            ]
+          ],
+          [
+            [
+              0,
+              0
+            ],
+            [
+              1,
+              -1
+            ]
+          ]
+        ],
+        "ties": 1,
+        "tip_errors_squared": [
+          0,
+          0
+        ],
+        "trials": 90,
+        "unmatched": 0
+      },
+      "S12": {
+        "columns": [
+          4,
+          5
+        ],
+        "cube_edges": [
+          [
+            0,
+            64
+          ],
+          [
+            0,
+            32
+          ]
+        ],
+        "failure": null,
+        "junction_error": 0,
+        "loss": 0,
+        "segments": [
+          [
+            [
+              0,
+              0
+            ],
+            [
+              1,
+              -1
+            ]
+          ],
+          [
+            [
+              0,
+              0
+            ],
+            [
+              0,
+              -2
+            ]
+          ]
+        ],
+        "ties": 1,
+        "tip_errors_squared": [
+          0,
+          0
+        ],
+        "trials": 90,
+        "unmatched": 0
+      },
+      "S13": {
+        "columns": [
+          5,
+          6
+        ],
+        "cube_edges": [
+          [
+            0,
+            32
+          ],
+          [
+            0,
+            16
+          ]
+        ],
+        "failure": null,
+        "junction_error": 0,
+        "loss": 0,
+        "segments": [
+          [
+            [
+              0,
+              0
+            ],
+            [
+              0,
+              -2
+            ]
+          ],
+          [
+            [
+              0,
+              0
+            ],
+            [
+              -1,
+              -1
+            ]
+          ]
+        ],
+        "ties": 1,
+        "tip_errors_squared": [
+          0,
+          0
+        ],
+        "trials": 90,
+        "unmatched": 0
+      },
+      "S14": {
+        "columns": [
+          6,
+          7
+        ],
+        "cube_edges": [
+          [
+            0,
+            16
+          ],
+          [
+            0,
+            8
+          ]
+        ],
+        "failure": null,
+        "junction_error": 0,
+        "loss": 0,
+        "segments": [
+          [
+            [
+              0,
+              0
+            ],
+            [
+              -1,
+              -1
+            ]
+          ],
+          [
+            [
+              0,
+              0
+            ],
+            [
+              -2,
+              0
+            ]
+          ]
+        ],
+        "ties": 1,
+        "tip_errors_squared": [
+          0,
+          0
+        ],
+        "trials": 90,
+        "unmatched": 0
+      },
+      "S15": {
+        "columns": [
+          7,
+          8
+        ],
+        "cube_edges": [
+          [
+            0,
+            8
+          ],
+          [
+            0,
+            4
+          ]
+        ],
+        "failure": null,
+        "junction_error": 0,
+        "loss": 0,
+        "segments": [
+          [
+            [
+              0,
+              0
+            ],
+            [
+              -2,
+              0
+            ]
+          ],
+          [
+            [
+              0,
+              0
+            ],
+            [
+              -1,
+              1
+            ]
+          ]
+        ],
+        "ties": 1,
+        "tip_errors_squared": [
+          0,
+          0
+        ],
+        "trials": 90,
+        "unmatched": 0
+      },
+      "S16": {
+        "columns": [
+          8,
+          1
+        ],
+        "cube_edges": [
+          [
+            0,
+            4
+          ],
+          [
+            0,
+            512
+          ]
+        ],
+        "failure": null,
+        "junction_error": 0,
+        "loss": 0,
+        "segments": [
+          [
+            [
+              0,
+              0
+            ],
+            [
+              -1,
+              1
+            ]
+          ],
+          [
+            [
+              0,
+              0
+            ],
+            [
+              0,
+              2
+            ]
+          ]
+        ],
+        "ties": 1,
+        "tip_errors_squared": [
+          0,
+          0
+        ],
+        "trials": 90,
+        "unmatched": 0
+      },
+      "S17": {
+        "columns": [
+          1,
+          2,
+          3
+        ],
+        "cube_edges": [
+          [
+            0,
+            512
+          ],
+          [
+            0,
+            256
+          ],
+          [
+            0,
+            128
+          ]
+        ],
+        "failure": null,
+        "junction_error": 0,
+        "loss": 0,
+        "segments": [
+          [
+            [
+              0,
+              0
+            ],
+            [
+              0,
+              2
+            ]
+          ],
+          [
+            [
+              0,
+              0
+            ],
+            [
+              1,
+              1
+            ]
+          ],
+          [
+            [
+              0,
+              0
+            ],
+            [
+              2,
+              0
+            ]
+          ]
+        ],
+        "ties": 1,
+        "tip_errors_squared": [
+          0,
+          0,
+          0
+        ],
+        "trials": 720,
+        "unmatched": 0
+      },
+      "S18": {
+        "columns": [
+          2,
+          3,
+          4
+        ],
+        "cube_edges": [
+          [
+            0,
+            256
+          ],
+          [
+            0,
+            128
+          ],
+          [
+            0,
+            64
+          ]
+        ],
+        "failure": null,
+        "junction_error": 0,
+        "loss": 0,
+        "segments": [
+          [
+            [
+              0,
+              0
+            ],
+            [
+              1,
+              1
+            ]
+          ],
+          [
+            [
+              0,
+              0
+            ],
+            [
+              2,
+              0
+            ]
+          ],
+          [
+            [
+              0,
+              0
+            ],
+            [
+              1,
+              -1
+            ]
+          ]
+        ],
+        "ties": 1,
+        "tip_errors_squared": [
+          0,
+          0,
+          0
+        ],
+        "trials": 720,
+        "unmatched": 0
+      },
+      "S19": {
+        "columns": [
+          3,
+          4,
+          5
+        ],
+        "cube_edges": [
+          [
+            0,
+            128
+          ],
+          [
+            0,
+            64
+          ],
+          [
+            0,
+            32
+          ]
+        ],
+        "failure": null,
+        "junction_error": 0,
+        "loss": 0,
+        "segments": [
+          [
+            [
+              0,
+              0
+            ],
+            [
+              2,
+              0
+            ]
+          ],
+          [
+            [
+              0,
+              0
+            ],
+            [
+              1,
+              -1
+            ]
+          ],
+          [
+            [
+              0,
+              0
+            ],
+            [
+              0,
+              -2
+            ]
+          ]
+        ],
+        "ties": 1,
+        "tip_errors_squared": [
+          0,
+          0,
+          0
+        ],
+        "trials": 720,
+        "unmatched": 0
+      },
+      "S20": {
+        "columns": [
+          4,
+          5,
+          6
+        ],
+        "cube_edges": [
+          [
+            0,
+            64
+          ],
+          [
+            0,
+            32
+          ],
+          [
+            0,
+            16
+          ]
+        ],
+        "failure": null,
+        "junction_error": 0,
+        "loss": 0,
+        "segments": [
+          [
+            [
+              0,
+              0
+            ],
+            [
+              1,
+              -1
+            ]
+          ],
+          [
+            [
+              0,
+              0
+            ],
+            [
+              0,
+              -2
+            ]
+          ],
+          [
+            [
+              0,
+              0
+            ],
+            [
+              -1,
+              -1
+            ]
+          ]
+        ],
+        "ties": 1,
+        "tip_errors_squared": [
+          0,
+          0,
+          0
+        ],
+        "trials": 720,
+        "unmatched": 0
+      },
+      "S21": {
+        "columns": [
+          5,
+          6,
+          7
+        ],
+        "cube_edges": [
+          [
+            0,
+            32
+          ],
+          [
+            0,
+            16
+          ],
+          [
+            0,
+            8
+          ]
+        ],
+        "failure": null,
+        "junction_error": 0,
+        "loss": 0,
+        "segments": [
+          [
+            [
+              0,
+              0
+            ],
+            [
+              0,
+              -2
+            ]
+          ],
+          [
+            [
+              0,
+              0
+            ],
+            [
+              -1,
+              -1
+            ]
+          ],
+          [
+            [
+              0,
+              0
+            ],
+            [
+              -2,
+              0
+            ]
+          ]
+        ],
+        "ties": 1,
+        "tip_errors_squared": [
+          0,
+          0,
+          0
+        ],
+        "trials": 720,
+        "unmatched": 0
+      },
+      "S22": {
+        "columns": [
+          6,
+          7,
+          8
+        ],
+        "cube_edges": [
+          [
+            0,
+            16
+          ],
+          [
+            0,
+            8
+          ],
+          [
+            0,
+            4
+          ]
+        ],
+        "failure": null,
+        "junction_error": 0,
+        "loss": 0,
+        "segments": [
+          [
+            [
+              0,
+              0
+            ],
+            [
+              -1,
+              -1
+            ]
+          ],
+          [
+            [
+              0,
+              0
+            ],
+            [
+              -2,
+              0
+            ]
+          ],
+          [
+            [
+              0,
+              0
+            ],
+            [
+              -1,
+              1
+            ]
+          ]
+        ],
+        "ties": 1,
+        "tip_errors_squared": [
+          0,
+          0,
+          0
+        ],
+        "trials": 720,
+        "unmatched": 0
+      },
+      "S23": {
+        "columns": [
+          7,
+          8,
+          1
+        ],
+        "cube_edges": [
+          [
+            0,
+            8
+          ],
+          [
+            0,
+            4
+          ],
+          [
+            0,
+            512
+          ]
+        ],
+        "failure": null,
+        "junction_error": 0,
+        "loss": 0,
+        "segments": [
+          [
+            [
+              0,
+              0
+            ],
+            [
+              -2,
+              0
+            ]
+          ],
+          [
+            [
+              0,
+              0
+            ],
+            [
+              -1,
+              1
+            ]
+          ],
+          [
+            [
+              0,
+              0
+            ],
+            [
+              0,
+              2
+            ]
+          ]
+        ],
+        "ties": 1,
+        "tip_errors_squared": [
+          0,
+          0,
+          0
+        ],
+        "trials": 720,
+        "unmatched": 0
+      },
+      "S24": {
+        "columns": [
+          8,
+          1,
+          2
+        ],
+        "cube_edges": [
+          [
+            0,
+            4
+          ],
+          [
+            0,
+            512
+          ],
+          [
+            0,
+            256
+          ]
+        ],
+        "failure": null,
+        "junction_error": 0,
+        "loss": 0,
+        "segments": [
+          [
+            [
+              0,
+              0
+            ],
+            [
+              -1,
+              1
+            ]
+          ],
+          [
+            [
+              0,
+              0
+            ],
+            [
+              0,
+              2
+            ]
+          ],
+          [
+            [
+              0,
+              0
+            ],
+            [
+              1,
+              1
+            ]
+          ]
+        ],
+        "ties": 1,
+        "tip_errors_squared": [
+          0,
+          0,
+          0
+        ],
+        "trials": 720,
+        "unmatched": 0
+      },
+      "S25": {
+        "columns": [
+          1,
+          9
+        ],
+        "cube_edges": [
+          [
+            0,
+            512
+          ],
+          [
+            0,
+            2
+          ]
+        ],
+        "failure": null,
+        "junction_error": 0,
+        "loss": 0,
+        "segments": [
+          [
+            [
+              0,
+              0
+            ],
+            [
+              0,
+              2
+            ]
+          ],
+          [
+            [
+              0,
+              0
+            ],
+            [
+              2,
+              1
+            ]
+          ]
+        ],
+        "ties": 1,
+        "tip_errors_squared": [
+          0,
+          0
+        ],
+        "trials": 90,
+        "unmatched": 0
+      },
+      "S26": {
+        "columns": [
+          1,
+          10
+        ],
+        "cube_edges": [
+          [
+            0,
+            512
+          ],
+          [
+            0,
+            1
+          ]
+        ],
+        "failure": null,
+        "junction_error": 0,
+        "loss": 0,
+        "segments": [
+          [
+            [
+              0,
+              0
+            ],
+            [
+              0,
+              2
+            ]
+          ],
+          [
+            [
+              0,
+              0
+            ],
+            [
+              -2,
+              1
+            ]
+          ]
+        ],
+        "ties": 1,
+        "tip_errors_squared": [
+          0,
+          0
+        ],
+        "trials": 90,
+        "unmatched": 0
+      }
+    },
+    "edges": 5120,
+    "exact": 26,
+    "failures": [],
+    "loss": 0,
+    "penalized": 20,
+    "training": {
+      "alignment_parameters": 0,
+      "lock": "ef54cf10ac3df366ea4ae68e5b03e119414f9e0fe746c7998cca91a6bfa5ad3e",
+      "matrix": [
+        [
+          0,
+          1,
+          2,
+          1,
+          0,
+          -1,
+          -2,
+          -1,
+          2,
+          -2
+        ],
+        [
+          2,
+          1,
+          0,
+          -1,
+          -2,
+          -1,
+          0,
+          1,
+          1,
+          1
+        ]
+      ],
+      "model": "Q10",
+      "parameters": 20,
+      "training": "d177b4090fe01a8a57fe238dbb0db6e3481e93aacf2e35e9ef9e497dfb4621b1"
+    },
+    "trials": 6740,
+    "vertices": 1024
+  },
+  "Q8": {
+    "admissible": 8,
+    "cases": {
+      "S01": {
+        "columns": [
+          1
+        ],
+        "cube_edges": [
+          [
+            0,
+            128
+          ]
+        ],
+        "failure": null,
+        "junction_error": 0,
+        "loss": 0,
+        "segments": [
+          [
+            [
+              0,
+              0
+            ],
+            [
+              0,
+              2
+            ]
+          ]
+        ],
+        "ties": 1,
+        "tip_errors_squared": [
+          0
+        ],
+        "trials": 8,
+        "unmatched": 0
+      },
+      "S02": {
+        "columns": [
+          2
+        ],
+        "cube_edges": [
+          [
+            0,
+            64
+          ]
+        ],
+        "failure": null,
+        "junction_error": 0,
+        "loss": 0,
+        "segments": [
+          [
+            [
+              0,
+              0
+            ],
+            [
+              1,
+              1
+            ]
+          ]
+        ],
+        "ties": 1,
+        "tip_errors_squared": [
+          0
+        ],
+        "trials": 8,
+        "unmatched": 0
+      },
+      "S03": {
+        "columns": [
+          3
+        ],
+        "cube_edges": [
+          [
+            0,
+            32
+          ]
+        ],
+        "failure": null,
+        "junction_error": 0,
+        "loss": 0,
+        "segments": [
+          [
+            [
+              0,
+              0
+            ],
+            [
+              2,
+              0
+            ]
+          ]
+        ],
+        "ties": 1,
+        "tip_errors_squared": [
+          0
+        ],
+        "trials": 8,
+        "unmatched": 0
+      },
+      "S04": {
+        "columns": [
+          4
+        ],
+        "cube_edges": [
+          [
+            0,
+            16
+          ]
+        ],
+        "failure": null,
+        "junction_error": 0,
+        "loss": 0,
+        "segments": [
+          [
+            [
+              0,
+              0
+            ],
+            [
+              1,
+              -1
+            ]
+          ]
+        ],
+        "ties": 1,
+        "tip_errors_squared": [
+          0
+        ],
+        "trials": 8,
+        "unmatched": 0
+      },
+      "S05": {
+        "columns": [
+          5
+        ],
+        "cube_edges": [
+          [
+            0,
+            8
+          ]
+        ],
+        "failure": null,
+        "junction_error": 0,
+        "loss": 0,
+        "segments": [
+          [
+            [
+              0,
+              0
+            ],
+            [
+              0,
+              -2
+            ]
+          ]
+        ],
+        "ties": 1,
+        "tip_errors_squared": [
+          0
+        ],
+        "trials": 8,
+        "unmatched": 0
+      },
+      "S06": {
+        "columns": [
+          6
+        ],
+        "cube_edges": [
+          [
+            0,
+            4
+          ]
+        ],
+        "failure": null,
+        "junction_error": 0,
+        "loss": 0,
+        "segments": [
+          [
+            [
+              0,
+              0
+            ],
+            [
+              -1,
+              -1
+            ]
+          ]
+        ],
+        "ties": 1,
+        "tip_errors_squared": [
+          0
+        ],
+        "trials": 8,
+        "unmatched": 0
+      },
+      "S07": {
+        "columns": [
+          7
+        ],
+        "cube_edges": [
+          [
+            0,
+            2
+          ]
+        ],
+        "failure": null,
+        "junction_error": 0,
+        "loss": 0,
+        "segments": [
+          [
+            [
+              0,
+              0
+            ],
+            [
+              -2,
+              0
+            ]
+          ]
+        ],
+        "ties": 1,
+        "tip_errors_squared": [
+          0
+        ],
+        "trials": 8,
+        "unmatched": 0
+      },
+      "S08": {
+        "columns": [
+          8
+        ],
+        "cube_edges": [
+          [
+            0,
+            1
+          ]
+        ],
+        "failure": null,
+        "junction_error": 0,
+        "loss": 0,
+        "segments": [
+          [
+            [
+              0,
+              0
+            ],
+            [
+              -1,
+              1
+            ]
+          ]
+        ],
+        "ties": 1,
+        "tip_errors_squared": [
+          0
+        ],
+        "trials": 8,
+        "unmatched": 0
+      },
+      "S09": {
+        "columns": [
+          1,
+          2
+        ],
+        "cube_edges": [
+          [
+            0,
+            128
+          ],
+          [
+            0,
+            64
+          ]
+        ],
+        "failure": null,
+        "junction_error": 0,
+        "loss": 0,
+        "segments": [
+          [
+            [
+              0,
+              0
+            ],
+            [
+              0,
+              2
+            ]
+          ],
+          [
+            [
+              0,
+              0
+            ],
+            [
+              1,
+              1
+            ]
+          ]
+        ],
+        "ties": 1,
+        "tip_errors_squared": [
+          0,
+          0
+        ],
+        "trials": 56,
+        "unmatched": 0
+      },
+      "S10": {
+        "columns": [
+          2,
+          3
+        ],
+        "cube_edges": [
+          [
+            0,
+            64
+          ],
+          [
+            0,
+            32
+          ]
+        ],
+        "failure": null,
+        "junction_error": 0,
+        "loss": 0,
+        "segments": [
+          [
+            [
+              0,
+              0
+            ],
+            [
+              1,
+              1
+            ]
+          ],
+          [
+            [
+              0,
+              0
+            ],
+            [
+              2,
+              0
+            ]
+          ]
+        ],
+        "ties": 1,
+        "tip_errors_squared": [
+          0,
+          0
+        ],
+        "trials": 56,
+        "unmatched": 0
+      },
+      "S11": {
+        "columns": [
+          3,
+          4
+        ],
+        "cube_edges": [
+          [
+            0,
+            32
+          ],
+          [
+            0,
+            16
+          ]
+        ],
+        "failure": null,
+        "junction_error": 0,
+        "loss": 0,
+        "segments": [
+          [
+            [
+              0,
+              0
+            ],
+            [
+              2,
+              0
+            ]
+          ],
+          [
+            [
+              0,
+              0
+            ],
+            [
+              1,
+              -1
+            ]
+          ]
+        ],
+        "ties": 1,
+        "tip_errors_squared": [
+          0,
+          0
+        ],
+        "trials": 56,
+        "unmatched": 0
+      },
+      "S12": {
+        "columns": [
+          4,
+          5
+        ],
+        "cube_edges": [
+          [
+            0,
+            16
+          ],
+          [
+            0,
+            8
+          ]
+        ],
+        "failure": null,
+        "junction_error": 0,
+        "loss": 0,
+        "segments": [
+          [
+            [
+              0,
+              0
+            ],
+            [
+              1,
+              -1
+            ]
+          ],
+          [
+            [
+              0,
+              0
+            ],
+            [
+              0,
+              -2
+            ]
+          ]
+        ],
+        "ties": 1,
+        "tip_errors_squared": [
+          0,
+          0
+        ],
+        "trials": 56,
+        "unmatched": 0
+      },
+      "S13": {
+        "columns": [
+          5,
+          6
+        ],
+        "cube_edges": [
+          [
+            0,
+            8
+          ],
+          [
+            0,
+            4
+          ]
+        ],
+        "failure": null,
+        "junction_error": 0,
+        "loss": 0,
+        "segments": [
+          [
+            [
+              0,
+              0
+            ],
+            [
+              0,
+              -2
+            ]
+          ],
+          [
+            [
+              0,
+              0
+            ],
+            [
+              -1,
+              -1
+            ]
+          ]
+        ],
+        "ties": 1,
+        "tip_errors_squared": [
+          0,
+          0
+        ],
+        "trials": 56,
+        "unmatched": 0
+      },
+      "S14": {
+        "columns": [
+          6,
+          7
+        ],
+        "cube_edges": [
+          [
+            0,
+            4
+          ],
+          [
+            0,
+            2
+          ]
+        ],
+        "failure": null,
+        "junction_error": 0,
+        "loss": 0,
+        "segments": [
+          [
+            [
+              0,
+              0
+            ],
+            [
+              -1,
+              -1
+            ]
+          ],
+          [
+            [
+              0,
+              0
+            ],
+            [
+              -2,
+              0
+            ]
+          ]
+        ],
+        "ties": 1,
+        "tip_errors_squared": [
+          0,
+          0
+        ],
+        "trials": 56,
+        "unmatched": 0
+      },
+      "S15": {
+        "columns": [
+          7,
+          8
+        ],
+        "cube_edges": [
+          [
+            0,
+            2
+          ],
+          [
+            0,
+            1
+          ]
+        ],
+        "failure": null,
+        "junction_error": 0,
+        "loss": 0,
+        "segments": [
+          [
+            [
+              0,
+              0
+            ],
+            [
+              -2,
+              0
+            ]
+          ],
+          [
+            [
+              0,
+              0
+            ],
+            [
+              -1,
+              1
+            ]
+          ]
+        ],
+        "ties": 1,
+        "tip_errors_squared": [
+          0,
+          0
+        ],
+        "trials": 56,
+        "unmatched": 0
+      },
+      "S16": {
+        "columns": [
+          8,
+          1
+        ],
+        "cube_edges": [
+          [
+            0,
+            1
+          ],
+          [
+            0,
+            128
+          ]
+        ],
+        "failure": null,
+        "junction_error": 0,
+        "loss": 0,
+        "segments": [
+          [
+            [
+              0,
+              0
+            ],
+            [
+              -1,
+              1
+            ]
+          ],
+          [
+            [
+              0,
+              0
+            ],
+            [
+              0,
+              2
+            ]
+          ]
+        ],
+        "ties": 1,
+        "tip_errors_squared": [
+          0,
+          0
+        ],
+        "trials": 56,
+        "unmatched": 0
+      },
+      "S17": {
+        "columns": [
+          1,
+          2,
+          3
+        ],
+        "cube_edges": [
+          [
+            0,
+            128
+          ],
+          [
+            0,
+            64
+          ],
+          [
+            0,
+            32
+          ]
+        ],
+        "failure": null,
+        "junction_error": 0,
+        "loss": 0,
+        "segments": [
+          [
+            [
+              0,
+              0
+            ],
+            [
+              0,
+              2
+            ]
+          ],
+          [
+            [
+              0,
+              0
+            ],
+            [
+              1,
+              1
+            ]
+          ],
+          [
+            [
+              0,
+              0
+            ],
+            [
+              2,
+              0
+            ]
+          ]
+        ],
+        "ties": 1,
+        "tip_errors_squared": [
+          0,
+          0,
+          0
+        ],
+        "trials": 336,
+        "unmatched": 0
+      },
+      "S18": {
+        "columns": [
+          2,
+          3,
+          4
+        ],
+        "cube_edges": [
+          [
+            0,
+            64
+          ],
+          [
+            0,
+            32
+          ],
+          [
+            0,
+            16
+          ]
+        ],
+        "failure": null,
+        "junction_error": 0,
+        "loss": 0,
+        "segments": [
+          [
+            [
+              0,
+              0
+            ],
+            [
+              1,
+              1
+            ]
+          ],
+          [
+            [
+              0,
+              0
+            ],
+            [
+              2,
+              0
+            ]
+          ],
+          [
+            [
+              0,
+              0
+            ],
+            [
+              1,
+              -1
+            ]
+          ]
+        ],
+        "ties": 1,
+        "tip_errors_squared": [
+          0,
+          0,
+          0
+        ],
+        "trials": 336,
+        "unmatched": 0
+      },
+      "S19": {
+        "columns": [
+          3,
+          4,
+          5
+        ],
+        "cube_edges": [
+          [
+            0,
+            32
+          ],
+          [
+            0,
+            16
+          ],
+          [
+            0,
+            8
+          ]
+        ],
+        "failure": null,
+        "junction_error": 0,
+        "loss": 0,
+        "segments": [
+          [
+            [
+              0,
+              0
+            ],
+            [
+              2,
+              0
+            ]
+          ],
+          [
+            [
+              0,
+              0
+            ],
+            [
+              1,
+              -1
+            ]
+          ],
+          [
+            [
+              0,
+              0
+            ],
+            [
+              0,
+              -2
+            ]
+          ]
+        ],
+        "ties": 1,
+        "tip_errors_squared": [
+          0,
+          0,
+          0
+        ],
+        "trials": 336,
+        "unmatched": 0
+      },
+      "S20": {
+        "columns": [
+          4,
+          5,
+          6
+        ],
+        "cube_edges": [
+          [
+            0,
+            16
+          ],
+          [
+            0,
+            8
+          ],
+          [
+            0,
+            4
+          ]
+        ],
+        "failure": null,
+        "junction_error": 0,
+        "loss": 0,
+        "segments": [
+          [
+            [
+              0,
+              0
+            ],
+            [
+              1,
+              -1
+            ]
+          ],
+          [
+            [
+              0,
+              0
+            ],
+            [
+              0,
+              -2
+            ]
+          ],
+          [
+            [
+              0,
+              0
+            ],
+            [
+              -1,
+              -1
+            ]
+          ]
+        ],
+        "ties": 1,
+        "tip_errors_squared": [
+          0,
+          0,
+          0
+        ],
+        "trials": 336,
+        "unmatched": 0
+      },
+      "S21": {
+        "columns": [
+          5,
+          6,
+          7
+        ],
+        "cube_edges": [
+          [
+            0,
+            8
+          ],
+          [
+            0,
+            4
+          ],
+          [
+            0,
+            2
+          ]
+        ],
+        "failure": null,
+        "junction_error": 0,
+        "loss": 0,
+        "segments": [
+          [
+            [
+              0,
+              0
+            ],
+            [
+              0,
+              -2
+            ]
+          ],
+          [
+            [
+              0,
+              0
+            ],
+            [
+              -1,
+              -1
+            ]
+          ],
+          [
+            [
+              0,
+              0
+            ],
+            [
+              -2,
+              0
+            ]
+          ]
+        ],
+        "ties": 1,
+        "tip_errors_squared": [
+          0,
+          0,
+          0
+        ],
+        "trials": 336,
+        "unmatched": 0
+      },
+      "S22": {
+        "columns": [
+          6,
+          7,
+          8
+        ],
+        "cube_edges": [
+          [
+            0,
+            4
+          ],
+          [
+            0,
+            2
+          ],
+          [
+            0,
+            1
+          ]
+        ],
+        "failure": null,
+        "junction_error": 0,
+        "loss": 0,
+        "segments": [
+          [
+            [
+              0,
+              0
+            ],
+            [
+              -1,
+              -1
+            ]
+          ],
+          [
+            [
+              0,
+              0
+            ],
+            [
+              -2,
+              0
+            ]
+          ],
+          [
+            [
+              0,
+              0
+            ],
+            [
+              -1,
+              1
+            ]
+          ]
+        ],
+        "ties": 1,
+        "tip_errors_squared": [
+          0,
+          0,
+          0
+        ],
+        "trials": 336,
+        "unmatched": 0
+      },
+      "S23": {
+        "columns": [
+          7,
+          8,
+          1
+        ],
+        "cube_edges": [
+          [
+            0,
+            2
+          ],
+          [
+            0,
+            1
+          ],
+          [
+            0,
+            128
+          ]
+        ],
+        "failure": null,
+        "junction_error": 0,
+        "loss": 0,
+        "segments": [
+          [
+            [
+              0,
+              0
+            ],
+            [
+              -2,
+              0
+            ]
+          ],
+          [
+            [
+              0,
+              0
+            ],
+            [
+              -1,
+              1
+            ]
+          ],
+          [
+            [
+              0,
+              0
+            ],
+            [
+              0,
+              2
+            ]
+          ]
+        ],
+        "ties": 1,
+        "tip_errors_squared": [
+          0,
+          0,
+          0
+        ],
+        "trials": 336,
+        "unmatched": 0
+      },
+      "S24": {
+        "columns": [
+          8,
+          1,
+          2
+        ],
+        "cube_edges": [
+          [
+            0,
+            1
+          ],
+          [
+            0,
+            128
+          ],
+          [
+            0,
+            64
+          ]
+        ],
+        "failure": null,
+        "junction_error": 0,
+        "loss": 0,
+        "segments": [
+          [
+            [
+              0,
+              0
+            ],
+            [
+              -1,
+              1
+            ]
+          ],
+          [
+            [
+              0,
+              0
+            ],
+            [
+              0,
+              2
+            ]
+          ],
+          [
+            [
+              0,
+              0
+            ],
+            [
+              1,
+              1
+            ]
+          ]
+        ],
+        "ties": 1,
+        "tip_errors_squared": [
+          0,
+          0,
+          0
+        ],
+        "trials": 336,
+        "unmatched": 0
+      },
+      "S25": {
+        "columns": [
+          1,
+          2
+        ],
+        "cube_edges": [
+          [
+            0,
+            128
+          ],
+          [
+            0,
+            64
+          ]
+        ],
+        "failure": null,
+        "junction_error": 0,
+        "loss": 1,
+        "segments": [
+          [
+            [
+              0,
+              0
+            ],
+            [
+              0,
+              2
+            ]
+          ],
+          [
+            [
+              0,
+              0
+            ],
+            [
+              1,
+              1
+            ]
+          ]
+        ],
+        "ties": 2,
+        "tip_errors_squared": [
+          0,
+          1
+        ],
+        "trials": 56,
+        "unmatched": 0
+      },
+      "S26": {
+        "columns": [
+          1,
+          7
+        ],
+        "cube_edges": [
+          [
+            0,
+            128
+          ],
+          [
+            0,
+            2
+          ]
+        ],
+        "failure": null,
+        "junction_error": 0,
+        "loss": 1,
+        "segments": [
+          [
+            [
+              0,
+              0
+            ],
+            [
+              0,
+              2
+            ]
+          ],
+          [
+            [
+              0,
+              0
+            ],
+            [
+              -2,
+              0
+            ]
+          ]
+        ],
+        "ties": 2,
+        "tip_errors_squared": [
+          0,
+          1
+        ],
+        "trials": 56,
+        "unmatched": 0
+      }
+    },
+    "edges": 1024,
+    "exact": 24,
+    "failures": [],
+    "loss": 2,
+    "penalized": 18,
+    "training": {
+      "alignment_parameters": 0,
+      "lock": "b4e6cf6cf359537bc6c0470f5cf455609f3a2bb43b5e9de393f206f074878fbf",
+      "matrix": [
+        [
+          0,
+          1,
+          2,
+          1,
+          0,
+          -1,
+          -2,
+          -1
+        ],
+        [
+          2,
+          1,
+          0,
+          -1,
+          -2,
+          -1,
+          0,
+          1
+        ]
+      ],
+      "model": "Q8",
+      "parameters": 16,
+      "training": "d177b4090fe01a8a57fe238dbb0db6e3481e93aacf2e35e9ef9e497dfb4621b1"
+    },
+    "trials": 3312,
+    "vertices": 256
+  },
+  "Q9": {
+    "admissible": 9,
+    "cases": {
+      "S01": {
+        "columns": [
+          1
+        ],
+        "cube_edges": [
+          [
+            0,
+            256
+          ]
+        ],
+        "failure": null,
+        "junction_error": 0,
+        "loss": 0,
+        "segments": [
+          [
+            [
+              0,
+              0
+            ],
+            [
+              0,
+              2
+            ]
+          ]
+        ],
+        "ties": 1,
+        "tip_errors_squared": [
+          0
+        ],
+        "trials": 9,
+        "unmatched": 0
+      },
+      "S02": {
+        "columns": [
+          2
+        ],
+        "cube_edges": [
+          [
+            0,
+            128
+          ]
+        ],
+        "failure": null,
+        "junction_error": 0,
+        "loss": 0,
+        "segments": [
+          [
+            [
+              0,
+              0
+            ],
+            [
+              1,
+              1
+            ]
+          ]
+        ],
+        "ties": 1,
+        "tip_errors_squared": [
+          0
+        ],
+        "trials": 9,
+        "unmatched": 0
+      },
+      "S03": {
+        "columns": [
+          3
+        ],
+        "cube_edges": [
+          [
+            0,
+            64
+          ]
+        ],
+        "failure": null,
+        "junction_error": 0,
+        "loss": 0,
+        "segments": [
+          [
+            [
+              0,
+              0
+            ],
+            [
+              2,
+              0
+            ]
+          ]
+        ],
+        "ties": 1,
+        "tip_errors_squared": [
+          0
+        ],
+        "trials": 9,
+        "unmatched": 0
+      },
+      "S04": {
+        "columns": [
+          4
+        ],
+        "cube_edges": [
+          [
+            0,
+            32
+          ]
+        ],
+        "failure": null,
+        "junction_error": 0,
+        "loss": 0,
+        "segments": [
+          [
+            [
+              0,
+              0
+            ],
+            [
+              1,
+              -1
+            ]
+          ]
+        ],
+        "ties": 1,
+        "tip_errors_squared": [
+          0
+        ],
+        "trials": 9,
+        "unmatched": 0
+      },
+      "S05": {
+        "columns": [
+          5
+        ],
+        "cube_edges": [
+          [
+            0,
+            16
+          ]
+        ],
+        "failure": null,
+        "junction_error": 0,
+        "loss": 0,
+        "segments": [
+          [
+            [
+              0,
+              0
+            ],
+            [
+              0,
+              -2
+            ]
+          ]
+        ],
+        "ties": 1,
+        "tip_errors_squared": [
+          0
+        ],
+        "trials": 9,
+        "unmatched": 0
+      },
+      "S06": {
+        "columns": [
+          6
+        ],
+        "cube_edges": [
+          [
+            0,
+            8
+          ]
+        ],
+        "failure": null,
+        "junction_error": 0,
+        "loss": 0,
+        "segments": [
+          [
+            [
+              0,
+              0
+            ],
+            [
+              -1,
+              -1
+            ]
+          ]
+        ],
+        "ties": 1,
+        "tip_errors_squared": [
+          0
+        ],
+        "trials": 9,
+        "unmatched": 0
+      },
+      "S07": {
+        "columns": [
+          7
+        ],
+        "cube_edges": [
+          [
+            0,
+            4
+          ]
+        ],
+        "failure": null,
+        "junction_error": 0,
+        "loss": 0,
+        "segments": [
+          [
+            [
+              0,
+              0
+            ],
+            [
+              -2,
+              0
+            ]
+          ]
+        ],
+        "ties": 1,
+        "tip_errors_squared": [
+          0
+        ],
+        "trials": 9,
+        "unmatched": 0
+      },
+      "S08": {
+        "columns": [
+          8
+        ],
+        "cube_edges": [
+          [
+            0,
+            2
+          ]
+        ],
+        "failure": null,
+        "junction_error": 0,
+        "loss": 0,
+        "segments": [
+          [
+            [
+              0,
+              0
+            ],
+            [
+              -1,
+              1
+            ]
+          ]
+        ],
+        "ties": 1,
+        "tip_errors_squared": [
+          0
+        ],
+        "trials": 9,
+        "unmatched": 0
+      },
+      "S09": {
+        "columns": [
+          1,
+          2
+        ],
+        "cube_edges": [
+          [
+            0,
+            256
+          ],
+          [
+            0,
+            128
+          ]
+        ],
+        "failure": null,
+        "junction_error": 0,
+        "loss": 0,
+        "segments": [
+          [
+            [
+              0,
+              0
+            ],
+            [
+              0,
+              2
+            ]
+          ],
+          [
+            [
+              0,
+              0
+            ],
+            [
+              1,
+              1
+            ]
+          ]
+        ],
+        "ties": 1,
+        "tip_errors_squared": [
+          0,
+          0
+        ],
+        "trials": 72,
+        "unmatched": 0
+      },
+      "S10": {
+        "columns": [
+          2,
+          3
+        ],
+        "cube_edges": [
+          [
+            0,
+            128
+          ],
+          [
+            0,
+            64
+          ]
+        ],
+        "failure": null,
+        "junction_error": 0,
+        "loss": 0,
+        "segments": [
+          [
+            [
+              0,
+              0
+            ],
+            [
+              1,
+              1
+            ]
+          ],
+          [
+            [
+              0,
+              0
+            ],
+            [
+              2,
+              0
+            ]
+          ]
+        ],
+        "ties": 1,
+        "tip_errors_squared": [
+          0,
+          0
+        ],
+        "trials": 72,
+        "unmatched": 0
+      },
+      "S11": {
+        "columns": [
+          3,
+          4
+        ],
+        "cube_edges": [
+          [
+            0,
+            64
+          ],
+          [
+            0,
+            32
+          ]
+        ],
+        "failure": null,
+        "junction_error": 0,
+        "loss": 0,
+        "segments": [
+          [
+            [
+              0,
+              0
+            ],
+            [
+              2,
+              0
+            ]
+          ],
+          [
+            [
+              0,
+              0
+            ],
+            [
+              1,
+              -1
+            ]
+          ]
+        ],
+        "ties": 1,
+        "tip_errors_squared": [
+          0,
+          0
+        ],
+        "trials": 72,
+        "unmatched": 0
+      },
+      "S12": {
+        "columns": [
+          4,
+          5
+        ],
+        "cube_edges": [
+          [
+            0,
+            32
+          ],
+          [
+            0,
+            16
+          ]
+        ],
+        "failure": null,
+        "junction_error": 0,
+        "loss": 0,
+        "segments": [
+          [
+            [
+              0,
+              0
+            ],
+            [
+              1,
+              -1
+            ]
+          ],
+          [
+            [
+              0,
+              0
+            ],
+            [
+              0,
+              -2
+            ]
+          ]
+        ],
+        "ties": 1,
+        "tip_errors_squared": [
+          0,
+          0
+        ],
+        "trials": 72,
+        "unmatched": 0
+      },
+      "S13": {
+        "columns": [
+          5,
+          6
+        ],
+        "cube_edges": [
+          [
+            0,
+            16
+          ],
+          [
+            0,
+            8
+          ]
+        ],
+        "failure": null,
+        "junction_error": 0,
+        "loss": 0,
+        "segments": [
+          [
+            [
+              0,
+              0
+            ],
+            [
+              0,
+              -2
+            ]
+          ],
+          [
+            [
+              0,
+              0
+            ],
+            [
+              -1,
+              -1
+            ]
+          ]
+        ],
+        "ties": 1,
+        "tip_errors_squared": [
+          0,
+          0
+        ],
+        "trials": 72,
+        "unmatched": 0
+      },
+      "S14": {
+        "columns": [
+          6,
+          7
+        ],
+        "cube_edges": [
+          [
+            0,
+            8
+          ],
+          [
+            0,
+            4
+          ]
+        ],
+        "failure": null,
+        "junction_error": 0,
+        "loss": 0,
+        "segments": [
+          [
+            [
+              0,
+              0
+            ],
+            [
+              -1,
+              -1
+            ]
+          ],
+          [
+            [
+              0,
+              0
+            ],
+            [
+              -2,
+              0
+            ]
+          ]
+        ],
+        "ties": 1,
+        "tip_errors_squared": [
+          0,
+          0
+        ],
+        "trials": 72,
+        "unmatched": 0
+      },
+      "S15": {
+        "columns": [
+          7,
+          8
+        ],
+        "cube_edges": [
+          [
+            0,
+            4
+          ],
+          [
+            0,
+            2
+          ]
+        ],
+        "failure": null,
+        "junction_error": 0,
+        "loss": 0,
+        "segments": [
+          [
+            [
+              0,
+              0
+            ],
+            [
+              -2,
+              0
+            ]
+          ],
+          [
+            [
+              0,
+              0
+            ],
+            [
+              -1,
+              1
+            ]
+          ]
+        ],
+        "ties": 1,
+        "tip_errors_squared": [
+          0,
+          0
+        ],
+        "trials": 72,
+        "unmatched": 0
+      },
+      "S16": {
+        "columns": [
+          8,
+          1
+        ],
+        "cube_edges": [
+          [
+            0,
+            2
+          ],
+          [
+            0,
+            256
+          ]
+        ],
+        "failure": null,
+        "junction_error": 0,
+        "loss": 0,
+        "segments": [
+          [
+            [
+              0,
+              0
+            ],
+            [
+              -1,
+              1
+            ]
+          ],
+          [
+            [
+              0,
+              0
+            ],
+            [
+              0,
+              2
+            ]
+          ]
+        ],
+        "ties": 1,
+        "tip_errors_squared": [
+          0,
+          0
+        ],
+        "trials": 72,
+        "unmatched": 0
+      },
+      "S17": {
+        "columns": [
+          1,
+          2,
+          3
+        ],
+        "cube_edges": [
+          [
+            0,
+            256
+          ],
+          [
+            0,
+            128
+          ],
+          [
+            0,
+            64
+          ]
+        ],
+        "failure": null,
+        "junction_error": 0,
+        "loss": 0,
+        "segments": [
+          [
+            [
+              0,
+              0
+            ],
+            [
+              0,
+              2
+            ]
+          ],
+          [
+            [
+              0,
+              0
+            ],
+            [
+              1,
+              1
+            ]
+          ],
+          [
+            [
+              0,
+              0
+            ],
+            [
+              2,
+              0
+            ]
+          ]
+        ],
+        "ties": 1,
+        "tip_errors_squared": [
+          0,
+          0,
+          0
+        ],
+        "trials": 504,
+        "unmatched": 0
+      },
+      "S18": {
+        "columns": [
+          2,
+          3,
+          4
+        ],
+        "cube_edges": [
+          [
+            0,
+            128
+          ],
+          [
+            0,
+            64
+          ],
+          [
+            0,
+            32
+          ]
+        ],
+        "failure": null,
+        "junction_error": 0,
+        "loss": 0,
+        "segments": [
+          [
+            [
+              0,
+              0
+            ],
+            [
+              1,
+              1
+            ]
+          ],
+          [
+            [
+              0,
+              0
+            ],
+            [
+              2,
+              0
+            ]
+          ],
+          [
+            [
+              0,
+              0
+            ],
+            [
+              1,
+              -1
+            ]
+          ]
+        ],
+        "ties": 1,
+        "tip_errors_squared": [
+          0,
+          0,
+          0
+        ],
+        "trials": 504,
+        "unmatched": 0
+      },
+      "S19": {
+        "columns": [
+          3,
+          4,
+          5
+        ],
+        "cube_edges": [
+          [
+            0,
+            64
+          ],
+          [
+            0,
+            32
+          ],
+          [
+            0,
+            16
+          ]
+        ],
+        "failure": null,
+        "junction_error": 0,
+        "loss": 0,
+        "segments": [
+          [
+            [
+              0,
+              0
+            ],
+            [
+              2,
+              0
+            ]
+          ],
+          [
+            [
+              0,
+              0
+            ],
+            [
+              1,
+              -1
+            ]
+          ],
+          [
+            [
+              0,
+              0
+            ],
+            [
+              0,
+              -2
+            ]
+          ]
+        ],
+        "ties": 1,
+        "tip_errors_squared": [
+          0,
+          0,
+          0
+        ],
+        "trials": 504,
+        "unmatched": 0
+      },
+      "S20": {
+        "columns": [
+          4,
+          5,
+          6
+        ],
+        "cube_edges": [
+          [
+            0,
+            32
+          ],
+          [
+            0,
+            16
+          ],
+          [
+            0,
+            8
+          ]
+        ],
+        "failure": null,
+        "junction_error": 0,
+        "loss": 0,
+        "segments": [
+          [
+            [
+              0,
+              0
+            ],
+            [
+              1,
+              -1
+            ]
+          ],
+          [
+            [
+              0,
+              0
+            ],
+            [
+              0,
+              -2
+            ]
+          ],
+          [
+            [
+              0,
+              0
+            ],
+            [
+              -1,
+              -1
+            ]
+          ]
+        ],
+        "ties": 1,
+        "tip_errors_squared": [
+          0,
+          0,
+          0
+        ],
+        "trials": 504,
+        "unmatched": 0
+      },
+      "S21": {
+        "columns": [
+          5,
+          6,
+          7
+        ],
+        "cube_edges": [
+          [
+            0,
+            16
+          ],
+          [
+            0,
+            8
+          ],
+          [
+            0,
+            4
+          ]
+        ],
+        "failure": null,
+        "junction_error": 0,
+        "loss": 0,
+        "segments": [
+          [
+            [
+              0,
+              0
+            ],
+            [
+              0,
+              -2
+            ]
+          ],
+          [
+            [
+              0,
+              0
+            ],
+            [
+              -1,
+              -1
+            ]
+          ],
+          [
+            [
+              0,
+              0
+            ],
+            [
+              -2,
+              0
+            ]
+          ]
+        ],
+        "ties": 1,
+        "tip_errors_squared": [
+          0,
+          0,
+          0
+        ],
+        "trials": 504,
+        "unmatched": 0
+      },
+      "S22": {
+        "columns": [
+          6,
+          7,
+          8
+        ],
+        "cube_edges": [
+          [
+            0,
+            8
+          ],
+          [
+            0,
+            4
+          ],
+          [
+            0,
+            2
+          ]
+        ],
+        "failure": null,
+        "junction_error": 0,
+        "loss": 0,
+        "segments": [
+          [
+            [
+              0,
+              0
+            ],
+            [
+              -1,
+              -1
+            ]
+          ],
+          [
+            [
+              0,
+              0
+            ],
+            [
+              -2,
+              0
+            ]
+          ],
+          [
+            [
+              0,
+              0
+            ],
+            [
+              -1,
+              1
+            ]
+          ]
+        ],
+        "ties": 1,
+        "tip_errors_squared": [
+          0,
+          0,
+          0
+        ],
+        "trials": 504,
+        "unmatched": 0
+      },
+      "S23": {
+        "columns": [
+          7,
+          8,
+          1
+        ],
+        "cube_edges": [
+          [
+            0,
+            4
+          ],
+          [
+            0,
+            2
+          ],
+          [
+            0,
+            256
+          ]
+        ],
+        "failure": null,
+        "junction_error": 0,
+        "loss": 0,
+        "segments": [
+          [
+            [
+              0,
+              0
+            ],
+            [
+              -2,
+              0
+            ]
+          ],
+          [
+            [
+              0,
+              0
+            ],
+            [
+              -1,
+              1
+            ]
+          ],
+          [
+            [
+              0,
+              0
+            ],
+            [
+              0,
+              2
+            ]
+          ]
+        ],
+        "ties": 1,
+        "tip_errors_squared": [
+          0,
+          0,
+          0
+        ],
+        "trials": 504,
+        "unmatched": 0
+      },
+      "S24": {
+        "columns": [
+          8,
+          1,
+          2
+        ],
+        "cube_edges": [
+          [
+            0,
+            2
+          ],
+          [
+            0,
+            256
+          ],
+          [
+            0,
+            128
+          ]
+        ],
+        "failure": null,
+        "junction_error": 0,
+        "loss": 0,
+        "segments": [
+          [
+            [
+              0,
+              0
+            ],
+            [
+              -1,
+              1
+            ]
+          ],
+          [
+            [
+              0,
+              0
+            ],
+            [
+              0,
+              2
+            ]
+          ],
+          [
+            [
+              0,
+              0
+            ],
+            [
+              1,
+              1
+            ]
+          ]
+        ],
+        "ties": 1,
+        "tip_errors_squared": [
+          0,
+          0,
+          0
+        ],
+        "trials": 504,
+        "unmatched": 0
+      },
+      "S25": {
+        "columns": [
+          1,
+          9
+        ],
+        "cube_edges": [
+          [
+            0,
+            256
+          ],
+          [
+            0,
+            1
+          ]
+        ],
+        "failure": null,
+        "junction_error": 0,
+        "loss": 0,
+        "segments": [
+          [
+            [
+              0,
+              0
+            ],
+            [
+              0,
+              2
+            ]
+          ],
+          [
+            [
+              0,
+              0
+            ],
+            [
+              2,
+              1
+            ]
+          ]
+        ],
+        "ties": 1,
+        "tip_errors_squared": [
+          0,
+          0
+        ],
+        "trials": 72,
+        "unmatched": 0
+      },
+      "S26": {
+        "columns": [
+          1,
+          7
+        ],
+        "cube_edges": [
+          [
+            0,
+            256
+          ],
+          [
+            0,
+            4
+          ]
+        ],
+        "failure": null,
+        "junction_error": 0,
+        "loss": 1,
+        "segments": [
+          [
+            [
+              0,
+              0
+            ],
+            [
+              0,
+              2
+            ]
+          ],
+          [
+            [
+              0,
+              0
+            ],
+            [
+              -2,
+              0
+            ]
+          ]
+        ],
+        "ties": 2,
+        "tip_errors_squared": [
+          0,
+          1
+        ],
+        "trials": 72,
+        "unmatched": 0
+      }
+    },
+    "edges": 2304,
+    "exact": 25,
+    "failures": [],
+    "loss": 1,
+    "penalized": 19,
+    "training": {
+      "alignment_parameters": 0,
+      "lock": "71e024ca4938afbdd37a5e8105ff8c899bf8bfa11bae9c1e178528dd74d75340",
+      "matrix": [
+        [
+          0,
+          1,
+          2,
+          1,
+          0,
+          -1,
+          -2,
+          -1,
+          2
+        ],
+        [
+          2,
+          1,
+          0,
+          -1,
+          -2,
+          -1,
+          0,
+          1,
+          1
+        ]
+      ],
+      "model": "Q9",
+      "parameters": 18,
+      "training": "d177b4090fe01a8a57fe238dbb0db6e3481e93aacf2e35e9ef9e497dfb4621b1"
+    },
+    "trials": 4824,
+    "vertices": 512
+  },
+  "plane": {
+    "admissible": 9,
+    "cases": {
+      "S01": {
+        "columns": [
+          1
+        ],
+        "cube_edges": null,
+        "failure": null,
+        "junction_error": 0,
+        "loss": 0,
+        "segments": [
+          [
+            [
+              0,
+              0
+            ],
+            [
+              0,
+              2
+            ]
+          ]
+        ],
+        "ties": 1,
+        "tip_errors_squared": [
+          0
+        ],
+        "trials": 9,
+        "unmatched": 0
+      },
+      "S02": {
+        "columns": [
+          2
+        ],
+        "cube_edges": null,
+        "failure": null,
+        "junction_error": 0,
+        "loss": 0,
+        "segments": [
+          [
+            [
+              0,
+              0
+            ],
+            [
+              1,
+              1
+            ]
+          ]
+        ],
+        "ties": 1,
+        "tip_errors_squared": [
+          0
+        ],
+        "trials": 9,
+        "unmatched": 0
+      },
+      "S03": {
+        "columns": [
+          3
+        ],
+        "cube_edges": null,
+        "failure": null,
+        "junction_error": 0,
+        "loss": 0,
+        "segments": [
+          [
+            [
+              0,
+              0
+            ],
+            [
+              2,
+              0
+            ]
+          ]
+        ],
+        "ties": 1,
+        "tip_errors_squared": [
+          0
+        ],
+        "trials": 9,
+        "unmatched": 0
+      },
+      "S04": {
+        "columns": [
+          4
+        ],
+        "cube_edges": null,
+        "failure": null,
+        "junction_error": 0,
+        "loss": 0,
+        "segments": [
+          [
+            [
+              0,
+              0
+            ],
+            [
+              1,
+              -1
+            ]
+          ]
+        ],
+        "ties": 1,
+        "tip_errors_squared": [
+          0
+        ],
+        "trials": 9,
+        "unmatched": 0
+      },
+      "S05": {
+        "columns": [
+          5
+        ],
+        "cube_edges": null,
+        "failure": null,
+        "junction_error": 0,
+        "loss": 0,
+        "segments": [
+          [
+            [
+              0,
+              0
+            ],
+            [
+              0,
+              -2
+            ]
+          ]
+        ],
+        "ties": 1,
+        "tip_errors_squared": [
+          0
+        ],
+        "trials": 9,
+        "unmatched": 0
+      },
+      "S06": {
+        "columns": [
+          6
+        ],
+        "cube_edges": null,
+        "failure": null,
+        "junction_error": 0,
+        "loss": 0,
+        "segments": [
+          [
+            [
+              0,
+              0
+            ],
+            [
+              -1,
+              -1
+            ]
+          ]
+        ],
+        "ties": 1,
+        "tip_errors_squared": [
+          0
+        ],
+        "trials": 9,
+        "unmatched": 0
+      },
+      "S07": {
+        "columns": [
+          7
+        ],
+        "cube_edges": null,
+        "failure": null,
+        "junction_error": 0,
+        "loss": 0,
+        "segments": [
+          [
+            [
+              0,
+              0
+            ],
+            [
+              -2,
+              0
+            ]
+          ]
+        ],
+        "ties": 1,
+        "tip_errors_squared": [
+          0
+        ],
+        "trials": 9,
+        "unmatched": 0
+      },
+      "S08": {
+        "columns": [
+          8
+        ],
+        "cube_edges": null,
+        "failure": null,
+        "junction_error": 0,
+        "loss": 0,
+        "segments": [
+          [
+            [
+              0,
+              0
+            ],
+            [
+              -1,
+              1
+            ]
+          ]
+        ],
+        "ties": 1,
+        "tip_errors_squared": [
+          0
+        ],
+        "trials": 9,
+        "unmatched": 0
+      },
+      "S09": {
+        "columns": [
+          1,
+          2
+        ],
+        "cube_edges": null,
+        "failure": null,
+        "junction_error": 0,
+        "loss": 0,
+        "segments": [
+          [
+            [
+              0,
+              0
+            ],
+            [
+              0,
+              2
+            ]
+          ],
+          [
+            [
+              0,
+              0
+            ],
+            [
+              1,
+              1
+            ]
+          ]
+        ],
+        "ties": 1,
+        "tip_errors_squared": [
+          0,
+          0
+        ],
+        "trials": 72,
+        "unmatched": 0
+      },
+      "S10": {
+        "columns": [
+          2,
+          3
+        ],
+        "cube_edges": null,
+        "failure": null,
+        "junction_error": 0,
+        "loss": 0,
+        "segments": [
+          [
+            [
+              0,
+              0
+            ],
+            [
+              1,
+              1
+            ]
+          ],
+          [
+            [
+              0,
+              0
+            ],
+            [
+              2,
+              0
+            ]
+          ]
+        ],
+        "ties": 1,
+        "tip_errors_squared": [
+          0,
+          0
+        ],
+        "trials": 72,
+        "unmatched": 0
+      },
+      "S11": {
+        "columns": [
+          3,
+          4
+        ],
+        "cube_edges": null,
+        "failure": null,
+        "junction_error": 0,
+        "loss": 0,
+        "segments": [
+          [
+            [
+              0,
+              0
+            ],
+            [
+              2,
+              0
+            ]
+          ],
+          [
+            [
+              0,
+              0
+            ],
+            [
+              1,
+              -1
+            ]
+          ]
+        ],
+        "ties": 1,
+        "tip_errors_squared": [
+          0,
+          0
+        ],
+        "trials": 72,
+        "unmatched": 0
+      },
+      "S12": {
+        "columns": [
+          4,
+          5
+        ],
+        "cube_edges": null,
+        "failure": null,
+        "junction_error": 0,
+        "loss": 0,
+        "segments": [
+          [
+            [
+              0,
+              0
+            ],
+            [
+              1,
+              -1
+            ]
+          ],
+          [
+            [
+              0,
+              0
+            ],
+            [
+              0,
+              -2
+            ]
+          ]
+        ],
+        "ties": 1,
+        "tip_errors_squared": [
+          0,
+          0
+        ],
+        "trials": 72,
+        "unmatched": 0
+      },
+      "S13": {
+        "columns": [
+          5,
+          6
+        ],
+        "cube_edges": null,
+        "failure": null,
+        "junction_error": 0,
+        "loss": 0,
+        "segments": [
+          [
+            [
+              0,
+              0
+            ],
+            [
+              0,
+              -2
+            ]
+          ],
+          [
+            [
+              0,
+              0
+            ],
+            [
+              -1,
+              -1
+            ]
+          ]
+        ],
+        "ties": 1,
+        "tip_errors_squared": [
+          0,
+          0
+        ],
+        "trials": 72,
+        "unmatched": 0
+      },
+      "S14": {
+        "columns": [
+          6,
+          7
+        ],
+        "cube_edges": null,
+        "failure": null,
+        "junction_error": 0,
+        "loss": 0,
+        "segments": [
+          [
+            [
+              0,
+              0
+            ],
+            [
+              -1,
+              -1
+            ]
+          ],
+          [
+            [
+              0,
+              0
+            ],
+            [
+              -2,
+              0
+            ]
+          ]
+        ],
+        "ties": 1,
+        "tip_errors_squared": [
+          0,
+          0
+        ],
+        "trials": 72,
+        "unmatched": 0
+      },
+      "S15": {
+        "columns": [
+          7,
+          8
+        ],
+        "cube_edges": null,
+        "failure": null,
+        "junction_error": 0,
+        "loss": 0,
+        "segments": [
+          [
+            [
+              0,
+              0
+            ],
+            [
+              -2,
+              0
+            ]
+          ],
+          [
+            [
+              0,
+              0
+            ],
+            [
+              -1,
+              1
+            ]
+          ]
+        ],
+        "ties": 1,
+        "tip_errors_squared": [
+          0,
+          0
+        ],
+        "trials": 72,
+        "unmatched": 0
+      },
+      "S16": {
+        "columns": [
+          8,
+          1
+        ],
+        "cube_edges": null,
+        "failure": null,
+        "junction_error": 0,
+        "loss": 0,
+        "segments": [
+          [
+            [
+              0,
+              0
+            ],
+            [
+              -1,
+              1
+            ]
+          ],
+          [
+            [
+              0,
+              0
+            ],
+            [
+              0,
+              2
+            ]
+          ]
+        ],
+        "ties": 1,
+        "tip_errors_squared": [
+          0,
+          0
+        ],
+        "trials": 72,
+        "unmatched": 0
+      },
+      "S17": {
+        "columns": [
+          1,
+          2,
+          3
+        ],
+        "cube_edges": null,
+        "failure": null,
+        "junction_error": 0,
+        "loss": 0,
+        "segments": [
+          [
+            [
+              0,
+              0
+            ],
+            [
+              0,
+              2
+            ]
+          ],
+          [
+            [
+              0,
+              0
+            ],
+            [
+              1,
+              1
+            ]
+          ],
+          [
+            [
+              0,
+              0
+            ],
+            [
+              2,
+              0
+            ]
+          ]
+        ],
+        "ties": 1,
+        "tip_errors_squared": [
+          0,
+          0,
+          0
+        ],
+        "trials": 504,
+        "unmatched": 0
+      },
+      "S18": {
+        "columns": [
+          2,
+          3,
+          4
+        ],
+        "cube_edges": null,
+        "failure": null,
+        "junction_error": 0,
+        "loss": 0,
+        "segments": [
+          [
+            [
+              0,
+              0
+            ],
+            [
+              1,
+              1
+            ]
+          ],
+          [
+            [
+              0,
+              0
+            ],
+            [
+              2,
+              0
+            ]
+          ],
+          [
+            [
+              0,
+              0
+            ],
+            [
+              1,
+              -1
+            ]
+          ]
+        ],
+        "ties": 1,
+        "tip_errors_squared": [
+          0,
+          0,
+          0
+        ],
+        "trials": 504,
+        "unmatched": 0
+      },
+      "S19": {
+        "columns": [
+          3,
+          4,
+          5
+        ],
+        "cube_edges": null,
+        "failure": null,
+        "junction_error": 0,
+        "loss": 0,
+        "segments": [
+          [
+            [
+              0,
+              0
+            ],
+            [
+              2,
+              0
+            ]
+          ],
+          [
+            [
+              0,
+              0
+            ],
+            [
+              1,
+              -1
+            ]
+          ],
+          [
+            [
+              0,
+              0
+            ],
+            [
+              0,
+              -2
+            ]
+          ]
+        ],
+        "ties": 1,
+        "tip_errors_squared": [
+          0,
+          0,
+          0
+        ],
+        "trials": 504,
+        "unmatched": 0
+      },
+      "S20": {
+        "columns": [
+          4,
+          5,
+          6
+        ],
+        "cube_edges": null,
+        "failure": null,
+        "junction_error": 0,
+        "loss": 0,
+        "segments": [
+          [
+            [
+              0,
+              0
+            ],
+            [
+              1,
+              -1
+            ]
+          ],
+          [
+            [
+              0,
+              0
+            ],
+            [
+              0,
+              -2
+            ]
+          ],
+          [
+            [
+              0,
+              0
+            ],
+            [
+              -1,
+              -1
+            ]
+          ]
+        ],
+        "ties": 1,
+        "tip_errors_squared": [
+          0,
+          0,
+          0
+        ],
+        "trials": 504,
+        "unmatched": 0
+      },
+      "S21": {
+        "columns": [
+          5,
+          6,
+          7
+        ],
+        "cube_edges": null,
+        "failure": null,
+        "junction_error": 0,
+        "loss": 0,
+        "segments": [
+          [
+            [
+              0,
+              0
+            ],
+            [
+              0,
+              -2
+            ]
+          ],
+          [
+            [
+              0,
+              0
+            ],
+            [
+              -1,
+              -1
+            ]
+          ],
+          [
+            [
+              0,
+              0
+            ],
+            [
+              -2,
+              0
+            ]
+          ]
+        ],
+        "ties": 1,
+        "tip_errors_squared": [
+          0,
+          0,
+          0
+        ],
+        "trials": 504,
+        "unmatched": 0
+      },
+      "S22": {
+        "columns": [
+          6,
+          7,
+          8
+        ],
+        "cube_edges": null,
+        "failure": null,
+        "junction_error": 0,
+        "loss": 0,
+        "segments": [
+          [
+            [
+              0,
+              0
+            ],
+            [
+              -1,
+              -1
+            ]
+          ],
+          [
+            [
+              0,
+              0
+            ],
+            [
+              -2,
+              0
+            ]
+          ],
+          [
+            [
+              0,
+              0
+            ],
+            [
+              -1,
+              1
+            ]
+          ]
+        ],
+        "ties": 1,
+        "tip_errors_squared": [
+          0,
+          0,
+          0
+        ],
+        "trials": 504,
+        "unmatched": 0
+      },
+      "S23": {
+        "columns": [
+          7,
+          8,
+          1
+        ],
+        "cube_edges": null,
+        "failure": null,
+        "junction_error": 0,
+        "loss": 0,
+        "segments": [
+          [
+            [
+              0,
+              0
+            ],
+            [
+              -2,
+              0
+            ]
+          ],
+          [
+            [
+              0,
+              0
+            ],
+            [
+              -1,
+              1
+            ]
+          ],
+          [
+            [
+              0,
+              0
+            ],
+            [
+              0,
+              2
+            ]
+          ]
+        ],
+        "ties": 1,
+        "tip_errors_squared": [
+          0,
+          0,
+          0
+        ],
+        "trials": 504,
+        "unmatched": 0
+      },
+      "S24": {
+        "columns": [
+          8,
+          1,
+          2
+        ],
+        "cube_edges": null,
+        "failure": null,
+        "junction_error": 0,
+        "loss": 0,
+        "segments": [
+          [
+            [
+              0,
+              0
+            ],
+            [
+              -1,
+              1
+            ]
+          ],
+          [
+            [
+              0,
+              0
+            ],
+            [
+              0,
+              2
+            ]
+          ],
+          [
+            [
+              0,
+              0
+            ],
+            [
+              1,
+              1
+            ]
+          ]
+        ],
+        "ties": 1,
+        "tip_errors_squared": [
+          0,
+          0,
+          0
+        ],
+        "trials": 504,
+        "unmatched": 0
+      },
+      "S25": {
+        "columns": [
+          1,
+          9
+        ],
+        "cube_edges": null,
+        "failure": null,
+        "junction_error": 0,
+        "loss": 0,
+        "segments": [
+          [
+            [
+              0,
+              0
+            ],
+            [
+              0,
+              2
+            ]
+          ],
+          [
+            [
+              0,
+              0
+            ],
+            [
+              2,
+              1
+            ]
+          ]
+        ],
+        "ties": 1,
+        "tip_errors_squared": [
+          0,
+          0
+        ],
+        "trials": 72,
+        "unmatched": 0
+      },
+      "S26": {
+        "columns": [
+          1,
+          7
+        ],
+        "cube_edges": null,
+        "failure": null,
+        "junction_error": 0,
+        "loss": 1,
+        "segments": [
+          [
+            [
+              0,
+              0
+            ],
+            [
+              0,
+              2
+            ]
+          ],
+          [
+            [
+              0,
+              0
+            ],
+            [
+              -2,
+              0
+            ]
+          ]
+        ],
+        "ties": 2,
+        "tip_errors_squared": [
+          0,
+          1
+        ],
+        "trials": 72,
+        "unmatched": 0
+      }
+    },
+    "edges": null,
+    "exact": 25,
+    "failures": [],
+    "loss": 1,
+    "penalized": 19,
+    "training": {
+      "alignment_parameters": 0,
+      "lock": "8b58bba2681b9a4774f1dabda0a81089c8308b4b2752e266c587b85090b5a637",
+      "matrix": [
+        [
+          0,
+          1,
+          2,
+          1,
+          0,
+          -1,
+          -2,
+          -1,
+          2
+        ],
+        [
+          2,
+          1,
+          0,
+          -1,
+          -2,
+          -1,
+          0,
+          1,
+          1
+        ]
+      ],
+      "model": "plane",
+      "parameters": 18,
+      "training": "d177b4090fe01a8a57fe238dbb0db6e3481e93aacf2e35e9ef9e497dfb4621b1"
+    },
+    "trials": 4824,
+    "vertices": null
+  }
+}

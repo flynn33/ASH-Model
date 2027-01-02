@@ -1,0 +1,25 @@
+identity_id,machine_readings,reading_ids,primary,reason
+EF-F,4,A/G88-A-01|B/G88-A-01|C/G88-A-01|D/G88-A-01,excluded,development readings only
+EF-U,0,,excluded,no machine reading in development
+EF-TH,0,,excluded,no machine reading in development
+EF-A,0,,excluded,no machine reading in development
+EF-R,0,,excluded,no machine reading in development
+EF-K,2,C/G88-A-06|D/G88-A-06,excluded,development readings only
+EF-G,12,A/G88-A-07|B/G88-A-07|C/G88-A-07|D/G88-A-07|G/VG207-R-07|H/VG207-R-07|I/K-07|I/V-07|J/K-07|J/V-07|K/VG207-R-07|L/VG207-R-07,excluded,development readings only
+EF-W,0,,excluded,no machine reading in development
+EF-H,2,C/G88-A-09|D/G88-A-09,excluded,development readings only
+EF-N,2,C/G88-A-10|D/G88-A-10,excluded,development readings only
+EF-I,4,A/G88-A-11|B/G88-A-11|C/G88-A-11|D/G88-A-11,excluded,development readings only
+EF-J,4,G/VG207-R-12|H/VG207-R-12|K/VG207-R-12|L/VG207-R-12,excluded,development readings only
+EF-IH,0,,excluded,no machine reading in development
+EF-P,0,,excluded,no machine reading in development
+EF-Z,0,,excluded,no machine reading in development
+EF-S,0,,excluded,no machine reading in development
+EF-T,10,E/G88-A-17|F/G88-A-17|G/VG207-R-17|H/VG207-R-17|I/K-17|I/V-17|J/K-17|J/V-17|K/VG207-R-17|L/VG207-R-17,excluded,development readings only
+EF-B,0,,excluded,no machine reading in development
+EF-E,0,,excluded,no machine reading in development
+EF-M,2,C/G88-A-20|D/G88-A-20,excluded,development readings only
+EF-L,0,,excluded,no machine reading in development
+EF-NG,2,E/G88-A-22|F/G88-A-22,excluded,development readings only
+EF-D,6,E/G88-A-23|F/G88-A-23|G/VG207-R-24|H/VG207-R-24|K/VG207-R-24|L/VG207-R-24,excluded,development readings only
+EF-O,2,E/G88-A-24|F/G88-A-24,excluded,development readings only

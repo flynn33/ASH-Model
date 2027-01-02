@@ -21,7 +21,7 @@ def payload(bits):
 
 
 def rays(lines, *, origin=ORIGIN, unit=1, ambiguous=False):
-    if ambiguous or not lines:
+    if ambiguous:
         raise ValueError("ambiguous or empty drawing")
     if type(unit) not in (int, Fraction) or unit <= 0:
         raise ValueError("positive rational bar unit required")
@@ -37,6 +37,8 @@ def rays(lines, *, origin=ORIGIN, unit=1, ambiguous=False):
         if tip not in TIPS or tip in result:
             raise ValueError("unknown or duplicate ray")
         result.add(TIPS[TIPS.index(tip)])
+    if not result:
+        raise ValueError("empty drawing")
     return result
 
 

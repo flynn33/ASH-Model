@@ -1,0 +1,1671 @@
+{
+  "comparison": {
+    "N": 74,
+    "S": 16,
+    "designs": 30,
+    "eligible": [
+      [
+        "S01",
+        "S10"
+      ],
+      [
+        "S01",
+        "S11"
+      ],
+      [
+        "S01",
+        "S12"
+      ],
+      [
+        "S01",
+        "S13"
+      ],
+      [
+        "S01",
+        "S14"
+      ],
+      [
+        "S01",
+        "S18"
+      ],
+      [
+        "S01",
+        "S19"
+      ],
+      [
+        "S01",
+        "S20"
+      ],
+      [
+        "S01",
+        "S21"
+      ],
+      [
+        "S02",
+        "S11"
+      ],
+      [
+        "S02",
+        "S12"
+      ],
+      [
+        "S02",
+        "S13"
+      ],
+      [
+        "S02",
+        "S14"
+      ],
+      [
+        "S02",
+        "S19"
+      ],
+      [
+        "S02",
+        "S20"
+      ],
+      [
+        "S02",
+        "S21"
+      ],
+      [
+        "S03",
+        "S09"
+      ],
+      [
+        "S03",
+        "S12"
+      ],
+      [
+        "S03",
+        "S13"
+      ],
+      [
+        "S03",
+        "S14"
+      ],
+      [
+        "S03",
+        "S20"
+      ],
+      [
+        "S03",
+        "S21"
+      ],
+      [
+        "S04",
+        "S09"
+      ],
+      [
+        "S04",
+        "S10"
+      ],
+      [
+        "S04",
+        "S13"
+      ],
+      [
+        "S04",
+        "S14"
+      ],
+      [
+        "S04",
+        "S17"
+      ],
+      [
+        "S04",
+        "S21"
+      ],
+      [
+        "S05",
+        "S09"
+      ],
+      [
+        "S05",
+        "S10"
+      ],
+      [
+        "S05",
+        "S11"
+      ],
+      [
+        "S05",
+        "S14"
+      ],
+      [
+        "S05",
+        "S17"
+      ],
+      [
+        "S05",
+        "S18"
+      ],
+      [
+        "S06",
+        "S09"
+      ],
+      [
+        "S06",
+        "S10"
+      ],
+      [
+        "S06",
+        "S11"
+      ],
+      [
+        "S06",
+        "S12"
+      ],
+      [
+        "S06",
+        "S17"
+      ],
+      [
+        "S06",
+        "S18"
+      ],
+      [
+        "S06",
+        "S19"
+      ],
+      [
+        "S07",
+        "S09"
+      ],
+      [
+        "S07",
+        "S10"
+      ],
+      [
+        "S07",
+        "S11"
+      ],
+      [
+        "S07",
+        "S12"
+      ],
+      [
+        "S07",
+        "S13"
+      ],
+      [
+        "S07",
+        "S17"
+      ],
+      [
+        "S07",
+        "S18"
+      ],
+      [
+        "S07",
+        "S19"
+      ],
+      [
+        "S07",
+        "S20"
+      ],
+      [
+        "S09",
+        "S11"
+      ],
+      [
+        "S09",
+        "S12"
+      ],
+      [
+        "S09",
+        "S13"
+      ],
+      [
+        "S09",
+        "S14"
+      ],
+      [
+        "S09",
+        "S18"
+      ],
+      [
+        "S10",
+        "S12"
+      ],
+      [
+        "S10",
+        "S13"
+      ],
+      [
+        "S10",
+        "S14"
+      ],
+      [
+        "S10",
+        "S19"
+      ],
+      [
+        "S11",
+        "S13"
+      ],
+      [
+        "S11",
+        "S14"
+      ],
+      [
+        "S11",
+        "S17"
+      ],
+      [
+        "S11",
+        "S20"
+      ],
+      [
+        "S12",
+        "S14"
+      ],
+      [
+        "S12",
+        "S18"
+      ],
+      [
+        "S12",
+        "S21"
+      ],
+      [
+        "S13",
+        "S19"
+      ],
+      [
+        "S14",
+        "S20"
+      ],
+      [
+        "S15",
+        "S24"
+      ],
+      [
+        "S16",
+        "S22"
+      ],
+      [
+        "S17",
+        "S19"
+      ],
+      [
+        "S18",
+        "S20"
+      ],
+      [
+        "S19",
+        "S21"
+      ],
+      [
+        "S22",
+        "S24"
+      ]
+    ],
+    "excess": "6/5",
+    "exclusions": {
+      "bit 8": 108,
+      "k=1": 28,
+      "k=2": 51,
+      "k=5": 12,
+      "k=6": 3
+    },
+    "histogram": {
+      "13": 672,
+      "14": 1680,
+      "15": 1344,
+      "16": 1008,
+      "18": 336
+    },
+    "input_sha256": "cf90cae93d2e5c5f7182402a79b68fe3aa997d3a0c2211d35df68cad4aaa38df",
+    "mean": "74/5",
+    "permutations": 5040,
+    "rate": "8/37",
+    "rate_excess": "3/185",
+    "status": "informative",
+    "tail_count": 1344,
+    "ties": 1008,
+    "upper_tail": "4/15"
+  },
+  "construction": {
+    "distinct_drawings": 171,
+    "distinct_states": 171,
+    "overlays": {
+      "cancel": {
+        "distinct": 156,
+        "drawable": 276,
+        "repeated_outputs": 80
+      },
+      "union": {
+        "distinct": 148,
+        "drawable": 276,
+        "repeated_outputs": 32
+      }
+    },
+    "paths": 480,
+    "trials": {
+      "add": {
+        "decoder rejection": 144
+      },
+      "displace": {
+        "unrepresentable": 48
+      },
+      "remove": {
+        "decoder rejection": 40,
+        "unrepresentable": 8
+      },
+      "stored": {
+        "unique": 216
+      }
+    },
+    "undrawable_paths": 0
+  },
+  "graph_fits": {
+    "colored": {
+      "fit": 24,
+      "tested": 24
+    },
+    "cyclic": {
+      "fit": 24,
+      "tested": 24
+    },
+    "uncolored": {
+      "fit": 24,
+      "tested": 24
+    }
+  },
+  "groups": {
+    "groups": [
+      {
+        "S": 0,
+        "collisions": [],
+        "ids": [
+          "S01",
+          "S02",
+          "S03",
+          "S04",
+          "S05",
+          "S06",
+          "S07",
+          "S08"
+        ],
+        "incompatible": [
+          [
+            "S01",
+            "S02"
+          ],
+          [
+            "S01",
+            "S03"
+          ],
+          [
+            "S01",
+            "S04"
+          ],
+          [
+            "S01",
+            "S05"
+          ],
+          [
+            "S01",
+            "S06"
+          ],
+          [
+            "S01",
+            "S07"
+          ],
+          [
+            "S01",
+            "S08"
+          ],
+          [
+            "S02",
+            "S03"
+          ],
+          [
+            "S02",
+            "S04"
+          ],
+          [
+            "S02",
+            "S05"
+          ],
+          [
+            "S02",
+            "S06"
+          ],
+          [
+            "S02",
+            "S07"
+          ],
+          [
+            "S02",
+            "S08"
+          ],
+          [
+            "S03",
+            "S04"
+          ],
+          [
+            "S03",
+            "S05"
+          ],
+          [
+            "S03",
+            "S06"
+          ],
+          [
+            "S03",
+            "S07"
+          ],
+          [
+            "S03",
+            "S08"
+          ],
+          [
+            "S04",
+            "S05"
+          ],
+          [
+            "S04",
+            "S06"
+          ],
+          [
+            "S04",
+            "S07"
+          ],
+          [
+            "S04",
+            "S08"
+          ],
+          [
+            "S05",
+            "S06"
+          ],
+          [
+            "S05",
+            "S07"
+          ],
+          [
+            "S05",
+            "S08"
+          ],
+          [
+            "S06",
+            "S07"
+          ],
+          [
+            "S06",
+            "S08"
+          ],
+          [
+            "S07",
+            "S08"
+          ]
+        ],
+        "measured": 8,
+        "missing_by_translate": {
+          "000000011": [
+            "001111011",
+            "010110111",
+            "011001111",
+            "100101111",
+            "101010111",
+            "110011011",
+            "111100011"
+          ],
+          "000000101": [
+            "001111101",
+            "010110001",
+            "011001001",
+            "100101001",
+            "101010001",
+            "110011101",
+            "111100101"
+          ],
+          "000001001": [
+            "001110001",
+            "010111101",
+            "011000101",
+            "100100101",
+            "101011101",
+            "110010001",
+            "111101001"
+          ],
+          "000010001": [
+            "001101001",
+            "010100101",
+            "011011101",
+            "100111101",
+            "101000101",
+            "110001001",
+            "111110001"
+          ],
+          "000100001": [
+            "001011001",
+            "010010101",
+            "011101101",
+            "100001101",
+            "101110101",
+            "110111001",
+            "111000001"
+          ],
+          "000101101": [
+            "000101101",
+            "001010101",
+            "010011001",
+            "011100001",
+            "101111001",
+            "110110101",
+            "111001101"
+          ],
+          "000110101": [
+            "000110101",
+            "001001101",
+            "011111001",
+            "100011001",
+            "101100001",
+            "110101101",
+            "111010101"
+          ],
+          "000111001": [
+            "000111001",
+            "010001101",
+            "011110101",
+            "100010101",
+            "101101101",
+            "110100001",
+            "111011001"
+          ]
+        },
+        "missing_positions": [],
+        "status": "refuted"
+      },
+      {
+        "S": 4,
+        "collisions": [],
+        "ids": [
+          "S09",
+          "S10",
+          "S11",
+          "S12",
+          "S13",
+          "S14",
+          "S15",
+          "S16"
+        ],
+        "incompatible": [
+          [
+            "S09",
+            "S10"
+          ],
+          [
+            "S09",
+            "S12"
+          ],
+          [
+            "S09",
+            "S14"
+          ],
+          [
+            "S09",
+            "S15"
+          ],
+          [
+            "S09",
+            "S16"
+          ],
+          [
+            "S10",
+            "S11"
+          ],
+          [
+            "S10",
+            "S12"
+          ],
+          [
+            "S10",
+            "S13"
+          ],
+          [
+            "S10",
+            "S15"
+          ],
+          [
+            "S10",
+            "S16"
+          ],
+          [
+            "S11",
+            "S12"
+          ],
+          [
+            "S11",
+            "S14"
+          ],
+          [
+            "S11",
+            "S15"
+          ],
+          [
+            "S11",
+            "S16"
+          ],
+          [
+            "S12",
+            "S13"
+          ],
+          [
+            "S12",
+            "S14"
+          ],
+          [
+            "S12",
+            "S15"
+          ],
+          [
+            "S12",
+            "S16"
+          ],
+          [
+            "S13",
+            "S14"
+          ],
+          [
+            "S13",
+            "S15"
+          ],
+          [
+            "S13",
+            "S16"
+          ],
+          [
+            "S14",
+            "S15"
+          ],
+          [
+            "S14",
+            "S16"
+          ],
+          [
+            "S15",
+            "S16"
+          ]
+        ],
+        "measured": 8,
+        "missing_by_translate": {
+          "000000110": [
+            "001111110",
+            "010110010",
+            "011001010",
+            "100101010",
+            "101010010",
+            "110011110",
+            "111100110"
+          ],
+          "000001100": [
+            "001110100",
+            "010111000",
+            "100100000",
+            "101011000",
+            "110010100",
+            "111101100"
+          ],
+          "000011000": [
+            "010101100",
+            "011010100",
+            "100110100",
+            "101001100",
+            "111111000"
+          ],
+          "000101110": [
+            "000101110",
+            "001010110",
+            "010011010",
+            "011100010",
+            "101111010",
+            "110110110",
+            "111001110"
+          ],
+          "000110000": [
+            "001001000",
+            "010000100",
+            "011111100",
+            "100011100",
+            "101100100",
+            "110101000",
+            "111010000"
+          ]
+        },
+        "missing_positions": [],
+        "status": "refuted"
+      },
+      {
+        "S": 0,
+        "collisions": [],
+        "ids": [
+          "S17",
+          "S18",
+          "S19",
+          "S20",
+          "S21",
+          "S22",
+          "S23",
+          "S24"
+        ],
+        "incompatible": [
+          [
+            "S17",
+            "S18"
+          ],
+          [
+            "S17",
+            "S19"
+          ],
+          [
+            "S17",
+            "S20"
+          ],
+          [
+            "S17",
+            "S21"
+          ],
+          [
+            "S17",
+            "S22"
+          ],
+          [
+            "S17",
+            "S23"
+          ],
+          [
+            "S17",
+            "S24"
+          ],
+          [
+            "S18",
+            "S19"
+          ],
+          [
+            "S18",
+            "S20"
+          ],
+          [
+            "S18",
+            "S21"
+          ],
+          [
+            "S18",
+            "S22"
+          ],
+          [
+            "S18",
+            "S23"
+          ],
+          [
+            "S18",
+            "S24"
+          ],
+          [
+            "S19",
+            "S20"
+          ],
+          [
+            "S19",
+            "S21"
+          ],
+          [
+            "S19",
+            "S22"
+          ],
+          [
+            "S19",
+            "S23"
+          ],
+          [
+            "S19",
+            "S24"
+          ],
+          [
+            "S20",
+            "S21"
+          ],
+          [
+            "S20",
+            "S22"
+          ],
+          [
+            "S20",
+            "S23"
+          ],
+          [
+            "S20",
+            "S24"
+          ],
+          [
+            "S21",
+            "S22"
+          ],
+          [
+            "S21",
+            "S23"
+          ],
+          [
+            "S21",
+            "S24"
+          ],
+          [
+            "S22",
+            "S23"
+          ],
+          [
+            "S22",
+            "S24"
+          ],
+          [
+            "S23",
+            "S24"
+          ]
+        ],
+        "measured": 8,
+        "missing_by_translate": {
+          "000001001": [
+            "000001001",
+            "010111101",
+            "011000101",
+            "100100101",
+            "101011101",
+            "110010001",
+            "111101001"
+          ],
+          "000001111": [
+            "001110111",
+            "010111011",
+            "011000011",
+            "100100011",
+            "101011011",
+            "110010111",
+            "111101111"
+          ],
+          "000011011": [
+            "000011011",
+            "001100011",
+            "010101111",
+            "011010111",
+            "100110111",
+            "101001111",
+            "111111011"
+          ],
+          "000011101": [
+            "001100101",
+            "010101001",
+            "011010001",
+            "100110001",
+            "101001001",
+            "110000101",
+            "111111101"
+          ],
+          "000100001": [
+            "000100001",
+            "001011001",
+            "010010101",
+            "011101101",
+            "100001101",
+            "101110101",
+            "110111001"
+          ],
+          "000101011": [
+            "000101011",
+            "001010011",
+            "010011111",
+            "011100111",
+            "101111111",
+            "110110011",
+            "111001011"
+          ],
+          "000101101": [
+            "000101101",
+            "001010101",
+            "010011001",
+            "100000001",
+            "101111001",
+            "110110101",
+            "111001101"
+          ],
+          "000111001": [
+            "001000001",
+            "010001101",
+            "011110101",
+            "100010101",
+            "101101101",
+            "110100001",
+            "111011001"
+          ]
+        },
+        "missing_positions": [],
+        "status": "refuted"
+      }
+    ],
+    "input_sha256": "1e169dbc2b7c7ca69fb056db0f175f6d6180677e38dc80680ae72885b9707c29",
+    "partial": {
+      "N": 84,
+      "S": 4,
+      "assignments": 9465511770,
+      "eligible_slots": [
+        8,
+        8,
+        8
+      ],
+      "histogram": {
+        "0": 413614080,
+        "1": 1893101760,
+        "2": 2952037440,
+        "3": 2384220960,
+        "4": 1209336480,
+        "5": 451463760,
+        "6": 132675840,
+        "7": 26587440,
+        "8": 2474010
+      },
+      "ties": 1209336480,
+      "upper_tail": "36097/187473"
+    },
+    "repeated_translates": [],
+    "status": "refuted"
+  },
+  "incidence": {
+    "N": 5,
+    "S": 1,
+    "covered_pairs": 3,
+    "designs": 30,
+    "distinct_lines": 1,
+    "excess": "0",
+    "exclusions": {
+      "arity": 8,
+      "unmapped segment": 3
+    },
+    "frequencies": [
+      {
+        "count": 1,
+        "hit": false,
+        "triple": [
+          1,
+          2,
+          3
+        ]
+      },
+      {
+        "count": 1,
+        "hit": false,
+        "triple": [
+          2,
+          3,
+          4
+        ]
+      },
+      {
+        "count": 1,
+        "hit": false,
+        "triple": [
+          3,
+          4,
+          5
+        ]
+      },
+      {
+        "count": 1,
+        "hit": false,
+        "triple": [
+          4,
+          5,
+          6
+        ]
+      },
+      {
+        "count": 1,
+        "hit": true,
+        "triple": [
+          5,
+          6,
+          7
+        ]
+      }
+    ],
+    "histogram": {
+      "0": 1008,
+      "1": 3024,
+      "2": 1008
+    },
+    "mean": "1",
+    "missing_lines": [
+      [
+        1,
+        2,
+        7
+      ],
+      [
+        1,
+        3,
+        6
+      ],
+      [
+        1,
+        4,
+        5
+      ],
+      [
+        2,
+        3,
+        5
+      ],
+      [
+        2,
+        4,
+        6
+      ],
+      [
+        3,
+        4,
+        7
+      ]
+    ],
+    "missing_pairs": [
+      [
+        1,
+        2
+      ],
+      [
+        1,
+        3
+      ],
+      [
+        1,
+        4
+      ],
+      [
+        1,
+        5
+      ],
+      [
+        1,
+        6
+      ],
+      [
+        1,
+        7
+      ],
+      [
+        2,
+        3
+      ],
+      [
+        2,
+        4
+      ],
+      [
+        2,
+        5
+      ],
+      [
+        2,
+        6
+      ],
+      [
+        2,
+        7
+      ],
+      [
+        3,
+        4
+      ],
+      [
+        3,
+        5
+      ],
+      [
+        3,
+        6
+      ],
+      [
+        3,
+        7
+      ],
+      [
+        4,
+        5
+      ],
+      [
+        4,
+        6
+      ],
+      [
+        4,
+        7
+      ]
+    ],
+    "permutations": 5040,
+    "rate": "1/5",
+    "rate_excess": "0",
+    "status": "informative",
+    "tail_count": 4032,
+    "ties": 3024,
+    "upper_tail": "4/5"
+  },
+  "inventory": {
+    "collision": 0,
+    "eligible": 74,
+    "missing": 0,
+    "other": 202
+  },
+  "labels": {
+    "agreement": {
+      "abstentions": 1,
+      "chance": "26/49",
+      "kappa": "16/23",
+      "paired": 7,
+      "raw": "6/7"
+    },
+    "consensus": {
+      "blue": {
+        "N": 1,
+        "S": 0,
+        "examples": 2,
+        "excess": "0",
+        "excluded": [],
+        "histogram": {
+          "0": 36
+        },
+        "mean": "0",
+        "rate": "0",
+        "rejected_operators": [
+          "4",
+          "5"
+        ],
+        "ties": 36,
+        "upper_tail": "1"
+      },
+      "green": {
+        "N": 0,
+        "S": 0,
+        "examples": 0,
+        "excluded": [],
+        "rate": null,
+        "rejected_operators": [],
+        "upper_tail": null
+      },
+      "red": {
+        "N": 3,
+        "S": 1,
+        "examples": 4,
+        "excess": "8/9",
+        "excluded": [
+          {
+            "examples": [
+              "0",
+              "2"
+            ],
+            "reason": "shared identity"
+          },
+          {
+            "examples": [
+              "0",
+              "3"
+            ],
+            "reason": "shared provenance"
+          },
+          {
+            "examples": [
+              "1",
+              "2"
+            ],
+            "reason": "shared identity"
+          }
+        ],
+        "histogram": {
+          "0": 32,
+          "1": 4
+        },
+        "mean": "1/9",
+        "rate": "1/3",
+        "rejected_operators": [
+          "2",
+          "3"
+        ],
+        "ties": 4,
+        "upper_tail": "1/9"
+      }
+    },
+    "label_sha256": "b41db1c4a92d41f1f00241df46e225e4fb8ad84dfc26f8d9e89a55152063491c",
+    "reader_sensitivity": {
+      "fixture-A": {
+        "blue": {
+          "N": 2,
+          "S": 0,
+          "examples": 3,
+          "rate": "0"
+        },
+        "green": {
+          "N": 0,
+          "S": 0,
+          "examples": 0,
+          "rate": null
+        },
+        "red": {
+          "N": 6,
+          "S": 1,
+          "examples": 5,
+          "rate": "1/6"
+        }
+      },
+      "fixture-B": {
+        "blue": {
+          "N": 2,
+          "S": 0,
+          "examples": 3,
+          "rate": "0"
+        },
+        "green": {
+          "N": 0,
+          "S": 0,
+          "examples": 0,
+          "rate": null
+        },
+        "red": {
+          "N": 3,
+          "S": 1,
+          "examples": 4,
+          "rate": "1/3"
+        }
+      }
+    },
+    "strata": {
+      "1": 3,
+      "2": 3,
+      "3": 1,
+      "4": 1
+    },
+    "undefined": {
+      "abstentions": 0,
+      "chance": "1",
+      "kappa": null,
+      "paired": 1,
+      "raw": "1"
+    }
+  },
+  "operators": {
+    "checks": {
+      "composition": 65536,
+      "inverse": 4096
+    },
+    "forecast_sha256": "830eda8dbeb654b095f4c383405674b790c00838407f61c160da3a14e7e5a8a3",
+    "negative": {
+      "difference": "101010010",
+      "message": null,
+      "status": "forbidden"
+    },
+    "positive": {
+      "difference": "101010100",
+      "message": "0010",
+      "status": "translation"
+    },
+    "transfer": {
+      "predicted": 3,
+      "scheduled": 6,
+      "shuffled_hits": {
+        "0": 1,
+        "2": 1
+      },
+      "state_hits": 2,
+      "trials": {
+        "copy": {
+          "reason": "dependent copy",
+          "status": "abstain"
+        },
+        "first": {
+          "answer": "101010100",
+          "candidates": [
+            "b",
+            "copy-b"
+          ],
+          "prediction": "101010100",
+          "status": "ambiguous"
+        },
+        "reverse": {
+          "reason": "reversal",
+          "status": "abstain"
+        },
+        "second": {
+          "answer": "101010111",
+          "candidates": [
+            "d"
+          ],
+          "prediction": "101010111",
+          "status": "unique"
+        },
+        "shared": {
+          "reason": "shared identity",
+          "status": "abstain"
+        },
+        "third": {
+          "answer": "000000000",
+          "candidates": [],
+          "prediction": "101010001",
+          "status": "miss"
+        }
+      },
+      "unique_hits": 1,
+      "upper_tail": "1/2"
+    },
+    "zero": {
+      "difference": "000000000",
+      "message": null,
+      "status": "collision"
+    }
+  },
+  "projections": {
+    "Q10": {
+      "admissible": 10,
+      "edges": 5120,
+      "exact": 26,
+      "failures": [],
+      "loss": 0,
+      "penalized": 20,
+      "training": {
+        "alignment_parameters": 0,
+        "lock": "ef54cf10ac3df366ea4ae68e5b03e119414f9e0fe746c7998cca91a6bfa5ad3e",
+        "matrix": [
+          [
+            0,
+            1,
+            2,
+            1,
+            0,
+            -1,
+            -2,
+            -1,
+            2,
+            -2
+          ],
+          [
+            2,
+            1,
+            0,
+            -1,
+            -2,
+            -1,
+            0,
+            1,
+            1,
+            1
+          ]
+        ],
+        "model": "Q10",
+        "parameters": 20,
+        "training": "d177b4090fe01a8a57fe238dbb0db6e3481e93aacf2e35e9ef9e497dfb4621b1"
+      },
+      "trials": 6740,
+      "vertices": 1024
+    },
+    "Q8": {
+      "admissible": 8,
+      "edges": 1024,
+      "exact": 24,
+      "failures": [],
+      "loss": 2,
+      "penalized": 18,
+      "training": {
+        "alignment_parameters": 0,
+        "lock": "b4e6cf6cf359537bc6c0470f5cf455609f3a2bb43b5e9de393f206f074878fbf",
+        "matrix": [
+          [
+            0,
+            1,
+            2,
+            1,
+            0,
+            -1,
+            -2,
+            -1
+          ],
+          [
+            2,
+            1,
+            0,
+            -1,
+            -2,
+            -1,
+            0,
+            1
+          ]
+        ],
+        "model": "Q8",
+        "parameters": 16,
+        "training": "d177b4090fe01a8a57fe238dbb0db6e3481e93aacf2e35e9ef9e497dfb4621b1"
+      },
+      "trials": 3312,
+      "vertices": 256
+    },
+    "Q9": {
+      "admissible": 9,
+      "edges": 2304,
+      "exact": 25,
+      "failures": [],
+      "loss": 1,
+      "penalized": 19,
+      "training": {
+        "alignment_parameters": 0,
+        "lock": "71e024ca4938afbdd37a5e8105ff8c899bf8bfa11bae9c1e178528dd74d75340",
+        "matrix": [
+          [
+            0,
+            1,
+            2,
+            1,
+            0,
+            -1,
+            -2,
+            -1,
+            2
+          ],
+          [
+            2,
+            1,
+            0,
+            -1,
+            -2,
+            -1,
+            0,
+            1,
+            1
+          ]
+        ],
+        "model": "Q9",
+        "parameters": 18,
+        "training": "d177b4090fe01a8a57fe238dbb0db6e3481e93aacf2e35e9ef9e497dfb4621b1"
+      },
+      "trials": 4824,
+      "vertices": 512
+    },
+    "plane": {
+      "admissible": 9,
+      "edges": null,
+      "exact": 25,
+      "failures": [],
+      "loss": 1,
+      "penalized": 19,
+      "training": {
+        "alignment_parameters": 0,
+        "lock": "8b58bba2681b9a4774f1dabda0a81089c8308b4b2752e266c587b85090b5a637",
+        "matrix": [
+          [
+            0,
+            1,
+            2,
+            1,
+            0,
+            -1,
+            -2,
+            -1,
+            2
+          ],
+          [
+            2,
+            1,
+            0,
+            -1,
+            -2,
+            -1,
+            0,
+            1,
+            1
+          ]
+        ],
+        "model": "plane",
+        "parameters": 18,
+        "training": "d177b4090fe01a8a57fe238dbb0db6e3481e93aacf2e35e9ef9e497dfb4621b1"
+      },
+      "trials": 4824,
+      "vertices": null
+    }
+  },
+  "protocol": "254b3e95e5230b5583669f839e2f31e6b8cc2c63",
+  "reconstruction": {
+    "ambiguous": 32,
+    "cases": 32,
+    "results": {
+      "clockwise": 16,
+      "nearest": 16
+    },
+    "trials": {
+      "Q01": {
+        "clockwise": true,
+        "nearest": false
+      },
+      "Q02": {
+        "clockwise": true,
+        "nearest": false
+      },
+      "Q03": {
+        "clockwise": false,
+        "nearest": true
+      },
+      "Q04": {
+        "clockwise": true,
+        "nearest": false
+      },
+      "Q05": {
+        "clockwise": false,
+        "nearest": false
+      },
+      "Q06": {
+        "clockwise": false,
+        "nearest": true
+      },
+      "Q07": {
+        "clockwise": true,
+        "nearest": false
+      },
+      "Q08": {
+        "clockwise": false,
+        "nearest": false
+      },
+      "Q09": {
+        "clockwise": false,
+        "nearest": true
+      },
+      "Q10": {
+        "clockwise": false,
+        "nearest": true
+      },
+      "Q11": {
+        "clockwise": true,
+        "nearest": false
+      },
+      "Q12": {
+        "clockwise": true,
+        "nearest": false
+      },
+      "Q13": {
+        "clockwise": false,
+        "nearest": true
+      },
+      "Q14": {
+        "clockwise": false,
+        "nearest": true
+      },
+      "Q15": {
+        "clockwise": false,
+        "nearest": true
+      },
+      "Q16": {
+        "clockwise": true,
+        "nearest": false
+      },
+      "Q17": {
+        "clockwise": true,
+        "nearest": true
+      },
+      "Q18": {
+        "clockwise": false,
+        "nearest": true
+      },
+      "Q19": {
+        "clockwise": true,
+        "nearest": false
+      },
+      "Q20": {
+        "clockwise": false,
+        "nearest": true
+      },
+      "Q21": {
+        "clockwise": true,
+        "nearest": false
+      },
+      "Q22": {
+        "clockwise": false,
+        "nearest": true
+      },
+      "Q23": {
+        "clockwise": true,
+        "nearest": true
+      },
+      "Q24": {
+        "clockwise": true,
+        "nearest": false
+      },
+      "Q25": {
+        "clockwise": true,
+        "nearest": false
+      },
+      "Q26": {
+        "clockwise": false,
+        "nearest": true
+      },
+      "Q27": {
+        "clockwise": false,
+        "nearest": true
+      },
+      "Q28": {
+        "clockwise": false,
+        "nearest": true
+      },
+      "Q29": {
+        "clockwise": true,
+        "nearest": false
+      },
+      "Q30": {
+        "clockwise": false,
+        "nearest": true
+      },
+      "Q31": {
+        "clockwise": true,
+        "nearest": false
+      },
+      "Q32": {
+        "clockwise": true,
+        "nearest": false
+      }
+    }
+  },
+  "scope": "constructed rehearsal only",
+  "seal": "8e5a7177fa9b67b7a8433dacd29eccc4245b43bb"
+}

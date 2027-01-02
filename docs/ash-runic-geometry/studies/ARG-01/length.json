@@ -1,0 +1,873 @@
+{
+  "use": "ARG-01 Kylver development only",
+  "positions_sha256": "76f8d7b3a932de8bdb17c0af96d5995f69ff08e185e849850c3b140713e4e7b3",
+  "groups": {
+    "06": [
+      "C/G88-A-06",
+      "D/G88-A-06"
+    ],
+    "07": [
+      "A/G88-A-07",
+      "B/G88-A-07",
+      "C/G88-A-07",
+      "D/G88-A-07"
+    ],
+    "09": [
+      "C/G88-A-09",
+      "D/G88-A-09"
+    ],
+    "10": [
+      "D/G88-A-10"
+    ],
+    "11": [
+      "A/G88-A-11",
+      "D/G88-A-11"
+    ],
+    "17": [
+      "E/G88-A-17",
+      "F/G88-A-17"
+    ],
+    "22": [
+      "E/G88-A-22"
+    ],
+    "24": [
+      "E/G88-A-24"
+    ]
+  },
+  "records": {
+    "C/G88-A-06": {
+      "terms": [
+        "761/2050",
+        "1301/2050"
+      ],
+      "nominal_interval": [
+        1.4059162139892578,
+        "368553/262144"
+      ],
+      "outer": [
+        "55213402/52719179",
+        "9785260/5279177"
+      ]
+    },
+    "D/G88-A-06": {
+      "terms": [
+        "29/1025",
+        "26/205",
+        "433/2050",
+        "97/410"
+      ],
+      "nominal_interval": [
+        1.4703197479248047,
+        "770873/524288"
+      ],
+      "outer": [
+        "47785338/52719179",
+        "45912771/21116708"
+      ]
+    },
+    "A/G88-A-07": {
+      "terms": [
+        "7090/32609",
+        "7786/32609",
+        "8080/32609",
+        "8273/32609"
+      ],
+      "nominal_interval": [
+        1.9563941955566406,
+        "256429/131072"
+      ],
+      "outer": [
+        "85271588/48386441",
+        "399806628/185157151"
+      ]
+    },
+    "B/G88-A-07": {
+      "terms": [
+        "306/32609",
+        "5114/32609",
+        "7025/32609",
+        "7685/32609",
+        "8676/32609"
+      ],
+      "nominal_interval": [
+        1.9583005905151367,
+        "256679/131072"
+      ],
+      "outer": [
+        "84837540/48386441",
+        "402264745/185157151"
+      ]
+    },
+    "C/G88-A-07": {
+      "terms": [
+        "821/32720",
+        "685/6544",
+        "7137/32720",
+        "101/409",
+        "104/409"
+      ],
+      "nominal_interval": [
+        1.950169563293457,
+        "1022453/524288"
+      ],
+      "outer": [
+        "161879267/97982457",
+        "104008313/45845499"
+      ]
+    },
+    "D/G88-A-07": {
+      "terms": [
+        "7137/32954",
+        "7717/32954",
+        "8017/32954",
+        "8497/32954"
+      ],
+      "nominal_interval": [
+        1.9503049850463867,
+        "2045047/1048576"
+      ],
+      "outer": [
+        "337687698/196641941",
+        "67466097/30676504"
+      ]
+    },
+    "C/G88-A-09": {
+      "terms": [
+        "533/5378",
+        "4285/5378",
+        "11817/13445"
+      ],
+      "nominal_interval": [
+        2.144932746887207,
+        "281141/131072"
+      ],
+      "outer": [
+        "86961023/44559685",
+        "16241131/6902326"
+      ]
+    },
+    "D/G88-A-09": {
+      "terms": [
+        "2720/26773",
+        "21386/26773",
+        "569/653"
+      ],
+      "nominal_interval": [
+        2.1459569931030273,
+        "1125101/524288"
+      ],
+      "outer": [
+        "87066275/44466064",
+        "19405550/8264067"
+      ]
+    },
+    "D/G88-A-10": {
+      "terms": [
+        "3293/21753",
+        "1"
+      ],
+      "nominal_interval": [
+        1.3890771865844727,
+        "728277/524288"
+      ],
+      "outer": [
+        "16766175/13412072",
+        "57114271/37090487"
+      ]
+    },
+    "A/G88-A-11": {
+      "terms": [
+        "1"
+      ],
+      "nominal_interval": [
+        "1",
+        "1"
+      ],
+      "outer": [
+        "1",
+        "1"
+      ]
+    },
+    "D/G88-A-11": {
+      "terms": [
+        "1"
+      ],
+      "nominal_interval": [
+        "1",
+        "1"
+      ],
+      "outer": [
+        "1",
+        "1"
+      ]
+    },
+    "E/G88-A-17": {
+      "terms": [
+        "841/25605",
+        "1129/25605",
+        "1"
+      ],
+      "nominal_interval": [
+        1.391214370727539,
+        "364699/262144"
+      ],
+      "outer": [
+        "424917/348160",
+        "63600387/40374271"
+      ]
+    },
+    "F/G88-A-17": {
+      "terms": [
+        "841/25605",
+        "1129/25605",
+        "1"
+      ],
+      "nominal_interval": [
+        1.391214370727539,
+        "364699/262144"
+      ],
+      "outer": [
+        "52852481/43520000",
+        "63862531/40374271"
+      ]
+    },
+    "E/G88-A-22": {
+      "terms": [
+        "2501/7816",
+        "2925/7816",
+        "4489/7816",
+        "5057/7816"
+      ],
+      "nominal_interval": [
+        2.7396297454833984,
+        "1436357/524288"
+      ],
+      "outer": [
+        "56677066/25010673",
+        "70308557/21340656"
+      ]
+    },
+    "E/G88-A-24": {
+      "terms": [
+        "5/1097",
+        "89/2194",
+        "125/2194",
+        "293/4388",
+        "205/1097",
+        "11369/21940"
+      ],
+      "nominal_interval": [
+        1.9181537628173828,
+        "251417/131072"
+      ],
+      "outer": [
+        "41265006/26934697",
+        "14510557/6209386"
+      ]
+    }
+  },
+  "within": {
+    "06": {
+      "joint": "attainable",
+      "pairs": 1,
+      "common_terms": [
+        "761/1985",
+        "1354/1985"
+      ]
+    },
+    "07": {
+      "joint": "attainable",
+      "pairs": 6,
+      "common_terms": [
+        "7090/32609",
+        "7786/32609",
+        "8080/32609",
+        "8273/32609"
+      ]
+    },
+    "09": {
+      "joint": "attainable",
+      "pairs": 1,
+      "common_terms": [
+        "2720/26773",
+        "21386/26773",
+        "569/653"
+      ]
+    },
+    "10": {
+      "joint": "single reading",
+      "pairs": 0
+    },
+    "11": {
+      "joint": "attainable",
+      "pairs": 1,
+      "common_terms": [
+        "1"
+      ]
+    },
+    "17": {
+      "joint": "attainable",
+      "pairs": 1,
+      "common_terms": [
+        "841/25605",
+        "1129/25605",
+        "1"
+      ]
+    },
+    "22": {
+      "joint": "single reading",
+      "pairs": 0
+    },
+    "24": {
+      "joint": "single reading",
+      "pairs": 0
+    }
+  },
+  "between": {
+    "06-07": {
+      "earlier": "separated",
+      "joint": "separated",
+      "proof": "direction or hull",
+      "reader_pairs": 8
+    },
+    "06-09": {
+      "earlier": "separated",
+      "joint": "separated",
+      "proof": "direction or hull",
+      "reader_pairs": 4
+    },
+    "06-10": {
+      "earlier": "separated",
+      "joint": "separated",
+      "proof": "direction or hull",
+      "reader_pairs": 2
+    },
+    "06-11": {
+      "earlier": "separated",
+      "joint": "separated",
+      "proof": "direction or hull",
+      "reader_pairs": 4
+    },
+    "06-17": {
+      "earlier": "separated",
+      "joint": "separated",
+      "proof": "direction or hull",
+      "reader_pairs": 4
+    },
+    "06-22": {
+      "earlier": "separated",
+      "joint": "separated",
+      "proof": "direction or hull",
+      "reader_pairs": 2
+    },
+    "06-24": {
+      "earlier": "collision",
+      "joint": "separated",
+      "proof": "R² − h H",
+      "reader_pairs": 2
+    },
+    "07-09": {
+      "earlier": "collision",
+      "joint": "separated",
+      "proof": "R² − h H",
+      "reader_pairs": 8
+    },
+    "07-10": {
+      "earlier": "separated",
+      "joint": "separated",
+      "proof": "direction or hull",
+      "reader_pairs": 4
+    },
+    "07-11": {
+      "earlier": "separated",
+      "joint": "separated",
+      "proof": "direction or hull",
+      "reader_pairs": 8
+    },
+    "07-17": {
+      "earlier": "separated",
+      "joint": "separated",
+      "proof": "direction or hull",
+      "reader_pairs": 8
+    },
+    "07-22": {
+      "earlier": "separated",
+      "joint": "separated",
+      "proof": "direction or hull",
+      "reader_pairs": 4
+    },
+    "07-24": {
+      "earlier": "separated",
+      "joint": "separated",
+      "proof": "direction or hull",
+      "reader_pairs": 4
+    },
+    "09-10": {
+      "earlier": "separated",
+      "joint": "separated",
+      "proof": "direction or hull",
+      "reader_pairs": 2
+    },
+    "09-11": {
+      "earlier": "separated",
+      "joint": "separated",
+      "proof": "direction or hull",
+      "reader_pairs": 4
+    },
+    "09-17": {
+      "earlier": "separated",
+      "joint": "separated",
+      "proof": "direction or hull",
+      "reader_pairs": 4
+    },
+    "09-22": {
+      "earlier": "separated",
+      "joint": "separated",
+      "proof": "direction or hull",
+      "reader_pairs": 2
+    },
+    "09-24": {
+      "earlier": "separated",
+      "joint": "separated",
+      "proof": "direction or hull",
+      "reader_pairs": 2
+    },
+    "10-11": {
+      "earlier": "separated",
+      "joint": "separated",
+      "proof": "direction or hull",
+      "reader_pairs": 2
+    },
+    "10-17": {
+      "earlier": "collision",
+      "joint": "separated",
+      "proof": "cross and fork",
+      "reader_pairs": 2
+    },
+    "10-22": {
+      "earlier": "separated",
+      "joint": "separated",
+      "proof": "direction or hull",
+      "reader_pairs": 1
+    },
+    "10-24": {
+      "earlier": "separated",
+      "joint": "separated",
+      "proof": "direction or hull",
+      "reader_pairs": 1
+    },
+    "11-17": {
+      "earlier": "separated",
+      "joint": "separated",
+      "proof": "direction or hull",
+      "reader_pairs": 4
+    },
+    "11-22": {
+      "earlier": "separated",
+      "joint": "separated",
+      "proof": "direction or hull",
+      "reader_pairs": 2
+    },
+    "11-24": {
+      "earlier": "separated",
+      "joint": "separated",
+      "proof": "direction or hull",
+      "reader_pairs": 2
+    },
+    "17-22": {
+      "earlier": "separated",
+      "joint": "separated",
+      "proof": "direction or hull",
+      "reader_pairs": 2
+    },
+    "17-24": {
+      "earlier": "separated",
+      "joint": "separated",
+      "proof": "direction or hull",
+      "reader_pairs": 2
+    },
+    "22-24": {
+      "earlier": "separated",
+      "joint": "separated",
+      "proof": "direction or hull",
+      "reader_pairs": 1
+    }
+  },
+  "certificates": {
+    "06-24": {
+      "method": "R² − h H",
+      "h": 1,
+      "k": "67/25",
+      "records": {
+        "C/G88-A-06": {
+          "sense": "below",
+          "pairs": [
+            [
+              0,
+              2
+            ]
+          ],
+          "cycles": [
+            [
+              1,
+              0,
+              2
+            ]
+          ],
+          "inequalities": 1
+        },
+        "D/G88-A-06": {
+          "sense": "below",
+          "pairs": [
+            [
+              0,
+              4
+            ]
+          ],
+          "cycles": [
+            [
+              2,
+              1,
+              0,
+              4
+            ]
+          ],
+          "inequalities": 1
+        },
+        "E/G88-A-24": {
+          "sense": "above",
+          "pairs": [
+            [
+              1,
+              7
+            ]
+          ],
+          "cycles": [
+            [
+              0,
+              5,
+              7,
+              2,
+              1
+            ],
+            [
+              0,
+              5,
+              7,
+              2,
+              3,
+              1
+            ],
+            [
+              0,
+              5,
+              7,
+              3,
+              1
+            ],
+            [
+              0,
+              5,
+              7,
+              3,
+              2,
+              1
+            ],
+            [
+              0,
+              6,
+              5,
+              7,
+              2,
+              1
+            ],
+            [
+              0,
+              6,
+              5,
+              7,
+              2,
+              3,
+              1
+            ],
+            [
+              0,
+              6,
+              5,
+              7,
+              3,
+              1
+            ],
+            [
+              0,
+              6,
+              5,
+              7,
+              3,
+              2,
+              1
+            ]
+          ],
+          "inequalities": 8
+        }
+      }
+    },
+    "07-09": {
+      "method": "R² − h H",
+      "h": 6,
+      "k": "117/100",
+      "records": {
+        "A/G88-A-07": {
+          "sense": "below",
+          "pairs": [
+            [
+              0,
+              7
+            ]
+          ],
+          "cycles": [
+            [
+              0,
+              2,
+              7,
+              5
+            ]
+          ],
+          "inequalities": 1
+        },
+        "B/G88-A-07": {
+          "sense": "below",
+          "pairs": [
+            [
+              0,
+              3
+            ]
+          ],
+          "cycles": [
+            [
+              8,
+              0,
+              4,
+              3
+            ]
+          ],
+          "inequalities": 1
+        },
+        "C/G88-A-07": {
+          "sense": "below",
+          "pairs": [
+            [
+              0,
+              3
+            ]
+          ],
+          "cycles": [
+            [
+              0,
+              4,
+              3,
+              8
+            ]
+          ],
+          "inequalities": 1
+        },
+        "D/G88-A-07": {
+          "sense": "below",
+          "pairs": [
+            [
+              0,
+              3
+            ]
+          ],
+          "cycles": [
+            [
+              0,
+              4,
+              3,
+              7
+            ]
+          ],
+          "inequalities": 1
+        },
+        "C/G88-A-09": {
+          "sense": "above",
+          "pairs": [
+            [
+              0,
+              1
+            ],
+            [
+              0,
+              3
+            ]
+          ],
+          "cycles": [
+            [
+              0,
+              2,
+              3,
+              1
+            ],
+            [
+              0,
+              2,
+              3,
+              1,
+              4
+            ],
+            [
+              0,
+              2,
+              5,
+              3,
+              1
+            ],
+            [
+              0,
+              2,
+              5,
+              3,
+              1,
+              4
+            ]
+          ],
+          "inequalities": 8
+        },
+        "D/G88-A-09": {
+          "sense": "above",
+          "pairs": [
+            [
+              0,
+              1
+            ],
+            [
+              0,
+              3
+            ]
+          ],
+          "cycles": [
+            [
+              0,
+              2,
+              3,
+              1
+            ],
+            [
+              0,
+              2,
+              3,
+              1,
+              4
+            ],
+            [
+              0,
+              2,
+              5,
+              3,
+              1
+            ],
+            [
+              0,
+              2,
+              5,
+              3,
+              1,
+              4
+            ]
+          ],
+          "inequalities": 8
+        }
+      }
+    },
+    "10-17": {
+      "method": "cross and fork",
+      "records": {
+        "D/G88-A-10": {
+          "shape": "cross",
+          "edges": [
+            [
+              0,
+              1
+            ],
+            [
+              2,
+              3
+            ]
+          ],
+          "diameter": [
+            0,
+            1
+          ],
+          "ccw": [
+            0,
+            3,
+            1,
+            2
+          ]
+        },
+        "E/G88-A-17": {
+          "shape": "fork",
+          "edges": [
+            [
+              0,
+              1
+            ],
+            [
+              0,
+              2
+            ],
+            [
+              0,
+              3
+            ]
+          ],
+          "diameter": [
+            0,
+            1
+          ],
+          "ccw": [
+            0,
+            3,
+            1,
+            2
+          ]
+        },
+        "F/G88-A-17": {
+          "shape": "fork",
+          "edges": [
+            [
+              0,
+              1
+            ],
+            [
+              0,
+              2
+            ],
+            [
+              0,
+              3
+            ]
+          ],
+          "diameter": [
+            0,
+            1
+          ],
+          "ccw": [
+            0,
+            3,
+            1,
+            2
+          ]
+        }
+      }
+    }
+  },
+  "summary": {
+    "readings": 15,
+    "positions": 8,
+    "repeated": 5,
+    "within_pairs": 10,
+    "separated_positions": 28,
+    "separated_readings": 95
+  }
+}

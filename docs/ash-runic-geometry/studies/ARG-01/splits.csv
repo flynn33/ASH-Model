@@ -1,0 +1,5 @@
+source_id,object_id,family_id,role,derived_from
+RUNOR-G88,G88,STONE-G88,development,none
+RUNOR-VG207,VG207,DIE-260,development,none
+RUNOR-OG178,OG178,DIE-377,reserved,none
+RUNOR-NA10,NA10,DIE-377,reserved,RUNOR-OG178

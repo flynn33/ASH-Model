@@ -1,0 +1,457 @@
+root,channel,index,received,outcome
+S01,stored,1,000000001,unique
+S01,stored,2,110000001,unique
+S01,stored,3,101000001,unique
+S01,stored,4,100100001,unique
+S01,stored,5,100010001,unique
+S01,stored,6,100001001,unique
+S01,stored,7,100000101,unique
+S01,stored,8,100000011,unique
+S01,stored,9,100000000,unique
+S01,remove,1,,unrepresentable
+S01,displace,1,,unrepresentable
+S01,add,2,110000000,decoder rejection
+S01,add,3,101000000,decoder rejection
+S01,add,4,100100000,decoder rejection
+S01,add,5,100010000,decoder rejection
+S01,add,6,100001000,decoder rejection
+S01,add,7,100000100,decoder rejection
+S01,add,8,100000010,decoder rejection
+S02,stored,1,110000001,unique
+S02,stored,2,000000001,unique
+S02,stored,3,011000001,unique
+S02,stored,4,010100001,unique
+S02,stored,5,010010001,unique
+S02,stored,6,010001001,unique
+S02,stored,7,010000101,unique
+S02,stored,8,010000011,unique
+S02,stored,9,010000000,unique
+S02,add,1,110000000,decoder rejection
+S02,remove,2,,unrepresentable
+S02,displace,2,,unrepresentable
+S02,add,3,011000000,decoder rejection
+S02,add,4,010100000,decoder rejection
+S02,add,5,010010000,decoder rejection
+S02,add,6,010001000,decoder rejection
+S02,add,7,010000100,decoder rejection
+S02,add,8,010000010,decoder rejection
+S03,stored,1,101000001,unique
+S03,stored,2,011000001,unique
+S03,stored,3,000000001,unique
+S03,stored,4,001100001,unique
+S03,stored,5,001010001,unique
+S03,stored,6,001001001,unique
+S03,stored,7,001000101,unique
+S03,stored,8,001000011,unique
+S03,stored,9,001000000,unique
+S03,add,1,101000000,decoder rejection
+S03,add,2,011000000,decoder rejection
+S03,remove,3,,unrepresentable
+S03,displace,3,,unrepresentable
+S03,add,4,001100000,decoder rejection
+S03,add,5,001010000,decoder rejection
+S03,add,6,001001000,decoder rejection
+S03,add,7,001000100,decoder rejection
+S03,add,8,001000010,decoder rejection
+S04,stored,1,100100001,unique
+S04,stored,2,010100001,unique
+S04,stored,3,001100001,unique
+S04,stored,4,000000001,unique
+S04,stored,5,000110001,unique
+S04,stored,6,000101001,unique
+S04,stored,7,000100101,unique
+S04,stored,8,000100011,unique
+S04,stored,9,000100000,unique
+S04,add,1,100100000,decoder rejection
+S04,add,2,010100000,decoder rejection
+S04,add,3,001100000,decoder rejection
+S04,remove,4,,unrepresentable
+S04,displace,4,,unrepresentable
+S04,add,5,000110000,decoder rejection
+S04,add,6,000101000,decoder rejection
+S04,add,7,000100100,decoder rejection
+S04,add,8,000100010,decoder rejection
+S05,stored,1,100010001,unique
+S05,stored,2,010010001,unique
+S05,stored,3,001010001,unique
+S05,stored,4,000110001,unique
+S05,stored,5,000000001,unique
+S05,stored,6,000011001,unique
+S05,stored,7,000010101,unique
+S05,stored,8,000010011,unique
+S05,stored,9,000010000,unique
+S05,add,1,100010000,decoder rejection
+S05,add,2,010010000,decoder rejection
+S05,add,3,001010000,decoder rejection
+S05,add,4,000110000,decoder rejection
+S05,remove,5,,unrepresentable
+S05,displace,5,,unrepresentable
+S05,add,6,000011000,decoder rejection
+S05,add,7,000010100,decoder rejection
+S05,add,8,000010010,decoder rejection
+S06,stored,1,100001001,unique
+S06,stored,2,010001001,unique
+S06,stored,3,001001001,unique
+S06,stored,4,000101001,unique
+S06,stored,5,000011001,unique
+S06,stored,6,000000001,unique
+S06,stored,7,000001101,unique
+S06,stored,8,000001011,unique
+S06,stored,9,000001000,unique
+S06,add,1,100001000,decoder rejection
+S06,add,2,010001000,decoder rejection
+S06,add,3,001001000,decoder rejection
+S06,add,4,000101000,decoder rejection
+S06,add,5,000011000,decoder rejection
+S06,remove,6,,unrepresentable
+S06,displace,6,,unrepresentable
+S06,add,7,000001100,decoder rejection
+S06,add,8,000001010,decoder rejection
+S07,stored,1,100000101,unique
+S07,stored,2,010000101,unique
+S07,stored,3,001000101,unique
+S07,stored,4,000100101,unique
+S07,stored,5,000010101,unique
+S07,stored,6,000001101,unique
+S07,stored,7,000000001,unique
+S07,stored,8,000000111,unique
+S07,stored,9,000000100,unique
+S07,add,1,100000100,decoder rejection
+S07,add,2,010000100,decoder rejection
+S07,add,3,001000100,decoder rejection
+S07,add,4,000100100,decoder rejection
+S07,add,5,000010100,decoder rejection
+S07,add,6,000001100,decoder rejection
+S07,remove,7,,unrepresentable
+S07,displace,7,,unrepresentable
+S07,add,8,000000110,decoder rejection
+S08,stored,1,100000011,unique
+S08,stored,2,010000011,unique
+S08,stored,3,001000011,unique
+S08,stored,4,000100011,unique
+S08,stored,5,000010011,unique
+S08,stored,6,000001011,unique
+S08,stored,7,000000111,unique
+S08,stored,8,000000001,unique
+S08,stored,9,000000010,unique
+S08,add,1,100000010,decoder rejection
+S08,add,2,010000010,decoder rejection
+S08,add,3,001000010,decoder rejection
+S08,add,4,000100010,decoder rejection
+S08,add,5,000010010,decoder rejection
+S08,add,6,000001010,decoder rejection
+S08,add,7,000000110,decoder rejection
+S08,remove,8,,unrepresentable
+S08,displace,8,,unrepresentable
+S09,stored,1,010000000,unique
+S09,stored,2,100000000,unique
+S09,stored,3,111000000,unique
+S09,stored,4,110100000,unique
+S09,stored,5,110010000,unique
+S09,stored,6,110001000,unique
+S09,stored,7,110000100,unique
+S09,stored,8,110000010,unique
+S09,stored,9,110000001,unique
+S09,remove,1,010000001,decoder rejection
+S09,displace,1,,unrepresentable
+S09,remove,2,100000001,decoder rejection
+S09,displace,2,,unrepresentable
+S09,add,3,111000001,decoder rejection
+S09,add,4,110100001,decoder rejection
+S09,add,5,110010001,decoder rejection
+S09,add,6,110001001,decoder rejection
+S09,add,7,110000101,decoder rejection
+S09,add,8,110000011,decoder rejection
+S10,stored,1,111000000,unique
+S10,stored,2,001000000,unique
+S10,stored,3,010000000,unique
+S10,stored,4,011100000,unique
+S10,stored,5,011010000,unique
+S10,stored,6,011001000,unique
+S10,stored,7,011000100,unique
+S10,stored,8,011000010,unique
+S10,stored,9,011000001,unique
+S10,add,1,111000001,decoder rejection
+S10,remove,2,001000001,decoder rejection
+S10,displace,2,,unrepresentable
+S10,remove,3,010000001,decoder rejection
+S10,displace,3,,unrepresentable
+S10,add,4,011100001,decoder rejection
+S10,add,5,011010001,decoder rejection
+S10,add,6,011001001,decoder rejection
+S10,add,7,011000101,decoder rejection
+S10,add,8,011000011,decoder rejection
+S11,stored,1,101100000,unique
+S11,stored,2,011100000,unique
+S11,stored,3,000100000,unique
+S11,stored,4,001000000,unique
+S11,stored,5,001110000,unique
+S11,stored,6,001101000,unique
+S11,stored,7,001100100,unique
+S11,stored,8,001100010,unique
+S11,stored,9,001100001,unique
+S11,add,1,101100001,decoder rejection
+S11,add,2,011100001,decoder rejection
+S11,remove,3,000100001,decoder rejection
+S11,displace,3,,unrepresentable
+S11,remove,4,001000001,decoder rejection
+S11,displace,4,,unrepresentable
+S11,add,5,001110001,decoder rejection
+S11,add,6,001101001,decoder rejection
+S11,add,7,001100101,decoder rejection
+S11,add,8,001100011,decoder rejection
+S12,stored,1,100110000,unique
+S12,stored,2,010110000,unique
+S12,stored,3,001110000,unique
+S12,stored,4,000010000,unique
+S12,stored,5,000100000,unique
+S12,stored,6,000111000,unique
+S12,stored,7,000110100,unique
+S12,stored,8,000110010,unique
+S12,stored,9,000110001,unique
+S12,add,1,100110001,decoder rejection
+S12,add,2,010110001,decoder rejection
+S12,add,3,001110001,decoder rejection
+S12,remove,4,000010001,decoder rejection
+S12,displace,4,,unrepresentable
+S12,remove,5,000100001,decoder rejection
+S12,displace,5,,unrepresentable
+S12,add,6,000111001,decoder rejection
+S12,add,7,000110101,decoder rejection
+S12,add,8,000110011,decoder rejection
+S13,stored,1,100011000,unique
+S13,stored,2,010011000,unique
+S13,stored,3,001011000,unique
+S13,stored,4,000111000,unique
+S13,stored,5,000001000,unique
+S13,stored,6,000010000,unique
+S13,stored,7,000011100,unique
+S13,stored,8,000011010,unique
+S13,stored,9,000011001,unique
+S13,add,1,100011001,decoder rejection
+S13,add,2,010011001,decoder rejection
+S13,add,3,001011001,decoder rejection
+S13,add,4,000111001,decoder rejection
+S13,remove,5,000001001,decoder rejection
+S13,displace,5,,unrepresentable
+S13,remove,6,000010001,decoder rejection
+S13,displace,6,,unrepresentable
+S13,add,7,000011101,decoder rejection
+S13,add,8,000011011,decoder rejection
+S14,stored,1,100001100,unique
+S14,stored,2,010001100,unique
+S14,stored,3,001001100,unique
+S14,stored,4,000101100,unique
+S14,stored,5,000011100,unique
+S14,stored,6,000000100,unique
+S14,stored,7,000001000,unique
+S14,stored,8,000001110,unique
+S14,stored,9,000001101,unique
+S14,add,1,100001101,decoder rejection
+S14,add,2,010001101,decoder rejection
+S14,add,3,001001101,decoder rejection
+S14,add,4,000101101,decoder rejection
+S14,add,5,000011101,decoder rejection
+S14,remove,6,000000101,decoder rejection
+S14,displace,6,,unrepresentable
+S14,remove,7,000001001,decoder rejection
+S14,displace,7,,unrepresentable
+S14,add,8,000001111,decoder rejection
+S15,stored,1,100000110,unique
+S15,stored,2,010000110,unique
+S15,stored,3,001000110,unique
+S15,stored,4,000100110,unique
+S15,stored,5,000010110,unique
+S15,stored,6,000001110,unique
+S15,stored,7,000000010,unique
+S15,stored,8,000000100,unique
+S15,stored,9,000000111,unique
+S15,add,1,100000111,decoder rejection
+S15,add,2,010000111,decoder rejection
+S15,add,3,001000111,decoder rejection
+S15,add,4,000100111,decoder rejection
+S15,add,5,000010111,decoder rejection
+S15,add,6,000001111,decoder rejection
+S15,remove,7,000000011,decoder rejection
+S15,displace,7,,unrepresentable
+S15,remove,8,000000101,decoder rejection
+S15,displace,8,,unrepresentable
+S16,stored,1,000000010,unique
+S16,stored,2,110000010,unique
+S16,stored,3,101000010,unique
+S16,stored,4,100100010,unique
+S16,stored,5,100010010,unique
+S16,stored,6,100001010,unique
+S16,stored,7,100000110,unique
+S16,stored,8,100000000,unique
+S16,stored,9,100000011,unique
+S16,remove,1,000000011,decoder rejection
+S16,displace,1,,unrepresentable
+S16,add,2,110000011,decoder rejection
+S16,add,3,101000011,decoder rejection
+S16,add,4,100100011,decoder rejection
+S16,add,5,100010011,decoder rejection
+S16,add,6,100001011,decoder rejection
+S16,add,7,100000111,decoder rejection
+S16,remove,8,100000001,decoder rejection
+S16,displace,8,,unrepresentable
+S17,stored,1,011000001,unique
+S17,stored,2,101000001,unique
+S17,stored,3,110000001,unique
+S17,stored,4,111100001,unique
+S17,stored,5,111010001,unique
+S17,stored,6,111001001,unique
+S17,stored,7,111000101,unique
+S17,stored,8,111000011,unique
+S17,stored,9,111000000,unique
+S17,remove,1,011000000,decoder rejection
+S17,displace,1,,unrepresentable
+S17,remove,2,101000000,decoder rejection
+S17,displace,2,,unrepresentable
+S17,remove,3,110000000,decoder rejection
+S17,displace,3,,unrepresentable
+S17,add,4,111100000,decoder rejection
+S17,add,5,111010000,decoder rejection
+S17,add,6,111001000,decoder rejection
+S17,add,7,111000100,decoder rejection
+S17,add,8,111000010,decoder rejection
+S18,stored,1,111100001,unique
+S18,stored,2,001100001,unique
+S18,stored,3,010100001,unique
+S18,stored,4,011000001,unique
+S18,stored,5,011110001,unique
+S18,stored,6,011101001,unique
+S18,stored,7,011100101,unique
+S18,stored,8,011100011,unique
+S18,stored,9,011100000,unique
+S18,add,1,111100000,decoder rejection
+S18,remove,2,001100000,decoder rejection
+S18,displace,2,,unrepresentable
+S18,remove,3,010100000,decoder rejection
+S18,displace,3,,unrepresentable
+S18,remove,4,011000000,decoder rejection
+S18,displace,4,,unrepresentable
+S18,add,5,011110000,decoder rejection
+S18,add,6,011101000,decoder rejection
+S18,add,7,011100100,decoder rejection
+S18,add,8,011100010,decoder rejection
+S19,stored,1,101110001,unique
+S19,stored,2,011110001,unique
+S19,stored,3,000110001,unique
+S19,stored,4,001010001,unique
+S19,stored,5,001100001,unique
+S19,stored,6,001111001,unique
+S19,stored,7,001110101,unique
+S19,stored,8,001110011,unique
+S19,stored,9,001110000,unique
+S19,add,1,101110000,decoder rejection
+S19,add,2,011110000,decoder rejection
+S19,remove,3,000110000,decoder rejection
+S19,displace,3,,unrepresentable
+S19,remove,4,001010000,decoder rejection
+S19,displace,4,,unrepresentable
+S19,remove,5,001100000,decoder rejection
+S19,displace,5,,unrepresentable
+S19,add,6,001111000,decoder rejection
+S19,add,7,001110100,decoder rejection
+S19,add,8,001110010,decoder rejection
+S20,stored,1,100111001,unique
+S20,stored,2,010111001,unique
+S20,stored,3,001111001,unique
+S20,stored,4,000011001,unique
+S20,stored,5,000101001,unique
+S20,stored,6,000110001,unique
+S20,stored,7,000111101,unique
+S20,stored,8,000111011,unique
+S20,stored,9,000111000,unique
+S20,add,1,100111000,decoder rejection
+S20,add,2,010111000,decoder rejection
+S20,add,3,001111000,decoder rejection
+S20,remove,4,000011000,decoder rejection
+S20,displace,4,,unrepresentable
+S20,remove,5,000101000,decoder rejection
+S20,displace,5,,unrepresentable
+S20,remove,6,000110000,decoder rejection
+S20,displace,6,,unrepresentable
+S20,add,7,000111100,decoder rejection
+S20,add,8,000111010,decoder rejection
+S21,stored,1,100011101,unique
+S21,stored,2,010011101,unique
+S21,stored,3,001011101,unique
+S21,stored,4,000111101,unique
+S21,stored,5,000001101,unique
+S21,stored,6,000010101,unique
+S21,stored,7,000011001,unique
+S21,stored,8,000011111,unique
+S21,stored,9,000011100,unique
+S21,add,1,100011100,decoder rejection
+S21,add,2,010011100,decoder rejection
+S21,add,3,001011100,decoder rejection
+S21,add,4,000111100,decoder rejection
+S21,remove,5,000001100,decoder rejection
+S21,displace,5,,unrepresentable
+S21,remove,6,000010100,decoder rejection
+S21,displace,6,,unrepresentable
+S21,remove,7,000011000,decoder rejection
+S21,displace,7,,unrepresentable
+S21,add,8,000011110,decoder rejection
+S22,stored,1,100001111,unique
+S22,stored,2,010001111,unique
+S22,stored,3,001001111,unique
+S22,stored,4,000101111,unique
+S22,stored,5,000011111,unique
+S22,stored,6,000000111,unique
+S22,stored,7,000001011,unique
+S22,stored,8,000001101,unique
+S22,stored,9,000001110,unique
+S22,add,1,100001110,decoder rejection
+S22,add,2,010001110,decoder rejection
+S22,add,3,001001110,decoder rejection
+S22,add,4,000101110,decoder rejection
+S22,add,5,000011110,decoder rejection
+S22,remove,6,000000110,decoder rejection
+S22,displace,6,,unrepresentable
+S22,remove,7,000001010,decoder rejection
+S22,displace,7,,unrepresentable
+S22,remove,8,000001100,decoder rejection
+S22,displace,8,,unrepresentable
+S23,stored,1,000000111,unique
+S23,stored,2,110000111,unique
+S23,stored,3,101000111,unique
+S23,stored,4,100100111,unique
+S23,stored,5,100010111,unique
+S23,stored,6,100001111,unique
+S23,stored,7,100000011,unique
+S23,stored,8,100000101,unique
+S23,stored,9,100000110,unique
+S23,remove,1,000000110,decoder rejection
+S23,displace,1,,unrepresentable
+S23,add,2,110000110,decoder rejection
+S23,add,3,101000110,decoder rejection
+S23,add,4,100100110,decoder rejection
+S23,add,5,100010110,decoder rejection
+S23,add,6,100001110,decoder rejection
+S23,remove,7,100000010,decoder rejection
+S23,displace,7,,unrepresentable
+S23,remove,8,100000100,decoder rejection
+S23,displace,8,,unrepresentable
+S24,stored,1,010000011,unique
+S24,stored,2,100000011,unique
+S24,stored,3,111000011,unique
+S24,stored,4,110100011,unique
+S24,stored,5,110010011,unique
+S24,stored,6,110001011,unique
+S24,stored,7,110000111,unique
+S24,stored,8,110000001,unique
+S24,stored,9,110000010,unique
+S24,remove,1,010000010,decoder rejection
+S24,displace,1,,unrepresentable
+S24,remove,2,100000010,decoder rejection
+S24,displace,2,,unrepresentable
+S24,add,3,111000010,decoder rejection
+S24,add,4,110100010,decoder rejection
+S24,add,5,110010010,decoder rejection
+S24,add,6,110001010,decoder rejection
+S24,add,7,110000110,decoder rejection
+S24,remove,8,110000000,decoder rejection
+S24,displace,8,,unrepresentable

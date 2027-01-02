@@ -4,7 +4,7 @@
 
 **2027-01-02 · Stage 1 complete · Stage 2 in progress**
 
-[Compare eight Kylver positions](positions.md) · [Compare scores under endpoint uncertainty](bounds.md) · [Test rotation, reflection and subdivision](invariance.md) · [Check endpoint and contact sensitivity](sensitivity.md) · [Scale the corrected geometry directly](scaling.md) · [Two blind machine readings and the scale test](machine.md) · [Drawing, museum photograph and RuneS observations](history.md)
+[Length and diameter](length.md) · [Junction review](junction-review.md) · [Context and negative controls](source-review.md) · [Compare eight Kylver positions](positions.md) · [Compare scores under endpoint uncertainty](bounds.md) · [Test rotation, reflection and subdivision](invariance.md) · [Check endpoint and contact sensitivity](sensitivity.md) · [Scale the corrected geometry directly](scaling.md) · [Two blind machine readings and the scale test](machine.md) · [Drawing, museum photograph and RuneS observations](history.md)
 
 The first inventory covers 24 identities in four published rows. Each identity has at least one unmarked catalogue reading. **No stroke geometry has been accepted.** The 96 positions include damage, unidentified marks and editorial reconstructions. They cannot be treated as 96 independent samples.
 

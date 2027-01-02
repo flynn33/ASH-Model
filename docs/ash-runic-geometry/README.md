@@ -12,6 +12,8 @@ The project has two goals. First, test how much structure a fixed geometric enco
 
 The package includes the plans for roadmap v0.2.0, all 15 JSON ledgers, the ARG-00 replay audit and the requests for starting each of the 14 open phases.
 
+[Current evidence across all 15 studies](studies/progress.md) · [Constructed examples and independent replay](studies/controls/README.md)
+
 ## From a historical mark to an ASH state
 
 | Representation | What we record |
@@ -33,6 +35,8 @@ The [orientation study](studies/ARG-01/invariance.md) finds that 11 of 52 readin
 The [endpoint study](studies/ARG-01/bounds.md) finds a common pair of scores in 12 of 26 reader pairs. All four readings of Kylver 07 can reach the same geometry. The comparison between objects remains limited by missing or uncertain segments.
 
 The [Kylver position study](studies/ARG-01/positions.md) separates 25 of 28 pairs across eight positions. Three pairs can share both scores exactly within the reported endpoint limits, so the scores alone cannot uniquely identify the forms.
+
+Adding the [length ratio](studies/ARG-01/length.md) separates all 28 pairs within the recorded disks. The [angular controls](studies/ARG-01/source-review.md) show that different shapes can still share all three measurements. The [historical pilot](studies/ARG-01/junction-review.md) remains open.
 
 ### Check the mathematics
 

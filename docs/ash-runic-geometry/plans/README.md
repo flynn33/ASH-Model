@@ -4,6 +4,8 @@
 
 [Research roadmap](../ROADMAP.md) · [Mathematical conventions](../MATHEMATICS.md)
 
+The [current evidence review](../studies/progress.md) lists the historical requirements and the completed synthetic method checks separately.
+
 ## Sequence and dependencies
 
 | Plan | Study | Requires | Research status |

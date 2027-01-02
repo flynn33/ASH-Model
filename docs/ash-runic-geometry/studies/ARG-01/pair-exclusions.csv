@@ -1,0 +1,277 @@
+left,right,status,left_reason,right_reason
+EF-F,EF-U,excluded,development readings only,no machine reading in development
+EF-F,EF-TH,excluded,development readings only,no machine reading in development
+EF-F,EF-A,excluded,development readings only,no machine reading in development
+EF-F,EF-R,excluded,development readings only,no machine reading in development
+EF-F,EF-K,excluded,development readings only,development readings only
+EF-F,EF-G,excluded,development readings only,development readings only
+EF-F,EF-W,excluded,development readings only,no machine reading in development
+EF-F,EF-H,excluded,development readings only,development readings only
+EF-F,EF-N,excluded,development readings only,development readings only
+EF-F,EF-I,excluded,development readings only,development readings only
+EF-F,EF-J,excluded,development readings only,development readings only
+EF-F,EF-IH,excluded,development readings only,no machine reading in development
+EF-F,EF-P,excluded,development readings only,no machine reading in development
+EF-F,EF-Z,excluded,development readings only,no machine reading in development
+EF-F,EF-S,excluded,development readings only,no machine reading in development
+EF-F,EF-T,excluded,development readings only,development readings only
+EF-F,EF-B,excluded,development readings only,no machine reading in development
+EF-F,EF-E,excluded,development readings only,no machine reading in development
+EF-F,EF-M,excluded,development readings only,development readings only
+EF-F,EF-L,excluded,development readings only,no machine reading in development
+EF-F,EF-NG,excluded,development readings only,development readings only
+EF-F,EF-D,excluded,development readings only,development readings only
+EF-F,EF-O,excluded,development readings only,development readings only
+EF-U,EF-TH,excluded,no machine reading in development,no machine reading in development
+EF-U,EF-A,excluded,no machine reading in development,no machine reading in development
+EF-U,EF-R,excluded,no machine reading in development,no machine reading in development
+EF-U,EF-K,excluded,no machine reading in development,development readings only
+EF-U,EF-G,excluded,no machine reading in development,development readings only
+EF-U,EF-W,excluded,no machine reading in development,no machine reading in development
+EF-U,EF-H,excluded,no machine reading in development,development readings only
+EF-U,EF-N,excluded,no machine reading in development,development readings only
+EF-U,EF-I,excluded,no machine reading in development,development readings only
+EF-U,EF-J,excluded,no machine reading in development,development readings only
+EF-U,EF-IH,excluded,no machine reading in development,no machine reading in development
+EF-U,EF-P,excluded,no machine reading in development,no machine reading in development
+EF-U,EF-Z,excluded,no machine reading in development,no machine reading in development
+EF-U,EF-S,excluded,no machine reading in development,no machine reading in development
+EF-U,EF-T,excluded,no machine reading in development,development readings only
+EF-U,EF-B,excluded,no machine reading in development,no machine reading in development
+EF-U,EF-E,excluded,no machine reading in development,no machine reading in development
+EF-U,EF-M,excluded,no machine reading in development,development readings only
+EF-U,EF-L,excluded,no machine reading in development,no machine reading in development
+EF-U,EF-NG,excluded,no machine reading in development,development readings only
+EF-U,EF-D,excluded,no machine reading in development,development readings only
+EF-U,EF-O,excluded,no machine reading in development,development readings only
+EF-TH,EF-A,excluded,no machine reading in development,no machine reading in development
+EF-TH,EF-R,excluded,no machine reading in development,no machine reading in development
+EF-TH,EF-K,excluded,no machine reading in development,development readings only
+EF-TH,EF-G,excluded,no machine reading in development,development readings only
+EF-TH,EF-W,excluded,no machine reading in development,no machine reading in development
+EF-TH,EF-H,excluded,no machine reading in development,development readings only
+EF-TH,EF-N,excluded,no machine reading in development,development readings only
+EF-TH,EF-I,excluded,no machine reading in development,development readings only
+EF-TH,EF-J,excluded,no machine reading in development,development readings only
+EF-TH,EF-IH,excluded,no machine reading in development,no machine reading in development
+EF-TH,EF-P,excluded,no machine reading in development,no machine reading in development
+EF-TH,EF-Z,excluded,no machine reading in development,no machine reading in development
+EF-TH,EF-S,excluded,no machine reading in development,no machine reading in development
+EF-TH,EF-T,excluded,no machine reading in development,development readings only
+EF-TH,EF-B,excluded,no machine reading in development,no machine reading in development
+EF-TH,EF-E,excluded,no machine reading in development,no machine reading in development
+EF-TH,EF-M,excluded,no machine reading in development,development readings only
+EF-TH,EF-L,excluded,no machine reading in development,no machine reading in development
+EF-TH,EF-NG,excluded,no machine reading in development,development readings only
+EF-TH,EF-D,excluded,no machine reading in development,development readings only
+EF-TH,EF-O,excluded,no machine reading in development,development readings only
+EF-A,EF-R,excluded,no machine reading in development,no machine reading in development
+EF-A,EF-K,excluded,no machine reading in development,development readings only
+EF-A,EF-G,excluded,no machine reading in development,development readings only
+EF-A,EF-W,excluded,no machine reading in development,no machine reading in development
+EF-A,EF-H,excluded,no machine reading in development,development readings only
+EF-A,EF-N,excluded,no machine reading in development,development readings only
+EF-A,EF-I,excluded,no machine reading in development,development readings only
+EF-A,EF-J,excluded,no machine reading in development,development readings only
+EF-A,EF-IH,excluded,no machine reading in development,no machine reading in development
+EF-A,EF-P,excluded,no machine reading in development,no machine reading in development
+EF-A,EF-Z,excluded,no machine reading in development,no machine reading in development
+EF-A,EF-S,excluded,no machine reading in development,no machine reading in development
+EF-A,EF-T,excluded,no machine reading in development,development readings only
+EF-A,EF-B,excluded,no machine reading in development,no machine reading in development
+EF-A,EF-E,excluded,no machine reading in development,no machine reading in development
+EF-A,EF-M,excluded,no machine reading in development,development readings only
+EF-A,EF-L,excluded,no machine reading in development,no machine reading in development
+EF-A,EF-NG,excluded,no machine reading in development,development readings only
+EF-A,EF-D,excluded,no machine reading in development,development readings only
+EF-A,EF-O,excluded,no machine reading in development,development readings only
+EF-R,EF-K,excluded,no machine reading in development,development readings only
+EF-R,EF-G,excluded,no machine reading in development,development readings only
+EF-R,EF-W,excluded,no machine reading in development,no machine reading in development
+EF-R,EF-H,excluded,no machine reading in development,development readings only
+EF-R,EF-N,excluded,no machine reading in development,development readings only
+EF-R,EF-I,excluded,no machine reading in development,development readings only
+EF-R,EF-J,excluded,no machine reading in development,development readings only
+EF-R,EF-IH,excluded,no machine reading in development,no machine reading in development
+EF-R,EF-P,excluded,no machine reading in development,no machine reading in development
+EF-R,EF-Z,excluded,no machine reading in development,no machine reading in development
+EF-R,EF-S,excluded,no machine reading in development,no machine reading in development
+EF-R,EF-T,excluded,no machine reading in development,development readings only
+EF-R,EF-B,excluded,no machine reading in development,no machine reading in development
+EF-R,EF-E,excluded,no machine reading in development,no machine reading in development
+EF-R,EF-M,excluded,no machine reading in development,development readings only
+EF-R,EF-L,excluded,no machine reading in development,no machine reading in development
+EF-R,EF-NG,excluded,no machine reading in development,development readings only
+EF-R,EF-D,excluded,no machine reading in development,development readings only
+EF-R,EF-O,excluded,no machine reading in development,development readings only
+EF-K,EF-G,excluded,development readings only,development readings only
+EF-K,EF-W,excluded,development readings only,no machine reading in development
+EF-K,EF-H,excluded,development readings only,development readings only
+EF-K,EF-N,excluded,development readings only,development readings only
+EF-K,EF-I,excluded,development readings only,development readings only
+EF-K,EF-J,excluded,development readings only,development readings only
+EF-K,EF-IH,excluded,development readings only,no machine reading in development
+EF-K,EF-P,excluded,development readings only,no machine reading in development
+EF-K,EF-Z,excluded,development readings only,no machine reading in development
+EF-K,EF-S,excluded,development readings only,no machine reading in development
+EF-K,EF-T,excluded,development readings only,development readings only
+EF-K,EF-B,excluded,development readings only,no machine reading in development
+EF-K,EF-E,excluded,development readings only,no machine reading in development
+EF-K,EF-M,excluded,development readings only,development readings only
+EF-K,EF-L,excluded,development readings only,no machine reading in development
+EF-K,EF-NG,excluded,development readings only,development readings only
+EF-K,EF-D,excluded,development readings only,development readings only
+EF-K,EF-O,excluded,development readings only,development readings only
+EF-G,EF-W,excluded,development readings only,no machine reading in development
+EF-G,EF-H,excluded,development readings only,development readings only
+EF-G,EF-N,excluded,development readings only,development readings only
+EF-G,EF-I,excluded,development readings only,development readings only
+EF-G,EF-J,excluded,development readings only,development readings only
+EF-G,EF-IH,excluded,development readings only,no machine reading in development
+EF-G,EF-P,excluded,development readings only,no machine reading in development
+EF-G,EF-Z,excluded,development readings only,no machine reading in development
+EF-G,EF-S,excluded,development readings only,no machine reading in development
+EF-G,EF-T,excluded,development readings only,development readings only
+EF-G,EF-B,excluded,development readings only,no machine reading in development
+EF-G,EF-E,excluded,development readings only,no machine reading in development
+EF-G,EF-M,excluded,development readings only,development readings only
+EF-G,EF-L,excluded,development readings only,no machine reading in development
+EF-G,EF-NG,excluded,development readings only,development readings only
+EF-G,EF-D,excluded,development readings only,development readings only
+EF-G,EF-O,excluded,development readings only,development readings only
+EF-W,EF-H,excluded,no machine reading in development,development readings only
+EF-W,EF-N,excluded,no machine reading in development,development readings only
+EF-W,EF-I,excluded,no machine reading in development,development readings only
+EF-W,EF-J,excluded,no machine reading in development,development readings only
+EF-W,EF-IH,excluded,no machine reading in development,no machine reading in development
+EF-W,EF-P,excluded,no machine reading in development,no machine reading in development
+EF-W,EF-Z,excluded,no machine reading in development,no machine reading in development
+EF-W,EF-S,excluded,no machine reading in development,no machine reading in development
+EF-W,EF-T,excluded,no machine reading in development,development readings only
+EF-W,EF-B,excluded,no machine reading in development,no machine reading in development
+EF-W,EF-E,excluded,no machine reading in development,no machine reading in development
+EF-W,EF-M,excluded,no machine reading in development,development readings only
+EF-W,EF-L,excluded,no machine reading in development,no machine reading in development
+EF-W,EF-NG,excluded,no machine reading in development,development readings only
+EF-W,EF-D,excluded,no machine reading in development,development readings only
+EF-W,EF-O,excluded,no machine reading in development,development readings only
+EF-H,EF-N,excluded,development readings only,development readings only
+EF-H,EF-I,excluded,development readings only,development readings only
+EF-H,EF-J,excluded,development readings only,development readings only
+EF-H,EF-IH,excluded,development readings only,no machine reading in development
+EF-H,EF-P,excluded,development readings only,no machine reading in development
+EF-H,EF-Z,excluded,development readings only,no machine reading in development
+EF-H,EF-S,excluded,development readings only,no machine reading in development
+EF-H,EF-T,excluded,development readings only,development readings only
+EF-H,EF-B,excluded,development readings only,no machine reading in development
+EF-H,EF-E,excluded,development readings only,no machine reading in development
+EF-H,EF-M,excluded,development readings only,development readings only
+EF-H,EF-L,excluded,development readings only,no machine reading in development
+EF-H,EF-NG,excluded,development readings only,development readings only
+EF-H,EF-D,excluded,development readings only,development readings only
+EF-H,EF-O,excluded,development readings only,development readings only
+EF-N,EF-I,excluded,development readings only,development readings only
+EF-N,EF-J,excluded,development readings only,development readings only
+EF-N,EF-IH,excluded,development readings only,no machine reading in development
+EF-N,EF-P,excluded,development readings only,no machine reading in development
+EF-N,EF-Z,excluded,development readings only,no machine reading in development
+EF-N,EF-S,excluded,development readings only,no machine reading in development
+EF-N,EF-T,excluded,development readings only,development readings only
+EF-N,EF-B,excluded,development readings only,no machine reading in development
+EF-N,EF-E,excluded,development readings only,no machine reading in development
+EF-N,EF-M,excluded,development readings only,development readings only
+EF-N,EF-L,excluded,development readings only,no machine reading in development
+EF-N,EF-NG,excluded,development readings only,development readings only
+EF-N,EF-D,excluded,development readings only,development readings only
+EF-N,EF-O,excluded,development readings only,development readings only
+EF-I,EF-J,excluded,development readings only,development readings only
+EF-I,EF-IH,excluded,development readings only,no machine reading in development
+EF-I,EF-P,excluded,development readings only,no machine reading in development
+EF-I,EF-Z,excluded,development readings only,no machine reading in development
+EF-I,EF-S,excluded,development readings only,no machine reading in development
+EF-I,EF-T,excluded,development readings only,development readings only
+EF-I,EF-B,excluded,development readings only,no machine reading in development
+EF-I,EF-E,excluded,development readings only,no machine reading in development
+EF-I,EF-M,excluded,development readings only,development readings only
+EF-I,EF-L,excluded,development readings only,no machine reading in development
+EF-I,EF-NG,excluded,development readings only,development readings only
+EF-I,EF-D,excluded,development readings only,development readings only
+EF-I,EF-O,excluded,development readings only,development readings only
+EF-J,EF-IH,excluded,development readings only,no machine reading in development
+EF-J,EF-P,excluded,development readings only,no machine reading in development
+EF-J,EF-Z,excluded,development readings only,no machine reading in development
+EF-J,EF-S,excluded,development readings only,no machine reading in development
+EF-J,EF-T,excluded,development readings only,development readings only
+EF-J,EF-B,excluded,development readings only,no machine reading in development
+EF-J,EF-E,excluded,development readings only,no machine reading in development
+EF-J,EF-M,excluded,development readings only,development readings only
+EF-J,EF-L,excluded,development readings only,no machine reading in development
+EF-J,EF-NG,excluded,development readings only,development readings only
+EF-J,EF-D,excluded,development readings only,development readings only
+EF-J,EF-O,excluded,development readings only,development readings only
+EF-IH,EF-P,excluded,no machine reading in development,no machine reading in development
+EF-IH,EF-Z,excluded,no machine reading in development,no machine reading in development
+EF-IH,EF-S,excluded,no machine reading in development,no machine reading in development
+EF-IH,EF-T,excluded,no machine reading in development,development readings only
+EF-IH,EF-B,excluded,no machine reading in development,no machine reading in development
+EF-IH,EF-E,excluded,no machine reading in development,no machine reading in development
+EF-IH,EF-M,excluded,no machine reading in development,development readings only
+EF-IH,EF-L,excluded,no machine reading in development,no machine reading in development
+EF-IH,EF-NG,excluded,no machine reading in development,development readings only
+EF-IH,EF-D,excluded,no machine reading in development,development readings only
+EF-IH,EF-O,excluded,no machine reading in development,development readings only
+EF-P,EF-Z,excluded,no machine reading in development,no machine reading in development
+EF-P,EF-S,excluded,no machine reading in development,no machine reading in development
+EF-P,EF-T,excluded,no machine reading in development,development readings only
+EF-P,EF-B,excluded,no machine reading in development,no machine reading in development
+EF-P,EF-E,excluded,no machine reading in development,no machine reading in development
+EF-P,EF-M,excluded,no machine reading in development,development readings only
+EF-P,EF-L,excluded,no machine reading in development,no machine reading in development
+EF-P,EF-NG,excluded,no machine reading in development,development readings only
+EF-P,EF-D,excluded,no machine reading in development,development readings only
+EF-P,EF-O,excluded,no machine reading in development,development readings only
+EF-Z,EF-S,excluded,no machine reading in development,no machine reading in development
+EF-Z,EF-T,excluded,no machine reading in development,development readings only
+EF-Z,EF-B,excluded,no machine reading in development,no machine reading in development
+EF-Z,EF-E,excluded,no machine reading in development,no machine reading in development
+EF-Z,EF-M,excluded,no machine reading in development,development readings only
+EF-Z,EF-L,excluded,no machine reading in development,no machine reading in development
+EF-Z,EF-NG,excluded,no machine reading in development,development readings only
+EF-Z,EF-D,excluded,no machine reading in development,development readings only
+EF-Z,EF-O,excluded,no machine reading in development,development readings only
+EF-S,EF-T,excluded,no machine reading in development,development readings only
+EF-S,EF-B,excluded,no machine reading in development,no machine reading in development
+EF-S,EF-E,excluded,no machine reading in development,no machine reading in development
+EF-S,EF-M,excluded,no machine reading in development,development readings only
+EF-S,EF-L,excluded,no machine reading in development,no machine reading in development
+EF-S,EF-NG,excluded,no machine reading in development,development readings only
+EF-S,EF-D,excluded,no machine reading in development,development readings only
+EF-S,EF-O,excluded,no machine reading in development,development readings only
+EF-T,EF-B,excluded,development readings only,no machine reading in development
+EF-T,EF-E,excluded,development readings only,no machine reading in development
+EF-T,EF-M,excluded,development readings only,development readings only
+EF-T,EF-L,excluded,development readings only,no machine reading in development
+EF-T,EF-NG,excluded,development readings only,development readings only
+EF-T,EF-D,excluded,development readings only,development readings only
+EF-T,EF-O,excluded,development readings only,development readings only
+EF-B,EF-E,excluded,no machine reading in development,no machine reading in development
+EF-B,EF-M,excluded,no machine reading in development,development readings only
+EF-B,EF-L,excluded,no machine reading in development,no machine reading in development
+EF-B,EF-NG,excluded,no machine reading in development,development readings only
+EF-B,EF-D,excluded,no machine reading in development,development readings only
+EF-B,EF-O,excluded,no machine reading in development,development readings only
+EF-E,EF-M,excluded,no machine reading in development,development readings only
+EF-E,EF-L,excluded,no machine reading in development,no machine reading in development
+EF-E,EF-NG,excluded,no machine reading in development,development readings only
+EF-E,EF-D,excluded,no machine reading in development,development readings only
+EF-E,EF-O,excluded,no machine reading in development,development readings only
+EF-M,EF-L,excluded,development readings only,no machine reading in development
+EF-M,EF-NG,excluded,development readings only,development readings only
+EF-M,EF-D,excluded,development readings only,development readings only
+EF-M,EF-O,excluded,development readings only,development readings only
+EF-L,EF-NG,excluded,no machine reading in development,development readings only
+EF-L,EF-D,excluded,no machine reading in development,development readings only
+EF-L,EF-O,excluded,no machine reading in development,development readings only
+EF-NG,EF-D,excluded,development readings only,development readings only
+EF-NG,EF-O,excluded,development readings only,development readings only
+EF-D,EF-O,excluded,development readings only,development readings only
