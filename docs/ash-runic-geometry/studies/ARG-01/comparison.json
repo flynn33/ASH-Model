@@ -1,0 +1,187 @@
+{
+  "protocol": "ARG-01-pilot-2",
+  "candidate_image": {
+    "source_id": "RUNOR-VG207",
+    "family_id": "DIE-260",
+    "use": "development",
+    "accession": "SHM 14392",
+    "object_url": "https://samlingar.shm.se/object/E2FF33ED-9938-4753-9B89-3C68CEAD394F",
+    "url": "https://commons.wikimedia.org/wiki/File:Grumpanbrakteaten_-_Historiska_museet_-_111180_HST.jpg",
+    "original_url": "https://upload.wikimedia.org/wikipedia/commons/1/10/Grumpanbrakteaten_-_Historiska_museet_-_111180_HST.jpg",
+    "credit": "Ulf Bruxe, SHM",
+    "date": "1993-07-14",
+    "revision_utc": "2024-02-22T14:43Z",
+    "license": "https://creativecommons.org/licenses/by/4.0/",
+    "retrieved": "2027-01-01",
+    "listed_pixels": [
+      3072,
+      2048
+    ],
+    "jpeg_sha256": "745e791a9544a8f81ee61b546bd26a2c1bac9a1b17ff5da8fd6d9e032e080c60",
+    "raster_rgb_sha256": "253f54c7d773f48aed32c3065c1478ef61ba21ecf170f9baf24293b7c1115a37",
+    "decoder": "Pillow 13.0.0 RGB8, original axes",
+    "orientation_exif": null,
+    "physical_scale": null
+  },
+  "candidates": [
+    {
+      "form_id": "VG207-R-07",
+      "rect_xyxy": [
+        1791,
+        1343,
+        1936,
+        1489
+      ],
+      "crop_sha256": "a169e3c48abeae217babfa2551a90fa8d57e7a90fd02b81ce4557858dc85eac6",
+      "rgb_sha256": "d534b83ded3c3e5a9f21a72055c2ceb8c9f3e9accd72f427c8090e343538f046"
+    },
+    {
+      "form_id": "VG207-R-12",
+      "rect_xyxy": [
+        1806,
+        643,
+        1946,
+        794
+      ],
+      "crop_sha256": "705da6ec3f24fa8e55ee5afa5e7f731f8dcc1f70038b78eaf8911cdf5305689d",
+      "rgb_sha256": "ed80d8efb7576f50ef3c7e68283b433e5bc130d153d10a18ffe8936a9427453a"
+    },
+    {
+      "form_id": "VG207-R-17",
+      "rect_xyxy": [
+        1177,
+        716,
+        1292,
+        827
+      ],
+      "crop_sha256": "9d56da2c816f212f34a0430318a39fe866388ec58876a205efbaa121bfc453d5",
+      "rgb_sha256": "cb8b822be5d0d92f363594c1cfca9c46d68ba1f6d18d4a47c5fb574fa95ab5ea"
+    },
+    {
+      "form_id": "VG207-R-24",
+      "rect_xyxy": [
+        1136,
+        1246,
+        1265,
+        1384
+      ],
+      "crop_sha256": "af72d6130f696ef9a1e2cffe1b5fa0a5a20406e68ff29071a5d666b141618c89",
+      "rgb_sha256": "48cda1d404884afce054ae504b2d6ddf1c0fdf63990e11d48b771baf8f02e954"
+    }
+  ],
+  "registration_sha256": "aafa6ae70a36644d1c0174841147f5037ed58fb6577cdd9f4c2dc218786f8453",
+  "analysis_utc": "2027-01-01T23:50:30Z",
+  "registered_utc": "2027-01-01T23:54:16.456621+00:00",
+  "plan_sha256": "460e248deabf7c0b5cfa275ca2829b1e2cb73ba984d05ea9162a77cd56d5ae26",
+  "readings": [
+    {
+      "set": "G",
+      "kind": "machine",
+      "reader_id": "machine-G",
+      "received_utc": "2027-01-02T00:05:41.035194+00:00",
+      "locked_sha256": "bdf70ca3ccfa724faef979aa3acb8b54c42508b54bf3f48c841d7ff5c8b16984",
+      "export": "grumpan.json"
+    },
+    {
+      "set": "H",
+      "kind": "machine",
+      "reader_id": "machine-H",
+      "received_utc": "2027-01-02T00:05:41.057764+00:00",
+      "locked_sha256": "a9c286f77db672fac51423d7a79ee37086e6a3d1fed2e7d9b149a0d00a0aabbc",
+      "export": "grumpan.json"
+    }
+  ],
+  "kylver_registry_sha256": "56538f3ee188713bd9c0a06cce6ef8dbbfd7bb639c4a089873b550a159da59a3",
+  "approved_forms": [],
+  "readers_sha256": "f6b9a80a48e1327bfb6b93307945bb5ec575bd28274ca551f743b4b5a34eee75",
+  "landmarks": {
+    "07": {
+      "left end": [
+        "s1:0",
+        "s1:0"
+      ],
+      "turn": [
+        "s2:1",
+        "s1:1"
+      ],
+      "top": [
+        "s3:1",
+        "s2:1"
+      ],
+      "lower start": [
+        "s5:0",
+        "s3:0"
+      ],
+      "bottom": [
+        "s5:1",
+        "s3:1"
+      ]
+    },
+    "12": {
+      "lower left": [
+        "s1:0",
+        "s4:1"
+      ],
+      "left turn": [
+        "s1:1",
+        "s1:0"
+      ],
+      "top": [
+        "s2:1",
+        "s1:1"
+      ],
+      "right turn": [
+        "s3:1",
+        "s2:1"
+      ],
+      "lower right": [
+        "s4:1",
+        "s3:1"
+      ]
+    },
+    "17": {
+      "upper left": [
+        "s1:0",
+        "s1:0"
+      ],
+      "lower right": [
+        "s1:1",
+        "s1:1"
+      ]
+    },
+    "24": {
+      "left end": [
+        "s1:0",
+        "s1:0"
+      ],
+      "turn": [
+        "s1:1",
+        "s1:1"
+      ],
+      "upper end": [
+        "s2:1",
+        "s2:1"
+      ],
+      "lower start": [
+        "s3:0",
+        "s3:0"
+      ],
+      "bottom": [
+        "s3:1",
+        "s3:1"
+      ],
+      "right start": [
+        "s4:0",
+        "s4:0"
+      ],
+      "right end": [
+        "s4:1",
+        "s4:1"
+      ]
+    }
+  },
+  "outer_tips": {
+    "G": null,
+    "H": null
+  }
+}

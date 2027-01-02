@@ -65,10 +65,10 @@ def load_cases(registry, receipts=None):
     return validate_readers(registry, registry, readers, "AB", set(MATCHES), receipts)
 
 
-def validate_readers(registry, batch, readers, labels, forms, receipts=None):
+def validate_readers(registry, batch, readers, labels, forms, receipts=None, *, prefix="G88-A-", sizes=None):
     require_unique(batch["candidates"], ("form_id", "crop_sha256"))
     items = {c["crop_sha256"]: c for c in batch["candidates"]}
-    expected = {"G88-A-" + key for key in forms}
+    expected = {prefix + key for key in forms}
     if {item["form_id"] for item in items.values()} != expected:
         raise ValueError("incomplete crop register")
     logs = batch["readings"]
@@ -105,8 +105,8 @@ def validate_readers(registry, batch, readers, labels, forms, receipts=None):
             item = items[case["sha256"]]
             if item["form_id"] != case["form_id"]:
                 raise ValueError("form and crop disagree")
-            cases[label, case["form_id"][-2:]] = check_case(
-                case, item, registry["candidate_image"]["listed_pixels"])
+            size = sizes[case["form_id"]] if sizes else registry["candidate_image"]["listed_pixels"]
+            cases[label, case["form_id"].removeprefix(prefix)] = check_case(case, item, size)
     return cases
 
 

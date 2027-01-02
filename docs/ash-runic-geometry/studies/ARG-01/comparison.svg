@@ -1,0 +1,68 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1120" height="498" viewBox="0 0 1120 498" role="img" aria-labelledby="title desc">
+<title id="title">Position 07 · Acute angles in two printed drawings</title>
+<desc id="desc">Two machine readers used outer tips. Scanlines used interior bands. All three measurements give a larger angle in the Grumpan drawing. Each row lists the nominal angle and its conditional range in degrees.</desc>
+<rect width="1120" height="498" fill="#f1f5f6"/>
+<g font-family="Arial, Helvetica, sans-serif" font-size="18" fill="#183844">
+<text x="28" y="35" font-weight="bold" fill="#45606c">ARG-01   /   POSITION 07</text>
+<text x="28" y="74" font-weight="bold" font-size="32">Acute angles in the printed drawings</text>
+<text x="1092" y="73" text-anchor="end" fill="#45606c">1934 illustrations  ·  degrees</text>
+<rect x="16" y="126" width="1088" height="86" rx="6" fill="white"/>
+<rect x="16" y="218" width="1088" height="86" rx="6" fill="white"/>
+<rect x="16" y="310" width="1088" height="86" rx="6" fill="white"/>
+<text x="244" y="113" text-anchor="middle" fill="#45606c">30°</text>
+<path d="M244 126V396" stroke="#c8d7db"/>
+<text x="319" y="113" text-anchor="middle" fill="#45606c">35°</text>
+<path d="M319 126V396" stroke="#c8d7db"/>
+<text x="394" y="113" text-anchor="middle" fill="#45606c">40°</text>
+<path d="M394 126V396" stroke="#c8d7db"/>
+<text x="469" y="113" text-anchor="middle" fill="#45606c">45°</text>
+<path d="M469 126V396" stroke="#c8d7db"/>
+<text x="544" y="113" text-anchor="middle" fill="#45606c">50°</text>
+<path d="M544 126V396" stroke="#c8d7db"/>
+<text x="619" y="113" text-anchor="middle" fill="#45606c">55°</text>
+<path d="M619 126V396" stroke="#c8d7db"/>
+<text x="694" y="113" text-anchor="middle" fill="#45606c">60°</text>
+<path d="M694 126V396" stroke="#c8d7db"/>
+<text x="769" y="113" text-anchor="middle" fill="#45606c">65°</text>
+<path d="M769 126V396" stroke="#c8d7db"/>
+<text x="28" y="113" font-weight="bold">Method</text>
+<text x="132" y="113" font-weight="bold">Drawing</text>
+<text x="898" y="113" font-weight="bold" text-anchor="end">Nominal</text>
+<text x="1090" y="113" font-weight="bold" text-anchor="end">Range</text>
+<text x="28" y="175" font-weight="bold">Reader I</text>
+<text x="132" y="157" fill="#006e72">Kylver</text>
+<path d="M282.968 151H374.637M282.968 144v14M374.637 144v14" stroke="#006e72" stroke-width="2.5"/>
+<circle cx="328.803" cy="151" r="5" fill="#006e72"/>
+<text x="898" y="157" font-weight="bold" text-anchor="end">35.65°</text>
+<text x="1090" y="157" text-anchor="end">32.60° – 38.71°</text>
+<text x="132" y="193" fill="#a44413">Grumpan</text>
+<path d="M434.620 187H740.264M434.620 180v14M740.264 180v14" stroke="#a44413" stroke-width="2.5"/>
+<circle cx="587.442" cy="187" r="5" fill="#a44413"/>
+<text x="898" y="193" font-weight="bold" text-anchor="end">52.90°</text>
+<text x="1090" y="193" text-anchor="end">42.71° – 63.08°</text>
+<text x="28" y="267" font-weight="bold">Reader J</text>
+<text x="132" y="249" fill="#006e72">Kylver</text>
+<path d="M275.388 243H367.783M275.388 236v14M367.783 236v14" stroke="#006e72" stroke-width="2.5"/>
+<circle cx="321.586" cy="243" r="5" fill="#006e72"/>
+<text x="898" y="249" font-weight="bold" text-anchor="end">35.17°</text>
+<text x="1090" y="249" text-anchor="end">32.09° – 38.25°</text>
+<text x="132" y="285" fill="#a44413">Grumpan</text>
+<path d="M454.525 279H761.253M454.525 272v14M761.253 272v14" stroke="#a44413" stroke-width="2.5"/>
+<circle cx="607.889" cy="279" r="5" fill="#a44413"/>
+<text x="898" y="285" font-weight="bold" text-anchor="end">54.26°</text>
+<text x="1090" y="285" text-anchor="end">44.03° – 64.48°</text>
+<text x="28" y="359" font-weight="bold">Scanlines</text>
+<text x="132" y="341" fill="#006e72">Kylver</text>
+<path d="M271.969 335H291.181M271.969 328v14M291.181 328v14" stroke="#006e72" stroke-width="2.5"/>
+<circle cx="279.917" cy="335" r="5" fill="#006e72"/>
+<text x="898" y="341" font-weight="bold" text-anchor="end">32.39°</text>
+<text x="1090" y="341" text-anchor="end">31.86° – 33.15°</text>
+<text x="132" y="377" fill="#a44413">Grumpan</text>
+<path d="M556.802 371H569.778M556.802 364v14M569.778 364v14" stroke="#a44413" stroke-width="2.5"/>
+<circle cx="558.896" cy="371" r="5" fill="#a44413"/>
+<text x="898" y="377" font-weight="bold" text-anchor="end">50.99°</text>
+<text x="1090" y="377" text-anchor="end">50.85° – 51.72°</text>
+<text x="28" y="431">Reader ranges use the reported endpoint radii. Scanline ranges span 27 settings of row position and ink threshold.</text>
+<text x="28" y="464" font-weight="bold">The ranges describe measurements of the illustrations only. They do not estimate angles on the objects.</text>
+</g>
+</svg>

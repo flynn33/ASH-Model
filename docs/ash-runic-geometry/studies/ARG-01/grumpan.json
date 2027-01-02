@@ -1,0 +1,1219 @@
+{
+  "G": {
+    "protocol": "ARG-01-pilot-2",
+    "set": "G",
+    "reader_id": "machine-G",
+    "submitted_utc": "2027-01-01T23:56:54Z",
+    "viewer_and_version": "Pillow 13.0.0, Python 3.12.16, view_image (version unavailable)",
+    "prior_exposure": "I saw the project name and the task instructions before opening the crops. I have no known prior exposure to these specific crops. I cannot audit prior machine training exposure. The crops suggested marks in metallic relief. I did not identify the specific source or inscription while recording observations. I first saw the source name in CREDIT.md after recording all four.",
+    "cases": [
+      {
+        "sha256": "a169e3c48abeae217babfa2551a90fa8d57e7a90fd02b81ce4557858dc85eac6",
+        "status": "uncertain",
+        "zoom": "1x and 8x",
+        "display_adjustments": "Native PNG and nearest-neighbor RGB enlargement with coordinate ticks outside the crop. No rotation, smoothing or contrast change. Sampled integer luminance values from the original pixels using Pillow L conversion.",
+        "increment_px": 1,
+        "orientation": "A shallow central bend turns upward on the right. A lower run is nearly vertical. Reading direction unknown.",
+        "geometry": {
+          "units": "px",
+          "segments": [
+            {
+              "id": "s1",
+              "ends": [
+                [
+                  56,
+                  72
+                ],
+                [
+                  65,
+                  68
+                ]
+              ]
+            },
+            {
+              "id": "s2",
+              "ends": [
+                [
+                  65,
+                  68
+                ],
+                [
+                  76,
+                  71
+                ]
+              ]
+            },
+            {
+              "id": "s3",
+              "ends": [
+                [
+                  76,
+                  71
+                ],
+                [
+                  87,
+                  40
+                ]
+              ]
+            },
+            {
+              "id": "s4",
+              "ends": [
+                [
+                  81,
+                  87
+                ],
+                [
+                  68,
+                  97
+                ]
+              ]
+            },
+            {
+              "id": "s5",
+              "ends": [
+                [
+                  68,
+                  97
+                ],
+                [
+                  66,
+                  135
+                ]
+              ]
+            }
+          ],
+          "gaps": [
+            {
+              "status": "unknown",
+              "adjacent": [
+                "s3",
+                "s4"
+              ],
+              "ends": [
+                [
+                  76,
+                  71
+                ],
+                [
+                  81,
+                  87
+                ]
+              ]
+            }
+          ],
+          "contacts": [
+            {
+              "point": [
+                65,
+                68
+              ],
+              "segments": [
+                "s1",
+                "s2"
+              ],
+              "alternatives": [
+                "junction"
+              ]
+            },
+            {
+              "point": [
+                76,
+                71
+              ],
+              "segments": [
+                "s2",
+                "s3"
+              ],
+              "alternatives": [
+                "junction"
+              ]
+            },
+            {
+              "point": [
+                68,
+                97
+              ],
+              "segments": [
+                "s4",
+                "s5"
+              ],
+              "alternatives": [
+                "junction"
+              ]
+            }
+          ]
+        },
+        "support": [
+          {
+            "id": "s1",
+            "radii_px": [
+              4,
+              3
+            ],
+            "endpoint_evidence": [
+              "Weak narrow light trace below the shadow of the upper rim.",
+              "Small bright patch just left of the crop center."
+            ],
+            "split_reason": "The lit trace changes slope at the small bright patch."
+          },
+          {
+            "id": "s2",
+            "radii_px": [
+              3,
+              3
+            ],
+            "endpoint_evidence": [
+              "Same bright patch below the upper shadow.",
+              "Pale low point immediately left of the steep light edge."
+            ],
+            "split_reason": "Shallow descent into the base of the steeper edge."
+          },
+          {
+            "id": "s3",
+            "radii_px": [
+              3,
+              5
+            ],
+            "endpoint_evidence": [
+              "Lower turn into a much steeper highlight.",
+              "Crest tapers near the upper shadow. The upper part is indistinct."
+            ],
+            "split_reason": "The near-upright edge meets the shallow central run at a visible turn."
+          },
+          {
+            "id": "s4",
+            "radii_px": [
+              5,
+              3
+            ],
+            "endpoint_evidence": [
+              "Faint short oblique trace below the darker central area.",
+              "Brighter cap of the long lower highlight."
+            ],
+            "split_reason": "Possible change from a weak sloping patch into the much stronger steep lower ridge."
+          },
+          {
+            "id": "s5",
+            "radii_px": [
+              3,
+              4
+            ],
+            "endpoint_evidence": [
+              "Cap of the lower highlight.",
+              "Highlight turns into a slanted rim at the bottom."
+            ],
+            "split_reason": "The brighter near-vertical part separates from the short oblique trace."
+          }
+        ],
+        "notes": "The upper lit edge bows slightly and broadens around (79,58). The line is an approximation within the broad edge. Crests appear to turn at the contacts without crossing. The lower connection is faint. In the dull central patch, small pale spots around (70,80) do not give a clear continuous path. I cannot tell if the lower ridge belongs with the upper bend. I excluded the strong upper-left frame and its dark shadow, the sloping lower-right rim, the pale chevron on the right and the fragmented relief to the left. Blur limits inspection of the tips and central patch.",
+        "form_id": "VG207-R-07"
+      },
+      {
+        "sha256": "705da6ec3f24fa8e55ee5afa5e7f731f8dcc1f70038b78eaf8911cdf5305689d",
+        "status": "uncertain",
+        "zoom": "1x and 8x",
+        "display_adjustments": "Native PNG and nearest-neighbor RGB enlargement with coordinate ticks outside the crop. No rotation, smoothing or contrast change. Sampled integer luminance values from the original pixels using Pillow L conversion.",
+        "increment_px": 1,
+        "orientation": "Two close central ridges rise to the right. The lower rim runs down to the right. Reading direction unknown.",
+        "geometry": {
+          "units": "px",
+          "segments": [
+            {
+              "id": "s1",
+              "ends": [
+                [
+                  61,
+                  105
+                ],
+                [
+                  61,
+                  91
+                ]
+              ]
+            },
+            {
+              "id": "s2",
+              "ends": [
+                [
+                  61,
+                  91
+                ],
+                [
+                  80,
+                  73
+                ]
+              ]
+            },
+            {
+              "id": "s3",
+              "ends": [
+                [
+                  80,
+                  73
+                ],
+                [
+                  82,
+                  87
+                ]
+              ]
+            },
+            {
+              "id": "s4",
+              "ends": [
+                [
+                  82,
+                  87
+                ],
+                [
+                  65,
+                  107
+                ]
+              ]
+            }
+          ],
+          "gaps": [],
+          "contacts": [
+            {
+              "point": [
+                61,
+                91
+              ],
+              "segments": [
+                "s1",
+                "s2"
+              ],
+              "alternatives": [
+                "junction"
+              ]
+            },
+            {
+              "point": [
+                80,
+                73
+              ],
+              "segments": [
+                "s2",
+                "s3"
+              ],
+              "alternatives": [
+                "junction"
+              ]
+            },
+            {
+              "point": [
+                82,
+                87
+              ],
+              "segments": [
+                "s3",
+                "s4"
+              ],
+              "alternatives": [
+                "junction"
+              ]
+            }
+          ]
+        },
+        "support": [
+          {
+            "id": "s1",
+            "radii_px": [
+              4,
+              3
+            ],
+            "endpoint_evidence": [
+              "Narrow pale strip separates from the bright lower rim.",
+              "Low-contrast corner just above the rim where the strip turns to the right."
+            ],
+            "split_reason": "A short steep section below the oblique crest is visible against a darker strip on its right."
+          },
+          {
+            "id": "s2",
+            "radii_px": [
+              3,
+              4
+            ],
+            "endpoint_evidence": [
+              "Corner at the end of the steep section.",
+              "Blunt top of the left crest where it widens into a diffuse patch."
+            ],
+            "split_reason": "The crest changes direction at both ends."
+          },
+          {
+            "id": "s3",
+            "radii_px": [
+              4,
+              3
+            ],
+            "endpoint_evidence": [
+              "Faint light strip at the upper end of the left crest.",
+              "Bright spot marking the upper tip of the right crest."
+            ],
+            "split_reason": "Possible short connecting face between the two oblique crests. Its margins are hard to distinguish."
+          },
+          {
+            "id": "s4",
+            "radii_px": [
+              3,
+              4
+            ],
+            "endpoint_evidence": [
+              "Bright spot at the upper end of the sharper crest.",
+              "Right crest merges into the light rim."
+            ],
+            "split_reason": "The brighter crest turns away from the faint near-vertical strip."
+          }
+        ],
+        "notes": "I selected the pair of lit ridges nearest the middle. The highlights appear continuous through the three turns, without visible through-running lines. The upper connection is weak and could be glare. No clear intervening gap is visible. The lower ends dissolve into a diagonal frame, so connectivity along the bottom is unknown. The strip beneath the right crest looks like shadow. I excluded the frame, the detached oblique highlight at upper left, and a fainter oblique line to the right. A small light patch near (69,66) has no clear attachment or distinct pair of ends and could be part of another mark.",
+        "form_id": "VG207-R-12"
+      },
+      {
+        "sha256": "9d56da2c816f212f34a0430318a39fe866388ec58876a205efbaa121bfc453d5",
+        "status": "uncertain",
+        "zoom": "1x and 8x",
+        "display_adjustments": "Native PNG and nearest-neighbor RGB enlargement with coordinate ticks outside the crop. No rotation, smoothing or contrast change. Sampled integer luminance values from the original pixels using Pillow L conversion.",
+        "increment_px": 1,
+        "orientation": "Longest visible run descends to the right in the supplied crop. Reading direction unknown.",
+        "geometry": {
+          "units": "px",
+          "segments": [
+            {
+              "id": "s1",
+              "ends": [
+                [
+                  32,
+                  34
+                ],
+                [
+                  64,
+                  60
+                ]
+              ]
+            },
+            {
+              "id": "s2",
+              "ends": [
+                [
+                  77,
+                  51
+                ],
+                [
+                  77,
+                  69
+                ]
+              ]
+            },
+            {
+              "id": "s3",
+              "ends": [
+                [
+                  40,
+                  87
+                ],
+                [
+                  54,
+                  80
+                ]
+              ]
+            },
+            {
+              "id": "s4",
+              "ends": [
+                [
+                  54,
+                  80
+                ],
+                [
+                  64,
+                  81
+                ]
+              ]
+            }
+          ],
+          "gaps": [
+            {
+              "status": "unknown",
+              "adjacent": [
+                "s1",
+                "s2"
+              ],
+              "ends": [
+                [
+                  64,
+                  60
+                ],
+                [
+                  77,
+                  69
+                ]
+              ]
+            },
+            {
+              "status": "unknown",
+              "adjacent": [
+                "s4"
+              ],
+              "ends": [
+                [
+                  64,
+                  81
+                ],
+                null
+              ]
+            }
+          ],
+          "contacts": [
+            {
+              "point": [
+                54,
+                80
+              ],
+              "segments": [
+                "s3",
+                "s4"
+              ],
+              "alternatives": [
+                "junction"
+              ]
+            }
+          ]
+        },
+        "support": [
+          {
+            "id": "s1",
+            "radii_px": [
+              5,
+              5
+            ],
+            "endpoint_evidence": [
+              "Narrow highlight separates from the wide sloping band on the left.",
+              "Highlight fades into mottled brown above a long shadow."
+            ],
+            "split_reason": null
+          },
+          {
+            "id": "s2",
+            "radii_px": [
+              4,
+              5
+            ],
+            "endpoint_evidence": [
+              "Light spot beneath the large dark round area.",
+              "Weak vertical highlight loses separation from the bright right-hand diagonal."
+            ],
+            "split_reason": null
+          },
+          {
+            "id": "s3",
+            "radii_px": [
+              4,
+              3
+            ],
+            "endpoint_evidence": [
+              "The short lower bright lip tapers out above a dark patch.",
+              "Brightest part of the lip where it levels out."
+            ],
+            "split_reason": "Change in the direction of the bright lip at the local high point."
+          },
+          {
+            "id": "s4",
+            "radii_px": [
+              3,
+              4
+            ],
+            "endpoint_evidence": [
+              "Same highlight at the turn.",
+              "End of the flatter light patch over the dark band."
+            ],
+            "split_reason": "Change in the direction of the bright lip at the local high point."
+          }
+        ],
+        "notes": "I follow the lit crests. The broad dark strip below the middle diagonal looks like shadow. Near (70,70) the surface is too blurred to tell if the middle diagonal continues to either short feature. The faint upright may be relief beside the dark round feature at upper right. The lower lip may be curved or separate, with no separation visible between its two portions. I excluded the stronger outer diagonals, the bright lower-left edge and the neighboring upper-right spot. No other contact is resolved.",
+        "form_id": "VG207-R-17"
+      },
+      {
+        "sha256": "af72d6130f696ef9a1e2cffe1b5fa0a5a20406e68ff29071a5d666b141618c89",
+        "status": "uncertain",
+        "zoom": "1x and 8x",
+        "display_adjustments": "Native PNG and nearest-neighbor RGB enlargement with coordinate ticks outside the crop. No rotation, smoothing or contrast change. Sampled integer luminance values from the original pixels using Pillow L conversion.",
+        "increment_px": 1,
+        "orientation": "Central bend opens upward in the crop. Reading direction unknown.",
+        "geometry": {
+          "units": "px",
+          "segments": [
+            {
+              "id": "s1",
+              "ends": [
+                [
+                  44,
+                  54
+                ],
+                [
+                  59,
+                  59
+                ]
+              ]
+            },
+            {
+              "id": "s2",
+              "ends": [
+                [
+                  59,
+                  59
+                ],
+                [
+                  84,
+                  36
+                ]
+              ]
+            },
+            {
+              "id": "s3",
+              "ends": [
+                [
+                  58,
+                  71
+                ],
+                [
+                  50,
+                  96
+                ]
+              ]
+            },
+            {
+              "id": "s4",
+              "ends": [
+                [
+                  80,
+                  58
+                ],
+                [
+                  93,
+                  68
+                ]
+              ]
+            }
+          ],
+          "gaps": [
+            {
+              "status": "unknown",
+              "adjacent": [
+                "s1",
+                "s2",
+                "s3"
+              ],
+              "ends": [
+                [
+                  59,
+                  59
+                ],
+                [
+                  58,
+                  71
+                ]
+              ]
+            },
+            {
+              "status": "unknown",
+              "adjacent": [
+                "s4"
+              ],
+              "ends": [
+                [
+                  80,
+                  58
+                ],
+                null
+              ]
+            }
+          ],
+          "contacts": [
+            {
+              "point": [
+                59,
+                59
+              ],
+              "segments": [
+                "s1",
+                "s2"
+              ],
+              "alternatives": [
+                "junction"
+              ]
+            }
+          ]
+        },
+        "support": [
+          {
+            "id": "s1",
+            "radii_px": [
+              4,
+              3
+            ],
+            "endpoint_evidence": [
+              "First narrow light trace below the dark trough to the upper left.",
+              "Joined bright patch at the low point of the shallow bend."
+            ],
+            "split_reason": "Direction reverses in y where the two highlights meet."
+          },
+          {
+            "id": "s2",
+            "radii_px": [
+              3,
+              6
+            ],
+            "endpoint_evidence": [
+              "Same low point of the bend.",
+              "Light crest broadens into the upper right band and loses its separate outline."
+            ],
+            "split_reason": "Direction reverses in y where the two highlights meet."
+          },
+          {
+            "id": "s3",
+            "radii_px": [
+              3,
+              4
+            ],
+            "endpoint_evidence": [
+              "Small light patch below the bend.",
+              "Near-vertical crest narrows and fades above the lower left rim."
+            ],
+            "split_reason": null
+          },
+          {
+            "id": "s4",
+            "radii_px": [
+              3,
+              3
+            ],
+            "endpoint_evidence": [
+              "Bright tip at the base of a dark area right of the central bend.",
+              "Narrow highlight merges into a much wider diagonal ridge."
+            ],
+            "split_reason": null
+          }
+        ],
+        "notes": "I measured narrow lit ridges in the middle. Both edges turn at the bright low point with no visible continuation through it. A dull interval below it obscures a possible connection to the steep lower stroke. The short stroke on the right could belong to the broader lower-right ridge. Its far end touches that ridge in projection. I excluded both broad parallel bands to upper left and lower right as possible neighbors, the outer diagonal rims, and the rounded patch at the bottom. Dark parallel troughs look like shadows. The upper-right merge and the shadow above the short right stroke preclude determining further contacts.",
+        "form_id": "VG207-R-24"
+      }
+    ]
+  },
+  "H": {
+    "protocol": "ARG-01-pilot-2",
+    "set": "H",
+    "reader_id": "machine-H",
+    "submitted_utc": "2027-01-01T23:57:11Z",
+    "viewer_and_version": "Pillow 13.0.0 on Python 3.12.16, native PNG and local pixel enlargements viewed with view_image (version undisclosed)",
+    "prior_exposure": "I had no case-specific reference, target outline, source credit or other reader data before starting. I know the project concerns runic concepts. As a machine reader I cannot establish whether these images appeared in training. I did not recognize the source while inspecting the crops. I recorded the observations before reading the credit file. The source name became known from the credit only after all four observations were complete.",
+    "cases": [
+      {
+        "sha256": "a169e3c48abeae217babfa2551a90fa8d57e7a90fd02b81ce4557858dc85eac6",
+        "status": "uncertain",
+        "zoom": "1x native, 5x and 8x nearest-neighbor",
+        "display_adjustments": "Original RGB, no rotation or contrast change. Translucent coordinate grid every five native pixels on 8x view only. Numeric Pillow L samples used for local brightness checks.",
+        "increment_px": 1,
+        "orientation": "Short upper elbow with its long arm rising right, a near-vertical lower strip, and a right-hand strip descending right. Reading direction unknown.",
+        "geometry": {
+          "units": "px",
+          "segments": [
+            {
+              "id": "s1",
+              "ends": [
+                [
+                  59,
+                  66
+                ],
+                [
+                  76,
+                  71
+                ]
+              ]
+            },
+            {
+              "id": "s2",
+              "ends": [
+                [
+                  76,
+                  71
+                ],
+                [
+                  87,
+                  39
+                ]
+              ]
+            },
+            {
+              "id": "s3",
+              "ends": [
+                [
+                  68,
+                  97
+                ],
+                [
+                  66,
+                  134
+                ]
+              ]
+            },
+            {
+              "id": "s4",
+              "ends": [
+                [
+                  99,
+                  78
+                ],
+                [
+                  116,
+                  86
+                ]
+              ]
+            }
+          ],
+          "gaps": [
+            {
+              "status": "unknown",
+              "adjacent": [
+                "s1",
+                "s2",
+                "s3"
+              ],
+              "ends": [
+                [
+                  76,
+                  71
+                ],
+                [
+                  68,
+                  97
+                ]
+              ]
+            }
+          ],
+          "contacts": [
+            {
+              "point": [
+                76,
+                71
+              ],
+              "segments": [
+                "s1",
+                "s2"
+              ],
+              "alternatives": [
+                "junction"
+              ]
+            }
+          ]
+        },
+        "support": [
+          {
+            "id": "s1",
+            "radii_px": [
+              5,
+              4
+            ],
+            "endpoint_evidence": [
+              "A thin light run emerges from the mottled area below the upper rail.",
+              "Weak bridge into a brighter, steep strip at a low corner."
+            ],
+            "split_reason": "Apparent turn from shallow to steep at the low corner."
+          },
+          {
+            "id": "s2",
+            "radii_px": [
+              4,
+              5
+            ],
+            "endpoint_evidence": [
+              "Bottom of the bright steep arm at the apparent corner.",
+              "Tip tapers under the dark edge of the upper rail."
+            ],
+            "split_reason": "Direction changes at the lower end shared with s1."
+          },
+          {
+            "id": "s3",
+            "radii_px": [
+              3,
+              4
+            ],
+            "endpoint_evidence": [
+              "Top of a narrow bright streak distinguishable below a mottled interval.",
+              "Streak broadens and turns into a peripheral diagonal."
+            ],
+            "split_reason": null
+          },
+          {
+            "id": "s4",
+            "radii_px": [
+              4,
+              5
+            ],
+            "endpoint_evidence": [
+              "Faint oblique light strip starts in the field to the right.",
+              "Strip disappears into a broader bright area at the lower-right boundary."
+            ],
+            "split_reason": null
+          }
+        ],
+        "notes": "The elbow has a faint continuous low corner and no clear through-path. Its steep arm spreads into two light patches near y=50. A single chord is approximate. The intervening region between the elbow and s3 contains irregular highlights without a traceable join. I cannot tell whether s4 belongs with them or to a neighboring feature. The long bright upper-left rail, its dark flank and the lower-right diagonal are excluded. A patch near (40,91) roughly parallels the upper rail but is too diffuse to isolate as a separate run. No further contact can be distinguished in the mottled center.",
+        "form_id": "VG207-R-07"
+      },
+      {
+        "sha256": "705da6ec3f24fa8e55ee5afa5e7f731f8dcc1f70038b78eaf8911cdf5305689d",
+        "status": "uncertain",
+        "zoom": "1x native, 5x and 8x nearest-neighbor",
+        "display_adjustments": "Original RGB, no rotation or contrast change. Translucent coordinate grid every five native pixels on 8x view only. Numeric Pillow L samples used for local brightness checks.",
+        "increment_px": 1,
+        "orientation": "Two near-parallel central runs rising toward the right. Reading direction unknown.",
+        "geometry": {
+          "units": "px",
+          "segments": [
+            {
+              "id": "s1",
+              "ends": [
+                [
+                  61,
+                  91
+                ],
+                [
+                  81,
+                  73
+                ]
+              ]
+            },
+            {
+              "id": "s2",
+              "ends": [
+                [
+                  81,
+                  73
+                ],
+                [
+                  84,
+                  84
+                ]
+              ]
+            },
+            {
+              "id": "s3",
+              "ends": [
+                [
+                  84,
+                  84
+                ],
+                [
+                  67,
+                  108
+                ]
+              ]
+            },
+            {
+              "id": "s4",
+              "ends": [
+                [
+                  61,
+                  91
+                ],
+                [
+                  60,
+                  103
+                ]
+              ]
+            }
+          ],
+          "gaps": [],
+          "contacts": [
+            {
+              "point": [
+                61,
+                91
+              ],
+              "segments": [
+                "s1",
+                "s4"
+              ],
+              "alternatives": [
+                "junction"
+              ]
+            },
+            {
+              "point": [
+                81,
+                73
+              ],
+              "segments": [
+                "s1",
+                "s2"
+              ],
+              "alternatives": [
+                "junction"
+              ]
+            },
+            {
+              "point": [
+                84,
+                84
+              ],
+              "segments": [
+                "s2",
+                "s3"
+              ],
+              "alternatives": [
+                "junction"
+              ]
+            }
+          ]
+        },
+        "support": [
+          {
+            "id": "s1",
+            "radii_px": [
+              3,
+              4
+            ],
+            "endpoint_evidence": [
+              "The first diagonal light strip turns into a steeper trace here.",
+              "The diagonal broadens into a faint cap near the top."
+            ],
+            "split_reason": "Observed change of direction at either end of the diagonal."
+          },
+          {
+            "id": "s2",
+            "radii_px": [
+              4,
+              3
+            ],
+            "endpoint_evidence": [
+              "Low-contrast rounded transition at top of s1.",
+              "The narrow pale band at x=83 to 84 turns into the stronger diagonal."
+            ],
+            "split_reason": "Weak but traceable near-upright portion between the sloping runs."
+          },
+          {
+            "id": "s3",
+            "radii_px": [
+              3,
+              3
+            ],
+            "endpoint_evidence": [
+              "Upper turn where the stronger descending-left highlight begins.",
+              "Bright lower tip merges with the rail."
+            ],
+            "split_reason": "Change from steep short section at the upper tip."
+          },
+          {
+            "id": "s4",
+            "radii_px": [
+              3,
+              4
+            ],
+            "endpoint_evidence": [
+              "The lower end of the dimmer diagonal turns nearly downward.",
+              "A very weak light strip persists beside the dark channel until it is lost in the rail."
+            ],
+            "split_reason": "Visible change to a steeper run below s1."
+          }
+        ],
+        "notes": "I measured the two central light strips and their much fainter ends. The short turns are rounded and the straight chords are approximate. I recorded junctions where traces continue around the turns without visible through-paths. The cap is weak, especially around (82,76), and could be surface texture. There is no distinct internal interruption I can locate. I excluded the long sloping rails, including the bright span along the lower ends of s3 and s4, and their broad dark flanks. The isolated highlights from about (54,61) to (70,45) and (90,114) to (125,92) appear offset on either side. I cannot establish whether these are neighboring marks or related. The dark region under the top rail and the diffuse patch near (94,77) conceal possible continuations.",
+        "form_id": "VG207-R-12"
+      },
+      {
+        "sha256": "9d56da2c816f212f34a0430318a39fe866388ec58876a205efbaa121bfc453d5",
+        "status": "uncertain",
+        "zoom": "1x native, 5x and 8x nearest-neighbor",
+        "display_adjustments": "Original RGB, no rotation or contrast change. Translucent coordinate grid every five native pixels on 8x view only. Numeric Pillow L samples used for local brightness checks.",
+        "increment_px": 1,
+        "orientation": "Diagonal descending to the right in the supplied view. Reading direction unknown.",
+        "geometry": {
+          "units": "px",
+          "segments": [
+            {
+              "id": "s1",
+              "ends": [
+                [
+                  33,
+                  34
+                ],
+                [
+                  64,
+                  61
+                ]
+              ]
+            }
+          ],
+          "gaps": [],
+          "contacts": []
+        },
+        "support": [
+          {
+            "id": "s1",
+            "radii_px": [
+              5,
+              6
+            ],
+            "endpoint_evidence": [
+              "Narrow lit strip first separates from the oblique upper-left rim here. Its base blends into the rim.",
+              "Last localized bright tip before the strip diffuses into the field. The dark flank extends farther."
+            ],
+            "split_reason": null
+          }
+        ],
+        "notes": "Measured the visible narrow crest, with uncertainty for possible displacement from the body of the relief. A wide dark band just below it has no separate crest and may be shadow. The oblique peripheral rails, the lower near-horizontal mark around y=84 and the rounded feature at upper right with a faint upright below it are excluded. I cannot isolate a connection to those features through the dim patch past the lower-right tip. The upper-left attachment is indistinct. I see no convincing internal break, vertex or contact with another central run. Relief or lighting could account for some of the apparent shape.",
+        "form_id": "VG207-R-17"
+      },
+      {
+        "sha256": "af72d6130f696ef9a1e2cffe1b5fa0a5a20406e68ff29071a5d666b141618c89",
+        "status": "uncertain",
+        "zoom": "1x native, 5x and 8x nearest-neighbor",
+        "display_adjustments": "Original RGB, no rotation or contrast change. Translucent coordinate grid every five native pixels on 8x view only. Numeric Pillow L samples used for local brightness checks.",
+        "increment_px": 1,
+        "orientation": "In image coordinates the middle bend goes down-right and then up-right. Reading direction unknown.",
+        "geometry": {
+          "units": "px",
+          "segments": [
+            {
+              "id": "s1",
+              "ends": [
+                [
+                  45,
+                  54
+                ],
+                [
+                  60,
+                  59
+                ]
+              ]
+            },
+            {
+              "id": "s2",
+              "ends": [
+                [
+                  60,
+                  59
+                ],
+                [
+                  82,
+                  38
+                ]
+              ]
+            },
+            {
+              "id": "s3",
+              "ends": [
+                [
+                  58,
+                  72
+                ],
+                [
+                  50,
+                  97
+                ]
+              ]
+            },
+            {
+              "id": "s4",
+              "ends": [
+                [
+                  80,
+                  59
+                ],
+                [
+                  91,
+                  68
+                ]
+              ]
+            }
+          ],
+          "gaps": [
+            {
+              "status": "unknown",
+              "adjacent": [
+                "s1",
+                "s2",
+                "s3"
+              ],
+              "ends": [
+                [
+                  60,
+                  59
+                ],
+                [
+                  58,
+                  72
+                ]
+              ]
+            }
+          ],
+          "contacts": [
+            {
+              "point": [
+                60,
+                59
+              ],
+              "segments": [
+                "s1",
+                "s2"
+              ],
+              "alternatives": [
+                "junction"
+              ]
+            }
+          ]
+        },
+        "support": [
+          {
+            "id": "s1",
+            "radii_px": [
+              4,
+              3
+            ],
+            "endpoint_evidence": [
+              "Thin highlight emerges from a poorly resolved dark region under the upper sloping band.",
+              "Lower turn of the highlight, shared with s2."
+            ],
+            "split_reason": "The lit strip changes direction at a visible low point."
+          },
+          {
+            "id": "s2",
+            "radii_px": [
+              3,
+              5
+            ],
+            "endpoint_evidence": [
+              "Continuous highlight turns up toward the right here.",
+              "The crest fades and broadens near the oblique right edge."
+            ],
+            "split_reason": "Visible change in direction from s1."
+          },
+          {
+            "id": "s3",
+            "radii_px": [
+              4,
+              4
+            ],
+            "endpoint_evidence": [
+              "Upper tip of the steep bright strip below the bend, after a dim interval.",
+              "Lower tip dims where it approaches the broad band below."
+            ],
+            "split_reason": null
+          },
+          {
+            "id": "s4",
+            "radii_px": [
+              4,
+              3
+            ],
+            "endpoint_evidence": [
+              "Short diagonal appears below a dark patch to the right of the bend.",
+              "Light merges into the longer lower-right diagonal."
+            ],
+            "split_reason": null
+          }
+        ],
+        "notes": "Used narrow light crests. The bend has one visible connected tip with no through-going paths. The dim area below it does not establish continuity with s3. The short s4 could be part of edge relief. A dark trough above it obscures its relation to s2. I excluded the peripheral diagonals sloping down-right and the two long, roughly parallel bands rising to the right near (45,35) and (85,73) as possible boundaries. Whether the long bands belong to the mark is unresolved. I cannot separate any further path from their broad shadows. The curved patch near the bottom right is outside this group.",
+        "form_id": "VG207-R-24"
+      }
+    ]
+  }
+}

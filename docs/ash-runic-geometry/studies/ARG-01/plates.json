@@ -1,0 +1,122 @@
+{
+  "protocol": "ARG-01-pilot-2",
+  "scope": "Exploratory supplement after inspecting the two published illustrations and the photographic exclusions. Compare position 17 under the same rules as the registered photographic test, separately within this illustration stratum. Compare 07 outer-tip acute angles with the same pairing and uncertainty rules. No use as primary forms, direct historical measurements, blind replication or resolution of the pilot. Independent readers see isolated unscaled crops from both illustrations in randomized order. Retain exclusions. Also examine 07 using the existing Kylver scanline protocol on both drawings as a separate sensitivity analysis.",
+  "sources": {
+    "K": {
+      "url": "https://commons.wikimedia.org/wiki/File:Kylverstenen_futhark.jpg",
+      "jpeg_sha256": "b222b49419ef497ce2cefd6b4799ebf139dce7966617f1e7c17414c39bb5b30b",
+      "listed_pixels": [
+        857,
+        140
+      ],
+      "decoder": "Pillow 13.0.0 L8"
+    },
+    "V": {
+      "url": "https://commons.wikimedia.org/wiki/File:Grumpanbrakteaten_futhark.jpg",
+      "jpeg_sha256": "158064b99576fed47e47ee0d175a9377652a7ff8533874bbd9af9aa56074c79d",
+      "listed_pixels": [
+        863,
+        70
+      ],
+      "decoder": "Pillow 13.0.0 L8"
+    }
+  },
+  "candidates": [
+    {
+      "form_id": "K-07",
+      "rect_xyxy": [
+        146,
+        18,
+        188,
+        108
+      ],
+      "crop_sha256": "ca8d7999c145d7fd713789bb9c75944c3324b0c3b740db863edb300be0b4cd49",
+      "l_sha256": "cc55e7b69d01e4608f1ee1faafce8880151d27235b6988f31c0f6e099e630086"
+    },
+    {
+      "form_id": "K-17",
+      "rect_xyxy": [
+        450,
+        36,
+        482,
+        129
+      ],
+      "crop_sha256": "a454ee734cc15b9fbde2b53761241f4cf1d1fb6606031168ce32d64f4ce85ad9",
+      "l_sha256": "8a0de818f91028eef91ed55c3ca9c91f0d2d784224ebd0a368921a55d89ee7f6"
+    },
+    {
+      "form_id": "V-07",
+      "rect_xyxy": [
+        209,
+        2,
+        254,
+        69
+      ],
+      "crop_sha256": "91b31734a18eb7d4add4dd87cdc2949179067897b41beba22625307e14004b2f",
+      "l_sha256": "d97838d055d9f4055b1bc4dd173d599a3bf79e129073f106774610533093fa46"
+    },
+    {
+      "form_id": "V-17",
+      "rect_xyxy": [
+        574,
+        6,
+        612,
+        70
+      ],
+      "crop_sha256": "8ea3c1340281399c0e1c4152f23304ee6518f29f599234aa22ce973c39958eea",
+      "l_sha256": "d741b5420cd6ff689d55262f6b432c2498325c5e9c85def0a39fa79dfb994d2d"
+    }
+  ],
+  "registration_sha256": "98f52e939b48dfd9681f68868f87e553d0267d71c2b42be4205dc64132cde4d3",
+  "registered_utc": "2027-01-02T00:08:34.979885+00:00",
+  "readings": [
+    {
+      "set": "I",
+      "kind": "machine",
+      "reader_id": "machine-I-01",
+      "received_utc": "2027-01-02T00:10:52.955701+00:00",
+      "locked_sha256": "00ca4dbcde03a2b532dbc7a201fe6997c8718eed0aeb0d5cfb1a12da769b6a55",
+      "export": "illustrations.json"
+    },
+    {
+      "set": "J",
+      "kind": "machine",
+      "reader_id": "machine-J",
+      "received_utc": "2027-01-02T00:11:06.686189+00:00",
+      "locked_sha256": "35441e04e553e87bc808ba464f57947a3eca56ee8285b3703c5abbc33e20cc45",
+      "export": "illustrations.json"
+    }
+  ],
+  "approved_forms": [],
+  "readers_sha256": "39538bd370a676061bb1a861f852efa241d87b1d26e5db6ebe9407fa9428d29d",
+  "outer_tips": {
+    "K-07": {
+      "I": [
+        "s1:0",
+        "s3:0",
+        "s6:1",
+        "s4:1"
+      ],
+      "J": [
+        "s1:0",
+        "s2:0",
+        "s6:1",
+        "s4:1"
+      ]
+    },
+    "V-07": {
+      "I": [
+        "s1:0",
+        "s2:0",
+        "s4:1",
+        "s3:1"
+      ],
+      "J": [
+        "s1:0",
+        "s2:0",
+        "s4:1",
+        "s3:1"
+      ]
+    }
+  }
+}

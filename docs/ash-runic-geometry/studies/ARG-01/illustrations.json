@@ -1,0 +1,1336 @@
+{
+  "I": {
+    "protocol": "ARG-01-pilot-2",
+    "set": "I",
+    "reader_id": "machine-I-01",
+    "submitted_utc": "2027-01-02T00:10:39Z",
+    "viewer_and_version": "tools.view_image (version undisclosed), Pillow 13.0.0, CPython 3.12.16",
+    "prior_exposure": "Machine reader. I know the project concerns runes. I have not seen the assigned images, readings or source in this session before this task. Prior exposure during training is unknown. I recognized generic crossed and arrow-like shapes while observing the crops. No particular inscription or source was recognized. I did not open the credit file.",
+    "cases": [
+      {
+        "sha256": "ca8d7999c145d7fd713789bb9c75944c3324b0c3b740db863edb300be0b4cd49",
+        "status": "uncertain",
+        "zoom": "1x and 15x",
+        "display_adjustments": "Native grayscale and nearest-neighbor enlargement with exterior ruler. Checked dark pixel positions at values below 128 in the original. No edits to the mark.",
+        "increment_px": 1,
+        "orientation": "Tall, two diagonals converging near mid-height, then separating.",
+        "geometry": {
+          "units": "px",
+          "segments": [
+            {
+              "id": "s1",
+              "ends": [
+                [
+                  9,
+                  8
+                ],
+                [
+                  12,
+                  15
+                ]
+              ]
+            },
+            {
+              "id": "s2",
+              "ends": [
+                [
+                  12,
+                  15
+                ],
+                [
+                  19,
+                  41
+                ]
+              ]
+            },
+            {
+              "id": "s3",
+              "ends": [
+                [
+                  31,
+                  10
+                ],
+                [
+                  19,
+                  41
+                ]
+              ]
+            },
+            {
+              "id": "s4",
+              "ends": [
+                [
+                  19,
+                  41
+                ],
+                [
+                  9,
+                  79
+                ]
+              ]
+            },
+            {
+              "id": "s5",
+              "ends": [
+                [
+                  19,
+                  41
+                ],
+                [
+                  27,
+                  74
+                ]
+              ]
+            },
+            {
+              "id": "s6",
+              "ends": [
+                [
+                  27,
+                  74
+                ],
+                [
+                  33,
+                  82
+                ]
+              ]
+            }
+          ],
+          "gaps": [],
+          "contacts": [
+            {
+              "point": [
+                12,
+                15
+              ],
+              "segments": [
+                "s1",
+                "s2"
+              ],
+              "alternatives": [
+                "junction"
+              ]
+            },
+            {
+              "point": [
+                19,
+                41
+              ],
+              "segments": [
+                "s2",
+                "s3",
+                "s4",
+                "s5"
+              ],
+              "alternatives": [
+                "crossing",
+                "junction"
+              ]
+            },
+            {
+              "point": [
+                27,
+                74
+              ],
+              "segments": [
+                "s5",
+                "s6"
+              ],
+              "alternatives": [
+                "junction"
+              ]
+            }
+          ]
+        },
+        "support": [
+          {
+            "id": "s1",
+            "radii_px": [
+              1,
+              2
+            ],
+            "endpoint_evidence": [
+              "Single dark pixel at top left.",
+              "Steeper descent begins at the wider patch near row 15."
+            ],
+            "split_reason": "Short oblique tip changes direction near (12,15)."
+          },
+          {
+            "id": "s2",
+            "radii_px": [
+              2,
+              5
+            ],
+            "endpoint_evidence": [
+              "Upper-left shoulder where the band turns steeper.",
+              "Narrow waist of merged ink on rows 41 and 42."
+            ],
+            "split_reason": "From shoulder to shared central patch."
+          },
+          {
+            "id": "s3",
+            "radii_px": [
+              1,
+              5
+            ],
+            "endpoint_evidence": [
+              "Right end of upper pair begins on row 10.",
+              "Right edge slopes down into the waist."
+            ],
+            "split_reason": "The descending leftward diagonal becomes steeper below the waist."
+          },
+          {
+            "id": "s4",
+            "radii_px": [
+              5,
+              1
+            ],
+            "endpoint_evidence": [
+              "Merged waist above lower split.",
+              "The lower left tapers to a single dark pixel."
+            ],
+            "split_reason": "Lower arm is steeper than the upper right."
+          },
+          {
+            "id": "s5",
+            "radii_px": [
+              5,
+              2
+            ],
+            "endpoint_evidence": [
+              "Common waist above the lower arms.",
+              "Dark band widens and turns right on rows 74 and 75."
+            ],
+            "split_reason": "An outward turn is visible near the lower right tip."
+          },
+          {
+            "id": "s6",
+            "radii_px": [
+              2,
+              1
+            ],
+            "endpoint_evidence": [
+              "Inside the widening near row 74.",
+              "Bottom row of the terminal black patch."
+            ],
+            "split_reason": "Lower right tip runs more obliquely."
+          }
+        ],
+        "notes": "Black bands merge over rows 37–46, obscuring the paths through the middle. The narrow waist is a representative contact, with no clear overpass or evidence of intentional connection. Shoulder locations are approximate because the changes are gradual. No visible break. Excluded a detached fragment clipped by the left edge at rows 41–45 and diffuse pale speckling. No enclosing line evident.",
+        "form_id": "K-07"
+      },
+      {
+        "sha256": "a454ee734cc15b9fbde2b53761241f4cf1d1fb6606031168ce32d64f4ce85ad9",
+        "status": "uncertain",
+        "zoom": "1x and 15x",
+        "display_adjustments": "Native grayscale and nearest-neighbor enlargement with exterior ruler. Checked dark pixel positions at values below 128 in the original. No edits to the mark.",
+        "increment_px": 1,
+        "orientation": "Peak above a long near-vertical stem with the bottom drifting left.",
+        "geometry": {
+          "units": "px",
+          "segments": [
+            {
+              "id": "s1",
+              "ends": [
+                [
+                  7,
+                  23
+                ],
+                [
+                  15,
+                  12
+                ]
+              ]
+            },
+            {
+              "id": "s2",
+              "ends": [
+                [
+                  15,
+                  12
+                ],
+                [
+                  23,
+                  18
+                ]
+              ]
+            },
+            {
+              "id": "s3",
+              "ends": [
+                [
+                  15,
+                  12
+                ],
+                [
+                  14,
+                  71
+                ]
+              ]
+            },
+            {
+              "id": "s4",
+              "ends": [
+                [
+                  14,
+                  71
+                ],
+                [
+                  10,
+                  84
+                ]
+              ]
+            }
+          ],
+          "gaps": [],
+          "contacts": [
+            {
+              "point": [
+                15,
+                12
+              ],
+              "segments": [
+                "s1",
+                "s2",
+                "s3"
+              ],
+              "alternatives": [
+                "junction"
+              ]
+            },
+            {
+              "point": [
+                14,
+                71
+              ],
+              "segments": [
+                "s3",
+                "s4"
+              ],
+              "alternatives": [
+                "junction"
+              ]
+            }
+          ]
+        },
+        "support": [
+          {
+            "id": "s1",
+            "radii_px": [
+              1,
+              2
+            ],
+            "endpoint_evidence": [
+              "Dark lower left cap of short diagonal.",
+              "Inside small dark top patch."
+            ],
+            "split_reason": "The peak separates two oblique arms."
+          },
+          {
+            "id": "s2",
+            "radii_px": [
+              2,
+              1
+            ],
+            "endpoint_evidence": [
+              "Dark summit touching the long stem.",
+              "Last solid pixels at the lower right tip."
+            ],
+            "split_reason": "Direction changes at top patch."
+          },
+          {
+            "id": "s3",
+            "radii_px": [
+              2,
+              4
+            ],
+            "endpoint_evidence": [
+              "Column rising to the dark summit.",
+              "Column near rows 70–72 before larger drift to left."
+            ],
+            "split_reason": "Approximate onset of turn toward the lower left."
+          },
+          {
+            "id": "s4",
+            "radii_px": [
+              4,
+              1
+            ],
+            "endpoint_evidence": [
+              "Lower column before it shifts to the left.",
+              "Left pixel of terminal pair."
+            ],
+            "split_reason": "Visible shift to left becomes faster after the shoulder."
+          }
+        ],
+        "notes": "Both arms terminate at the top patch and a continuous stem enters it, supporting a junction. Its exact position is uncertain because the left arm overlaps the stem for several rows. The bottom curves gradually and a single bend is only approximate. No visible interruption across the band even where thin near rows 64–65. Isolated gray fleck above right arm and faint gray fringes excluded. No distinct frame, adjoining dark mark or hidden edge observed.",
+        "form_id": "K-17"
+      },
+      {
+        "sha256": "91b31734a18eb7d4add4dd87cdc2949179067897b41beba22625307e14004b2f",
+        "status": "uncertain",
+        "zoom": "1x and 21x",
+        "display_adjustments": "Native grayscale and nearest-neighbor enlargement with exterior ruler. Checked dark pixel positions at values below 128 in the original. No edits to the mark.",
+        "increment_px": 1,
+        "orientation": "Four oblique arms in a taller-than-wide crop.",
+        "geometry": {
+          "units": "px",
+          "segments": [
+            {
+              "id": "s1",
+              "ends": [
+                [
+                  13,
+                  10
+                ],
+                [
+                  23,
+                  29
+                ]
+              ]
+            },
+            {
+              "id": "s2",
+              "ends": [
+                [
+                  36,
+                  9
+                ],
+                [
+                  23,
+                  29
+                ]
+              ]
+            },
+            {
+              "id": "s3",
+              "ends": [
+                [
+                  22,
+                  35
+                ],
+                [
+                  7,
+                  59
+                ]
+              ]
+            },
+            {
+              "id": "s4",
+              "ends": [
+                [
+                  22,
+                  35
+                ],
+                [
+                  34,
+                  60
+                ]
+              ]
+            }
+          ],
+          "gaps": [
+            {
+              "status": "unknown",
+              "adjacent": [
+                "s1",
+                "s2",
+                "s3",
+                "s4"
+              ],
+              "ends": [
+                [
+                  23,
+                  29
+                ],
+                [
+                  22,
+                  35
+                ]
+              ]
+            }
+          ],
+          "contacts": [
+            {
+              "point": [
+                23,
+                29
+              ],
+              "segments": [
+                "s1",
+                "s2"
+              ],
+              "alternatives": [
+                "crossing",
+                "junction"
+              ]
+            },
+            {
+              "point": [
+                22,
+                35
+              ],
+              "segments": [
+                "s3",
+                "s4"
+              ],
+              "alternatives": [
+                "crossing",
+                "junction"
+              ]
+            }
+          ]
+        },
+        "support": [
+          {
+            "id": "s1",
+            "radii_px": [
+              2,
+              3
+            ],
+            "endpoint_evidence": [
+              "Upper-left cap, beneath the single darker pixel in row 9.",
+              "Merged band directly above pale spot."
+            ],
+            "split_reason": "Light pixels interrupt center."
+          },
+          {
+            "id": "s2",
+            "radii_px": [
+              3,
+              3
+            ],
+            "endpoint_evidence": [
+              "Top of broad rounded dark patch.",
+              "Upper meeting area at inner end of the right arm."
+            ],
+            "split_reason": "Light pixels interrupt center."
+          },
+          {
+            "id": "s3",
+            "radii_px": [
+              3,
+              3
+            ],
+            "endpoint_evidence": [
+              "Solid band below the light spot and above the fork.",
+              "Middle of the wide bottom-left cap."
+            ],
+            "split_reason": "Lower arms diverge beneath the small opening."
+          },
+          {
+            "id": "s4",
+            "radii_px": [
+              3,
+              2
+            ],
+            "endpoint_evidence": [
+              "Common dark patch below the light spot.",
+              "Bottom right rounded cap just above last dark pixel."
+            ],
+            "split_reason": "Lower arms diverge beneath the small opening."
+          }
+        ],
+        "notes": "Pale opening at x22–23 near row 32. Ink remains on both sides at x21 and x24–25, too short to identify separate strokes. The unknown gap concerns the middle route only. Two contacts mark limits of readings on opposite sides of this patch. One crossing or a connected node could underlie both. Unequal end widths obscure precise tips. No frame, adjacent dark mark or distinct cast shadow visible. Pale peripheral flecks excluded.",
+        "form_id": "V-07"
+      },
+      {
+        "sha256": "8ea3c1340281399c0e1c4152f23304ee6518f29f599234aa22ce973c39958eea",
+        "status": "recorded",
+        "zoom": "1x and 22x",
+        "display_adjustments": "Native grayscale and nearest-neighbor enlargement with exterior ruler. Checked dark pixel positions at values below 128 in the original. No edits to the mark.",
+        "increment_px": 1,
+        "orientation": "Central band nearly vertical, two arms sloping down from its top.",
+        "geometry": {
+          "units": "px",
+          "segments": [
+            {
+              "id": "s1",
+              "ends": [
+                [
+                  2,
+                  25
+                ],
+                [
+                  17,
+                  12
+                ]
+              ]
+            },
+            {
+              "id": "s2",
+              "ends": [
+                [
+                  17,
+                  12
+                ],
+                [
+                  32,
+                  24
+                ]
+              ]
+            },
+            {
+              "id": "s3",
+              "ends": [
+                [
+                  17,
+                  12
+                ],
+                [
+                  17,
+                  58
+                ]
+              ]
+            }
+          ],
+          "gaps": [],
+          "contacts": [
+            {
+              "point": [
+                17,
+                12
+              ],
+              "segments": [
+                "s1",
+                "s2",
+                "s3"
+              ],
+              "alternatives": [
+                "junction"
+              ]
+            }
+          ]
+        },
+        "support": [
+          {
+            "id": "s1",
+            "radii_px": [
+              3,
+              4
+            ],
+            "endpoint_evidence": [
+              "Lower tip of left arm just inside edge.",
+              "Broad solid summit below the top pair of dark pixels."
+            ],
+            "split_reason": "Left sloped band turns into right one at the summit."
+          },
+          {
+            "id": "s2",
+            "radii_px": [
+              4,
+              3
+            ],
+            "endpoint_evidence": [
+              "Common patch where arms change direction.",
+              "Center of the last dark patch at the right."
+            ],
+            "split_reason": "Different direction beyond the summit."
+          },
+          {
+            "id": "s3",
+            "radii_px": [
+              4,
+              4
+            ],
+            "endpoint_evidence": [
+              "Central stem meets top patch.",
+              "Center of the broad bottom edge above the two lower pixels."
+            ],
+            "split_reason": null
+          }
+        ],
+        "notes": "The three bands end in one dark patch with no arm visibly continuing beyond it, so I record a junction. The exact location within the patch is unresolved. Slight sideways drift along the stem is smaller than its width. Individual light specks do not cut across a band. The left arm grazes the crop edge, limiting the precision of its tip. Excluded a separate clipped shape at left near rows 31–40. No distinct frame or shadow seen.",
+        "form_id": "V-17"
+      }
+    ]
+  },
+  "J": {
+    "protocol": "ARG-01-pilot-2",
+    "set": "J",
+    "reader_id": "machine-J",
+    "submitted_utc": "2027-01-02T00:10:44Z",
+    "viewer_and_version": "tools.view_image (version unavailable), Pillow 13.0.0 on Python 3.12.16",
+    "prior_exposure": "Machine reader. No prior view of these crops or source identification in this session. General knowledge of runes and the project name. Training exposure to individual images is unknown. Recognized familiar X and arrow forms during reading, without identifying individual inscriptions. Read source names from CREDIT.md only after all observations were recorded.",
+    "cases": [
+      {
+        "sha256": "ca8d7999c145d7fd713789bb9c75944c3324b0c3b740db863edb300be0b4cd49",
+        "status": "uncertain",
+        "zoom": "1x and 14x",
+        "display_adjustments": "Nearest-neighbor display zoom with pixel ticks outside the crop. Original grayscale unchanged.",
+        "increment_px": 1,
+        "orientation": "unknown",
+        "geometry": {
+          "units": "px",
+          "segments": [
+            {
+              "id": "s1",
+              "ends": [
+                [
+                  9,
+                  8
+                ],
+                [
+                  19,
+                  39
+                ]
+              ]
+            },
+            {
+              "id": "s2",
+              "ends": [
+                [
+                  31,
+                  10
+                ],
+                [
+                  19,
+                  39
+                ]
+              ]
+            },
+            {
+              "id": "s3",
+              "ends": [
+                [
+                  19,
+                  39
+                ],
+                [
+                  19,
+                  45
+                ]
+              ]
+            },
+            {
+              "id": "s4",
+              "ends": [
+                [
+                  19,
+                  45
+                ],
+                [
+                  9,
+                  79
+                ]
+              ]
+            },
+            {
+              "id": "s5",
+              "ends": [
+                [
+                  19,
+                  45
+                ],
+                [
+                  27,
+                  74
+                ]
+              ]
+            },
+            {
+              "id": "s6",
+              "ends": [
+                [
+                  27,
+                  74
+                ],
+                [
+                  32,
+                  81
+                ]
+              ]
+            }
+          ],
+          "gaps": [],
+          "contacts": [
+            {
+              "point": [
+                19,
+                39
+              ],
+              "segments": [
+                "s1",
+                "s2",
+                "s3"
+              ],
+              "alternatives": [
+                "crossing",
+                "junction"
+              ]
+            },
+            {
+              "point": [
+                19,
+                45
+              ],
+              "segments": [
+                "s3",
+                "s4",
+                "s5"
+              ],
+              "alternatives": [
+                "crossing",
+                "junction"
+              ]
+            },
+            {
+              "point": [
+                27,
+                74
+              ],
+              "segments": [
+                "s5",
+                "s6"
+              ],
+              "alternatives": [
+                "junction"
+              ]
+            }
+          ]
+        },
+        "support": [
+          {
+            "id": "s1",
+            "radii_px": [
+              1,
+              2
+            ],
+            "endpoint_evidence": [
+              "Isolated upper left tip.",
+              "Two obliques narrow to a central dark strip."
+            ],
+            "split_reason": "Band becomes nearly vertical at the merge."
+          },
+          {
+            "id": "s2",
+            "radii_px": [
+              1,
+              2
+            ],
+            "endpoint_evidence": [
+              "Thick upper right tip.",
+              "Confluence with upper left band."
+            ],
+            "split_reason": "Direction changes in the merged strip."
+          },
+          {
+            "id": "s3",
+            "radii_px": [
+              2,
+              2
+            ],
+            "endpoint_evidence": [
+              "Dark band narrows below upper fork.",
+              "Dark band opens out immediately above lower fork."
+            ],
+            "split_reason": "Shared narrow portion between forks."
+          },
+          {
+            "id": "s4",
+            "radii_px": [
+              2,
+              1
+            ],
+            "endpoint_evidence": [
+              "Left portion of dark lower fork.",
+              "Bottom black pixel of tapering left band."
+            ],
+            "split_reason": "Distinct left-down slope below dark strip."
+          },
+          {
+            "id": "s5",
+            "radii_px": [
+              2,
+              2
+            ],
+            "endpoint_evidence": [
+              "Right portion of dark lower fork.",
+              "Kink before band turns more strongly outward."
+            ],
+            "split_reason": "Lower right slope changes at visible elbow."
+          },
+          {
+            "id": "s6",
+            "radii_px": [
+              2,
+              1
+            ],
+            "endpoint_evidence": [
+              "Bend at the lower right of main diagonal.",
+              "Final dark block at lower right."
+            ],
+            "split_reason": "Short outward stretch after elbow."
+          }
+        ],
+        "notes": "Upper and lower pairs of arms overlap in a narrow dark stretch at x18–19, so separate paths through that patch cannot be resolved. s3 describes the visible shared band once. The two contacts could represent one crossing in projection or connected branches. The lower right arm narrows at y54 but dark pixels remain continuous. Excluded disconnected left-edge fragment near rows 41–45 and isolated gray specks. No evident frame, shadow or hidden outer tip. Familiar X-like form, no source recognition.",
+        "form_id": "K-07"
+      },
+      {
+        "sha256": "a454ee734cc15b9fbde2b53761241f4cf1d1fb6606031168ce32d64f4ce85ad9",
+        "status": "uncertain",
+        "zoom": "1x and 14x",
+        "display_adjustments": "Nearest-neighbor display zoom with pixel ticks outside the crop. Original grayscale unchanged.",
+        "increment_px": 1,
+        "orientation": "unknown",
+        "geometry": {
+          "units": "px",
+          "segments": [
+            {
+              "id": "s1",
+              "ends": [
+                [
+                  7,
+                  23
+                ],
+                [
+                  16,
+                  12
+                ]
+              ]
+            },
+            {
+              "id": "s2",
+              "ends": [
+                [
+                  16,
+                  12
+                ],
+                [
+                  23,
+                  18
+                ]
+              ]
+            },
+            {
+              "id": "s3",
+              "ends": [
+                [
+                  15,
+                  14
+                ],
+                [
+                  14,
+                  72
+                ]
+              ]
+            },
+            {
+              "id": "s4",
+              "ends": [
+                [
+                  14,
+                  72
+                ],
+                [
+                  10,
+                  84
+                ]
+              ]
+            }
+          ],
+          "gaps": [],
+          "contacts": [
+            {
+              "point": [
+                16,
+                12
+              ],
+              "segments": [
+                "s1",
+                "s2"
+              ],
+              "alternatives": [
+                "junction"
+              ]
+            },
+            {
+              "point": [
+                15,
+                14
+              ],
+              "segments": [
+                "s1",
+                "s3"
+              ],
+              "alternatives": [
+                "junction"
+              ]
+            },
+            {
+              "point": [
+                14,
+                72
+              ],
+              "segments": [
+                "s3",
+                "s4"
+              ],
+              "alternatives": [
+                "junction"
+              ]
+            }
+          ]
+        },
+        "support": [
+          {
+            "id": "s1",
+            "radii_px": [
+              1,
+              1
+            ],
+            "endpoint_evidence": [
+              "Small square black end at lower left of cap.",
+              "Top dark cluster at the change of slope."
+            ],
+            "split_reason": "Apex turns from rising to falling."
+          },
+          {
+            "id": "s2",
+            "radii_px": [
+              1,
+              1
+            ],
+            "endpoint_evidence": [
+              "Crest of the dark cap.",
+              "Small black rightmost tip of the falling band."
+            ],
+            "split_reason": "Apex turns from rising to falling."
+          },
+          {
+            "id": "s3",
+            "radii_px": [
+              2,
+              4
+            ],
+            "endpoint_evidence": [
+              "Dark vertical band merges with left slope slightly below crest.",
+              "Last near-vertical stretch before steady leftward drift."
+            ],
+            "split_reason": "Gradual change toward lower left, only an approximate vertex."
+          },
+          {
+            "id": "s4",
+            "radii_px": [
+              4,
+              1
+            ],
+            "endpoint_evidence": [
+              "Dark band starts stepping left with increasing frequency.",
+              "Compact lower black tip with white below."
+            ],
+            "split_reason": "Lower tail runs obliquely."
+          }
+        ],
+        "notes": "Stem meets the rising left band near (15,14), possibly sharing the crest within resolution. The vertical stroke ends there and gives a junction appearance. At the bottom the contour curves, and a sharp vertex is uncertain. No break clearly spans the whole line. A faint isolated patch to the upper right near (23,10) and scattered gray flecks lack a visible connection. No clear frame, shadow, cropped end or obstructed area. Arrow-like form familiar, source unidentified.",
+        "form_id": "K-17"
+      },
+      {
+        "sha256": "91b31734a18eb7d4add4dd87cdc2949179067897b41beba22625307e14004b2f",
+        "status": "uncertain",
+        "zoom": "1x and 14x",
+        "display_adjustments": "Nearest-neighbor display zoom with pixel ticks outside the crop. Original grayscale unchanged.",
+        "increment_px": 1,
+        "orientation": "unknown",
+        "geometry": {
+          "units": "px",
+          "segments": [
+            {
+              "id": "s1",
+              "ends": [
+                [
+                  13,
+                  10
+                ],
+                [
+                  22,
+                  30
+                ]
+              ]
+            },
+            {
+              "id": "s2",
+              "ends": [
+                [
+                  36,
+                  10
+                ],
+                [
+                  22,
+                  30
+                ]
+              ]
+            },
+            {
+              "id": "s3",
+              "ends": [
+                [
+                  22,
+                  34
+                ],
+                [
+                  6,
+                  59
+                ]
+              ]
+            },
+            {
+              "id": "s4",
+              "ends": [
+                [
+                  22,
+                  34
+                ],
+                [
+                  34,
+                  60
+                ]
+              ]
+            }
+          ],
+          "gaps": [
+            {
+              "status": "unknown",
+              "adjacent": [
+                "s1",
+                "s4"
+              ],
+              "ends": [
+                [
+                  22,
+                  30
+                ],
+                [
+                  22,
+                  34
+                ]
+              ]
+            },
+            {
+              "status": "unknown",
+              "adjacent": [
+                "s2",
+                "s3"
+              ],
+              "ends": [
+                [
+                  22,
+                  30
+                ],
+                [
+                  22,
+                  34
+                ]
+              ]
+            }
+          ],
+          "contacts": [
+            {
+              "point": [
+                22,
+                30
+              ],
+              "segments": [
+                "s1",
+                "s2"
+              ],
+              "alternatives": [
+                "crossing",
+                "junction"
+              ]
+            },
+            {
+              "point": [
+                22,
+                34
+              ],
+              "segments": [
+                "s3",
+                "s4"
+              ],
+              "alternatives": [
+                "crossing",
+                "junction"
+              ]
+            }
+          ]
+        },
+        "support": [
+          {
+            "id": "s1",
+            "radii_px": [
+              2,
+              2
+            ],
+            "endpoint_evidence": [
+              "Rounded dark cap at upper left.",
+              "Last full dark row above pale pocket where the two upper bands meet."
+            ],
+            "split_reason": "Pale center interrupts diagonal."
+          },
+          {
+            "id": "s2",
+            "radii_px": [
+              3,
+              2
+            ],
+            "endpoint_evidence": [
+              "Broad irregular tip at upper right.",
+              "Merged upper bands immediately above pale center."
+            ],
+            "split_reason": "Pale center interrupts diagonal."
+          },
+          {
+            "id": "s3",
+            "radii_px": [
+              2,
+              3
+            ],
+            "endpoint_evidence": [
+              "Broad dark area just below pocket.",
+              "Bottom left edge spreads into a flat foot."
+            ],
+            "split_reason": "Pale center interrupts diagonal."
+          },
+          {
+            "id": "s4",
+            "radii_px": [
+              2,
+              2
+            ],
+            "endpoint_evidence": [
+              "Merged lower bands below the light pixels.",
+              "Tip of lower right band, slightly flared."
+            ],
+            "split_reason": "Pale center interrupts diagonal."
+          }
+        ],
+        "notes": "Four dark oblique arms. The center is pale at (22–23,32), with thin black edges on both sides. The edges are too short to isolate as independent strokes. The adjacent upper and lower contacts could be parts of a crossing or of a joined mark. Gap entries identify possible interrupted diagonals, with no line drawn through the pocket. No separate frame, neighboring stroke, shadow or other obscured area evident. X-like appearance familiar, no source recognition.",
+        "form_id": "V-07"
+      },
+      {
+        "sha256": "8ea3c1340281399c0e1c4152f23304ee6518f29f599234aa22ce973c39958eea",
+        "status": "recorded",
+        "zoom": "1x and 14x",
+        "display_adjustments": "Nearest-neighbor display zoom with pixel ticks outside the crop. Original grayscale unchanged.",
+        "increment_px": 1,
+        "orientation": "unknown",
+        "geometry": {
+          "units": "px",
+          "segments": [
+            {
+              "id": "s1",
+              "ends": [
+                [
+                  17,
+                  12
+                ],
+                [
+                  17,
+                  58
+                ]
+              ]
+            },
+            {
+              "id": "s2",
+              "ends": [
+                [
+                  1,
+                  24
+                ],
+                [
+                  17,
+                  12
+                ]
+              ]
+            },
+            {
+              "id": "s3",
+              "ends": [
+                [
+                  17,
+                  12
+                ],
+                [
+                  31,
+                  24
+                ]
+              ]
+            }
+          ],
+          "gaps": [
+            {
+              "status": "unknown",
+              "adjacent": [
+                "s2"
+              ],
+              "ends": [
+                [
+                  1,
+                  24
+                ],
+                null
+              ]
+            }
+          ],
+          "contacts": [
+            {
+              "point": [
+                17,
+                12
+              ],
+              "segments": [
+                "s1",
+                "s2",
+                "s3"
+              ],
+              "alternatives": [
+                "junction"
+              ]
+            }
+          ]
+        },
+        "support": [
+          {
+            "id": "s1",
+            "radii_px": [
+              4,
+              3
+            ],
+            "endpoint_evidence": [
+              "Central black strip enters the broad apex under its tip.",
+              "Flat uneven base of dark strip centered around x17."
+            ],
+            "split_reason": null
+          },
+          {
+            "id": "s2",
+            "radii_px": [
+              3,
+              4
+            ],
+            "endpoint_evidence": [
+              "Last visible central portion of the band against left edge.",
+              "Rising black strip joins top of central strip."
+            ],
+            "split_reason": "Direction turns at the apex."
+          },
+          {
+            "id": "s3",
+            "radii_px": [
+              4,
+              3
+            ],
+            "endpoint_evidence": [
+              "Right branch begins at the same black apex.",
+              "Rounded dark end with white beyond to the right."
+            ],
+            "split_reason": "Direction turns at the apex."
+          }
+        ],
+        "notes": "Upward-pointing mark in displayed pixels. Three bands merge in one dark patch with no visible continuation above it, supporting a junction. Slight waviness and pale speckles within the stem do not interrupt the entire band. Possible continuation of the left tip outside crop is uninspectable. Excluded separate black fragment at left edge near rows 30–40 across white space. No discrete frame or shadow apparent. Familiar arrow shape, no source recognition.",
+        "form_id": "V-17"
+      }
+    ]
+  }
+}
