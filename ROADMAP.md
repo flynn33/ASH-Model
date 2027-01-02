@@ -142,6 +142,7 @@ Primary roadmap sources:
 | ARG-17 | Stability of the eight geometric bits | `open` | 2027-01-02 | [Finite examples only](docs/ash-runic-geometry/studies/ARG-17/README.md) |
 | ARG-18 | Connected paths and projection equivalence on constructed diagrams | `complete` | 2027-01-02 | [Assignments and limitations](docs/ash-runic-geometry/studies/ARG-18/equivalence.md) |
 | ARG-19 | Predictive value of the ASH constraint | `open` | 2027-01-02 | [Candidate feasibility only](docs/ash-runic-geometry/studies/ARG-19/README.md) |
+| ARG-20 | Intersection angles in corrected geometry | `complete` | 2027-01-02 | [Constructions, bounds and controls](docs/ash-runic-geometry/studies/ARG-20/README.md) |
 
 Supplemental R012-R016 science-remediation evidence:
 
@@ -175,6 +176,7 @@ Priority interpretation:
 ### 2027-01-02
 
 - Completed ARG-15 for the registered geometry comparisons and ARG-18 for constructed paths. Run `python3.12 -m tools.runic.arg15 --check`, `python3.12 -m tools.runic.arg18 --check` and `python3.12 -m tools.runic.followup --check`. The [historical contact review](docs/ash-runic-geometry/studies/ARG-01/contact-followup.md) leaves ARG-01 active. No historical encoding or dimensional preference follows.
+- Completed ARG-20 on published Kylver geometry and constructed controls. Run `python3.12 -m tools.runic.angles.arg20 --check` and `python3.12 -m pytest tests/runic/test_arg20.py`. [Angle feasibility](docs/ash-runic-geometry/studies/ARG-20/README.md) leaves historical connectivity and ASH encoding open.
 
 ### 2026-12-30
 

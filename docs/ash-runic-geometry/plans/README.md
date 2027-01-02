@@ -4,7 +4,7 @@
 
 [Research roadmap](../ROADMAP.md) · [Mathematical conventions](../MATHEMATICS.md)
 
-The [current evidence review](../studies/progress.md) lists the historical requirements and the completed synthetic method checks separately. Roadmap v0.3.0 adds [five follow-up studies](#follow-up-studies). The [v0.2.0 archive](ASH-Runic-Geometry-Master-Plans.zip) preserves the original 15 plans and their ledgers.
+The [current evidence review](../studies/progress.md) lists the historical requirements and the completed synthetic method checks separately. Roadmap v0.4.0 includes [six follow-up studies](#follow-up-studies). The [v0.2.0 archive](ASH-Runic-Geometry-Master-Plans.zip) preserves the original 15 plans and their ledgers.
 
 ## Sequence and dependencies
 
@@ -35,6 +35,7 @@ The [current evidence review](../studies/progress.md) lists the historical requi
 | [ARG-17](ARG-17.md) | Can supported endpoint or graph choices change a bit? | Register with [ARG-02](ARG-02.md). Use its frozen map before orbit access. | open |
 | [ARG-18](ARG-18.md) | Which constraints change connected paths? | Constructed paths and independent planar replay | complete |
 | [ARG-19](ARG-19.md) | Does an ASH rule improve masked prediction? | Lock the model and paired comparison before [ARG-14](ARG-14.md) disclosure. | open |
+| [ARG-20](ARG-20.md) | What do intersection angles and their order retain? | Corrected ARG-15 placements and constructed families | complete |
 
 The [results and limitations](../studies/progress.md#follow-up-questions) track execution separately from the dated plans. Each plan names its evidence files relative to `studies/ARG-NN/`. Use the execution and review rules below. Keep future ledgers separate from the archived package. Each empirical protocol still requires a dated registration.
 

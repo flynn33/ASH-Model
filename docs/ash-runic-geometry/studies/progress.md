@@ -35,7 +35,7 @@ The status column tracks the original study. A control test never satisfies an e
 
 ## Follow-up questions
 
-[Roadmap v0.3.0](../ROADMAP.md#next-research-phases) · [Protocol commit](https://github.com/flynn33/ASH-Model/commit/6cee21ff16160f94ebd3b95b20ce0ca49d346454) · [Release inventory](followup-manifest.json)
+[Roadmap v0.4.0](../ROADMAP.md#next-research-phases) · [ARG-20 registration](ARG-20/protocol.md) · [ARG-20 inventory](ARG-20/manifest.json) · [ARG-15 and ARG-18 registration](https://github.com/flynn33/ASH-Model/commit/6cee21ff16160f94ebd3b95b20ce0ca49d346454) · [ARG-15 to ARG-19 inventory](followup-manifest.json)
 
 | Study | Status | Finding | Limit or next test |
 |---|---|---|---|
@@ -44,6 +44,7 @@ The status column tracks the original study. A control test never satisfies an e
 | [17 · Bit stability](ARG-17/README.md) | Open | Finite examples verify joint decisions and all 256 parity extensions. | A continuous historical domain still needs the frozen ARG-02 map and feasibility proofs. |
 | [18 · Connected paths](ARG-18/equivalence.md) | Complete | Binary occupancy reduced 44 next-step options to 22. The planar subset calculation reproduced every binary decision. | This fixture tests a path constraint. Dimensional preference and accuracy remain open. |
 | [19 · Predictive value](ARG-19/README.md) | Open | A supplied orbit allows at most one missing ray on the control grid. The fragment's own orbit rejects all additions. | Any usable orbit needs an independent source. A blind comparison still requires an unopened ARG-14 challenge. |
+| [20 · Intersection angles](ARG-20/README.md) | Complete | A straight X fits all four readings at 07. Its opening stays below both at 09. Positions 09, 10 and 24 admit a common interval. | Test angular relationships across linked contacts. The straight X is a conditional construction. |
 
 The completed studies close only the development and constructed comparisons in their plans. Independent machine review reproduced the 2,107 junction comparisons at the chosen placements and the connected-path assignments. The measurements, scripts and tests are included in the release inventory. The mathematical checks use exact arithmetic. No empirical measurement thresholds were fitted, no blind answer key was opened and no historical model was selected.
 
@@ -74,5 +75,6 @@ python3.12 -m tools.runic.arg17 --check
 python3.12 -m tools.runic.arg18 --check
 python3.12 -m tools.runic.arg19 --check
 python3.12 -m tools.runic.followup --check
+python3.12 -m tools.runic.angles.arg20 --check
 python3.12 -m pytest
 ~~~

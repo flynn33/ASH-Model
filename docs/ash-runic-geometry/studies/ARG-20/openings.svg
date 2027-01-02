@@ -1,0 +1,38 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="960" height="364" viewBox="0 0 960 364" role="img">
+<title>Possible corrected Kylver geometry at four positions</title>
+<desc>Position 07 admits an X with a 37.40 degree opening. Two contacts at 09 and one each at 10 and 24 simultaneously admit a 56.31 degree opening.</desc>
+<rect width="960" height="364" fill="#f7f6ef"/>
+<g fill="#173f42" text-anchor="middle" font-family="Arial, sans-serif">
+<text x="120" y="31" font-size="18">Straight X</text>
+<text x="600" y="31" font-size="18">One shared opening at four contacts</text>
+<path d="M240 12V346 M30 50H210 M270 50H930" fill="none" stroke="#b7c7bf"/>
+<path d="M119.59 176.48L111.05 149.81A28 28 0 0 1 129.00 150.11Z" fill="#af460e" fill-opacity=".20" stroke="#af460e" stroke-width="2"/>
+<path d="M86.55 73.24L119.59 176.48" stroke="#193d40" stroke-width="4" stroke-linecap="round"/>
+<path d="M153.56 81.36L119.59 176.48" stroke="#193d40" stroke-width="4" stroke-linecap="round"/>
+<path d="M119.59 176.48L86.44 269.28" stroke="#193d40" stroke-width="4" stroke-linecap="round"/>
+<path d="M119.59 176.48L150.40 272.76" stroke="#193d40" stroke-width="4" stroke-linecap="round"/>
+<text x="120" y="306" font-size="21" fill="#af460e" font-weight="bold">37.40°</text>
+<text x="120" y="338" font-size="17">Kylver 07</text>
+<path d="M334.39 160.24L359.12 173.38A28 28 0 0 1 337.18 188.10Z" fill="#007267" fill-opacity=".20" stroke="#007267" stroke-width="2"/>
+<path d="M385.79 187.54L361.06 174.41A28 28 0 0 1 383.00 159.68Z" fill="#007267" fill-opacity=".20" stroke="#007267" stroke-width="2"/>
+<path d="M326.80 84.26L344.54 261.74" stroke="#193d40" stroke-width="4" stroke-linecap="round"/>
+<path d="M376.38 93.54L393.20 261.74" stroke="#193d40" stroke-width="4" stroke-linecap="round"/>
+<path d="M334.39 160.24L385.79 187.54" stroke="#193d40" stroke-width="4" stroke-linecap="round"/>
+<text x="360" y="306" font-size="21" fill="#007267" font-weight="bold">56.31°</text>
+<text x="360" y="338" font-size="17">Kylver 09</text>
+<path d="M600.00 172.42L575.02 159.77A28 28 0 0 1 596.66 144.62Z" fill="#007267" fill-opacity=".20" stroke="#007267" stroke-width="2"/>
+<path d="M589.84 87.74L610.30 258.26" stroke="#193d40" stroke-width="4" stroke-linecap="round"/>
+<path d="M571.00 157.74L629.00 187.10" stroke="#193d40" stroke-width="4" stroke-linecap="round"/>
+<text x="600" y="306" font-size="21" fill="#007267" font-weight="bold">56.31°</text>
+<text x="600" y="338" font-size="17">Kylver 10</text>
+<path d="M843.35 189.24L826.16 167.14A28 28 0 0 1 852.21 162.68Z" fill="#007267" fill-opacity=".20" stroke="#007267" stroke-width="2"/>
+<path d="M851.47 109.20L824.79 87.16" stroke="#193d40" stroke-width="4" stroke-linecap="round"/>
+<path d="M824.79 87.16L805.07 123.12" stroke="#193d40" stroke-width="4" stroke-linecap="round"/>
+<path d="M805.07 123.12L805.07 134.72" stroke="#193d40" stroke-width="4" stroke-linecap="round"/>
+<path d="M805.07 134.72L829.82 171.84" stroke="#193d40" stroke-width="4" stroke-linecap="round"/>
+<path d="M829.82 171.84L874.93 229.84" stroke="#193d40" stroke-width="4" stroke-linecap="round"/>
+<path d="M858.82 142.84L820.15 258.84" stroke="#193d40" stroke-width="4" stroke-linecap="round"/>
+<text x="840" y="306" font-size="21" fill="#007267" font-weight="bold">56.31°</text>
+<text x="840" y="338" font-size="17">Kylver 24</text>
+</g>
+</svg>

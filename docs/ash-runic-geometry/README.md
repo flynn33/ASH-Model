@@ -8,9 +8,9 @@ The project has two goals. First, test how much structure a fixed geometric enco
 
 [Mathematical basis](MATHEMATICS.md) · [Research roadmap](ROADMAP.md) · [Reference values](baseline.json) · [Verification script](verify_baseline.py)
 
-[Browse the 20 phase plans](plans/README.md) · [Next research phases](ROADMAP.md#next-research-phases) · [Original Master Plan archive](plans/ASH-Runic-Geometry-Master-Plans.zip)
+[Browse the 21 phase plans](plans/README.md) · [Next research phases](ROADMAP.md#next-research-phases) · [Original Master Plan archive](plans/ASH-Runic-Geometry-Master-Plans.zip)
 
-Roadmap v0.3.0 adds five follow-ups. The [junction-order comparison](studies/ARG-15/README.md) and [connected-path controls](studies/ARG-18/equivalence.md) are complete. The [historical search](studies/ARG-01/contact-followup.md) continues. The archive preserves roadmap v0.2.0, its 15 plans and JSON ledgers, the ARG-00 replay audit and the original start requests.
+Roadmap v0.4.0 includes six follow-ups. The [angle study](studies/ARG-20/README.md) tests straight intersections and the order of their angles in corrected geometry. The [junction-order comparison](studies/ARG-15/README.md) and [connected-path controls](studies/ARG-18/equivalence.md) are complete. The [historical search](studies/ARG-01/contact-followup.md) continues. The archive preserves roadmap v0.2.0, its 15 plans and JSON ledgers, the ARG-00 replay audit and the original start requests.
 
 [Current evidence and outstanding tests](studies/progress.md) · [Constructed examples and independent replay](studies/controls/README.md)
 

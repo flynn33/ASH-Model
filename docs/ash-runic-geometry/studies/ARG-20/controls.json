@@ -1,0 +1,52 @@
+{
+  "one": {
+    "pairs": 6307,
+    "similar": 759,
+    "false_separations": 0,
+    "ties": {
+      "all_pairs": {
+        "total": 823,
+        "false": 64
+      },
+      "baseline": {
+        "total": 1911,
+        "false": 1152
+      },
+      "cyclic": {
+        "total": 759,
+        "false": 0
+      },
+      "unordered": {
+        "total": 1199,
+        "false": 440
+      }
+    }
+  },
+  "several": {
+    "pairs": 7140,
+    "similar": 56,
+    "false_separations": 0,
+    "ties": {
+      "baseline": {
+        "total": 7140,
+        "false": 7084
+      },
+      "directed": {
+        "total": 56,
+        "false": 0
+      },
+      "pooled": {
+        "total": 7140,
+        "false": 7084
+      },
+      "unsigned": {
+        "total": 404,
+        "false": 348
+      }
+    }
+  },
+  "steps": {
+    "pairs": 3,
+    "false_ties": 2
+  }
+}

@@ -1,0 +1,22 @@
+{
+  "registration": "af0dbd8287e7ad63f3898b9d2bc781696b6f8d60",
+  "sha256": {
+    "docs/ash-runic-geometry/plans/ARG-20.md": "5491e362d1a18a054e448ef70e74fde8c9d9b4980810c46cbbdaf75d0a0ce777",
+    "docs/ash-runic-geometry/studies/ARG-01/atlas.json": "17c475addac8df9d9662c1ee40b63212061fa03bb79f9bec4d676a90c2c260dc",
+    "docs/ash-runic-geometry/studies/ARG-01/machine.json": "b8d517b518655b1582b870bd57192abf7dabddd2840b7931cfe1aee2f5d6d17e",
+    "docs/ash-runic-geometry/studies/ARG-15/witnesses.json": "f28ba7b28f4b5beabdda5fdcadfbdd2369d997dc1d0ae07d3c1f7ebae8e09c80",
+    "docs/ash-runic-geometry/studies/ARG-20/README.md": "a4fa23ab3cfdad2a02e811bb6434a8dc7e87c9a85a5df5712350329e3bc0efff",
+    "docs/ash-runic-geometry/studies/ARG-20/bounds.json": "4514af90ef1202b016b05d5cc2a033c50a65e84f536533a9432dfaa4116ece8a",
+    "docs/ash-runic-geometry/studies/ARG-20/contacts.json": "5ca2c63cda8fd1b8e00db2047b3ec7e061b853ac9d06cae6da62a6667e37494c",
+    "docs/ash-runic-geometry/studies/ARG-20/controls.json": "5091ec14e238119e1589fb2c86054193ec475fcac5403219f1148fba50cb4fc3",
+    "docs/ash-runic-geometry/studies/ARG-20/openings.svg": "9361a0bf76f2d16dab79eb9379d5b8ffd89d794fe4a7eea033a0eae141d868b5",
+    "docs/ash-runic-geometry/studies/ARG-20/protocol.md": "485c59beb70476c20468ce2dd6531600df0f5437a09347dbb0e156737d8f6a77",
+    "docs/ash-runic-geometry/studies/followup-manifest.json": "a9346c353249d973043fa7105055b58da63a91cc6748c1a0603e612fa8a89a90",
+    "tests/runic/test_arg20.py": "a19540e679864f48f0b8b7d05e4f8b984a14fa9962ef45bc34efef6b48067de8",
+    "tools/runic/angles/arg20.py": "05aab7e8f275e2a9c542bb7397a86bfb61c06c025602b6fdd60f91dd5619cf26",
+    "tools/runic/angles/controls.py": "32dffd3bc190e2a92ce6c6e1503a93cd22d77cb98728fdb2551df96977547adf",
+    "tools/runic/angles/feasibility.py": "d3da3ffe6db527f3535ad7e25f2f6bf56ca88463265e3421f9f6c998522b6b71",
+    "tools/runic/angles/figure.py": "5ce67bc087343f8afabe3542aae4dcf7667cc6085655be693995e0af4a64ec38",
+    "tools/runic/angles/sectors.py": "ea7396750c3d8b91fe949e6727d69e0d1f3224f44516440ad81a4265b40dd0e0"
+  }
+}

@@ -1,0 +1,1136 @@
+{
+  "C/G88-A-06": {
+    "contacts": [
+      {
+        "point": [
+          "5",
+          "41"
+        ],
+        "alternatives": [
+          "junction"
+        ],
+        "through": [],
+        "subdivision": false,
+        "rays": [
+          "s2.1",
+          "s1.0"
+        ],
+        "sectors": [
+          [
+            65,
+            -1013
+          ],
+          [
+            65,
+            1013
+          ]
+        ],
+        "degrees": [
+          "273.671",
+          "86.329"
+        ]
+      }
+    ],
+    "alternatives": [
+      {
+        "choices": [
+          "junction"
+        ],
+        "status": "constructed"
+      }
+    ]
+  },
+  "D/G88-A-06": {
+    "contacts": [
+      {
+        "point": [
+          "20",
+          "107/4"
+        ],
+        "alternatives": [
+          "junction"
+        ],
+        "through": [],
+        "subdivision": true,
+        "rays": [
+          "s2.1",
+          "s1.0"
+        ],
+        "sectors": [
+          [
+            -1,
+            0
+          ],
+          [
+            -1,
+            0
+          ]
+        ],
+        "degrees": [
+          "180.000",
+          "180.000"
+        ]
+      },
+      {
+        "point": [
+          "5",
+          "41"
+        ],
+        "alternatives": [
+          "junction"
+        ],
+        "through": [],
+        "subdivision": false,
+        "rays": [
+          "s3.1",
+          "s2.0"
+        ],
+        "sectors": [
+          [
+            65,
+            -1013
+          ],
+          [
+            65,
+            1013
+          ]
+        ],
+        "degrees": [
+          "273.671",
+          "86.329"
+        ]
+      },
+      {
+        "point": [
+          "37/2",
+          "107/2"
+        ],
+        "alternatives": [
+          "junction"
+        ],
+        "through": [],
+        "subdivision": true,
+        "rays": [
+          "s4.1",
+          "s3.0"
+        ],
+        "sectors": [
+          [
+            -1,
+            0
+          ],
+          [
+            -1,
+            0
+          ]
+        ],
+        "degrees": [
+          "180.000",
+          "180.000"
+        ]
+      }
+    ],
+    "alternatives": [
+      {
+        "choices": [
+          "junction",
+          "junction",
+          "junction"
+        ],
+        "status": "constructed"
+      }
+    ]
+  },
+  "A/G88-A-07": {
+    "contacts": [
+      {
+        "point": [
+          "35",
+          "115"
+        ],
+        "alternatives": [
+          "crossing",
+          "junction"
+        ],
+        "through": [],
+        "subdivision": false,
+        "rays": [
+          "s4.1",
+          "s3.1",
+          "s1.0",
+          "s2.0"
+        ],
+        "sectors": [
+          [
+            1517,
+            1131
+          ],
+          [
+            -6599,
+            3887
+          ],
+          [
+            6323,
+            4943
+          ],
+          [
+            -1421,
+            1383
+          ]
+        ],
+        "degrees": [
+          "36.706",
+          "149.501",
+          "38.016",
+          "135.776"
+        ]
+      }
+    ],
+    "alternatives": [
+      {
+        "choices": [
+          "crossing"
+        ],
+        "status": "unresolved crossing continuation"
+      },
+      {
+        "choices": [
+          "junction"
+        ],
+        "status": "constructed"
+      }
+    ]
+  },
+  "B/G88-A-07": {
+    "contacts": [
+      {
+        "point": [
+          "35",
+          "115"
+        ],
+        "alternatives": [
+          "crossing",
+          "junction"
+        ],
+        "through": [],
+        "subdivision": false,
+        "rays": [
+          "s2.1",
+          "s5.1",
+          "s1.0",
+          "s4.0"
+        ],
+        "sectors": [
+          [
+            1517,
+            1131
+          ],
+          [
+            -6599,
+            3887
+          ],
+          [
+            6323,
+            4943
+          ],
+          [
+            -1421,
+            1383
+          ]
+        ],
+        "degrees": [
+          "36.706",
+          "149.501",
+          "38.016",
+          "135.776"
+        ]
+      },
+      {
+        "point": [
+          "63",
+          "251/5"
+        ],
+        "alternatives": [
+          "junction"
+        ],
+        "through": [],
+        "subdivision": true,
+        "rays": [
+          "s4.1",
+          "s3.0"
+        ],
+        "sectors": [
+          [
+            -1,
+            0
+          ],
+          [
+            -1,
+            0
+          ]
+        ],
+        "degrees": [
+          "180.000",
+          "180.000"
+        ]
+      }
+    ],
+    "alternatives": [
+      {
+        "choices": [
+          "crossing",
+          "junction"
+        ],
+        "status": "unresolved crossing continuation"
+      },
+      {
+        "choices": [
+          "junction",
+          "junction"
+        ],
+        "status": "constructed"
+      }
+    ]
+  },
+  "C/G88-A-07": {
+    "contacts": [
+      {
+        "point": [
+          "35",
+          "115"
+        ],
+        "alternatives": [
+          "crossing",
+          "junction"
+        ],
+        "through": [],
+        "subdivision": false,
+        "rays": [
+          "s2.1",
+          "s5.1",
+          "s1.0",
+          "s4.0"
+        ],
+        "sectors": [
+          [
+            1517,
+            1131
+          ],
+          [
+            -6599,
+            3887
+          ],
+          [
+            6323,
+            4943
+          ],
+          [
+            -1421,
+            1383
+          ]
+        ],
+        "degrees": [
+          "36.706",
+          "149.501",
+          "38.016",
+          "135.776"
+        ]
+      },
+      {
+        "point": [
+          "175/3",
+          "61"
+        ],
+        "alternatives": [
+          "junction"
+        ],
+        "through": [],
+        "subdivision": true,
+        "rays": [
+          "s4.1",
+          "s3.0"
+        ],
+        "sectors": [
+          [
+            -1,
+            0
+          ],
+          [
+            -1,
+            0
+          ]
+        ],
+        "degrees": [
+          "180.000",
+          "180.000"
+        ]
+      }
+    ],
+    "alternatives": [
+      {
+        "choices": [
+          "crossing",
+          "junction"
+        ],
+        "status": "unresolved crossing continuation"
+      },
+      {
+        "choices": [
+          "junction",
+          "junction"
+        ],
+        "status": "constructed"
+      }
+    ]
+  },
+  "D/G88-A-07": {
+    "contacts": [
+      {
+        "point": [
+          "35",
+          "115"
+        ],
+        "alternatives": [
+          "crossing",
+          "junction"
+        ],
+        "through": [],
+        "subdivision": false,
+        "rays": [
+          "s2.1",
+          "s4.1",
+          "s1.0",
+          "s3.0"
+        ],
+        "sectors": [
+          [
+            1517,
+            1131
+          ],
+          [
+            -6599,
+            3887
+          ],
+          [
+            6323,
+            4943
+          ],
+          [
+            -1421,
+            1383
+          ]
+        ],
+        "degrees": [
+          "36.706",
+          "149.501",
+          "38.016",
+          "135.776"
+        ]
+      }
+    ],
+    "alternatives": [
+      {
+        "choices": [
+          "crossing"
+        ],
+        "status": "unresolved crossing continuation"
+      },
+      {
+        "choices": [
+          "junction"
+        ],
+        "status": "constructed"
+      }
+    ]
+  },
+  "C/G88-A-09": {
+    "contacts": [
+      {
+        "point": [
+          "769/76",
+          "93"
+        ],
+        "alternatives": [
+          "junction",
+          "crossing"
+        ],
+        "through": [
+          "s1"
+        ],
+        "subdivision": false,
+        "rays": [
+          "s3.1",
+          "s1.1",
+          "s1.0"
+        ],
+        "sectors": [
+          [
+            54112565,
+            68447576
+          ],
+          [
+            -1,
+            0
+          ],
+          [
+            -54112565,
+            68447576
+          ]
+        ],
+        "degrees": [
+          "51.671",
+          "180.000",
+          "128.329"
+        ]
+      },
+      {
+        "point": [
+          "7793/145",
+          "121"
+        ],
+        "alternatives": [
+          "junction",
+          "crossing"
+        ],
+        "through": [
+          "s2"
+        ],
+        "subdivision": false,
+        "rays": [
+          "s2.1",
+          "s3.0",
+          "s2.0"
+        ],
+        "sectors": [
+          [
+            -53875697,
+            63847995
+          ],
+          [
+            53875697,
+            63847995
+          ],
+          [
+            -1,
+            0
+          ]
+        ],
+        "degrees": [
+          "130.158",
+          "49.842",
+          "180.000"
+        ]
+      }
+    ],
+    "alternatives": [
+      {
+        "choices": [
+          "junction",
+          "junction"
+        ],
+        "status": "constructed"
+      },
+      {
+        "choices": [
+          "junction",
+          "crossing"
+        ],
+        "status": "unresolved crossing continuation"
+      },
+      {
+        "choices": [
+          "crossing",
+          "junction"
+        ],
+        "status": "unresolved crossing continuation"
+      },
+      {
+        "choices": [
+          "crossing",
+          "crossing"
+        ],
+        "status": "unresolved crossing continuation"
+      }
+    ]
+  },
+  "D/G88-A-09": {
+    "contacts": [
+      {
+        "point": [
+          "769/76",
+          "93"
+        ],
+        "alternatives": [
+          "junction"
+        ],
+        "through": [
+          "s1"
+        ],
+        "subdivision": false,
+        "rays": [
+          "s3.1",
+          "s1.1",
+          "s1.0"
+        ],
+        "sectors": [
+          [
+            54112565,
+            68447576
+          ],
+          [
+            -1,
+            0
+          ],
+          [
+            -54112565,
+            68447576
+          ]
+        ],
+        "degrees": [
+          "51.671",
+          "180.000",
+          "128.329"
+        ]
+      },
+      {
+        "point": [
+          "7793/145",
+          "121"
+        ],
+        "alternatives": [
+          "junction"
+        ],
+        "through": [
+          "s2"
+        ],
+        "subdivision": false,
+        "rays": [
+          "s2.1",
+          "s3.0",
+          "s2.0"
+        ],
+        "sectors": [
+          [
+            -53875697,
+            63847995
+          ],
+          [
+            53875697,
+            63847995
+          ],
+          [
+            -1,
+            0
+          ]
+        ],
+        "degrees": [
+          "130.158",
+          "49.842",
+          "180.000"
+        ]
+      }
+    ],
+    "alternatives": [
+      {
+        "choices": [
+          "junction",
+          "junction"
+        ],
+        "status": "constructed"
+      }
+    ]
+  },
+  "D/G88-A-10": {
+    "contacts": [
+      {
+        "point": [
+          "34",
+          "113"
+        ],
+        "alternatives": [
+          "crossing",
+          "junction"
+        ],
+        "through": [
+          "s1",
+          "s2"
+        ],
+        "subdivision": false,
+        "rays": [
+          "s2.1",
+          "s1.1",
+          "s2.0",
+          "s1.0"
+        ],
+        "sectors": [
+          [
+            1290,
+            2509
+          ],
+          [
+            -1290,
+            2509
+          ],
+          [
+            1290,
+            2509
+          ],
+          [
+            -1290,
+            2509
+          ]
+        ],
+        "degrees": [
+          "62.790",
+          "117.210",
+          "62.790",
+          "117.210"
+        ]
+      }
+    ],
+    "alternatives": [
+      {
+        "choices": [
+          "crossing"
+        ],
+        "status": "constructed"
+      },
+      {
+        "choices": [
+          "junction"
+        ],
+        "status": "constructed"
+      }
+    ]
+  },
+  "A/G88-A-11": {
+    "contacts": [],
+    "alternatives": [
+      {
+        "choices": [],
+        "status": "constructed"
+      }
+    ]
+  },
+  "D/G88-A-11": {
+    "contacts": [],
+    "alternatives": [
+      {
+        "choices": [],
+        "status": "constructed"
+      }
+    ]
+  },
+  "E/G88-A-17": {
+    "contacts": [
+      {
+        "point": [
+          "43",
+          "22"
+        ],
+        "alternatives": [
+          "junction"
+        ],
+        "through": [],
+        "subdivision": false,
+        "rays": [
+          "s3.1",
+          "s1.1",
+          "s2.1"
+        ],
+        "sectors": [
+          [
+            993,
+            1186
+          ],
+          [
+            1551,
+            898
+          ],
+          [
+            167,
+            -960
+          ]
+        ],
+        "degrees": [
+          "50.062",
+          "30.070",
+          "279.868"
+        ]
+      }
+    ],
+    "alternatives": [
+      {
+        "choices": [
+          "junction"
+        ],
+        "status": "constructed"
+      }
+    ]
+  },
+  "F/G88-A-17": {
+    "contacts": [
+      {
+        "point": [
+          "43",
+          "22"
+        ],
+        "alternatives": [
+          "junction"
+        ],
+        "through": [],
+        "subdivision": false,
+        "rays": [
+          "s3.1",
+          "s1.1",
+          "s2.1"
+        ],
+        "sectors": [
+          [
+            993,
+            1186
+          ],
+          [
+            1551,
+            898
+          ],
+          [
+            167,
+            -960
+          ]
+        ],
+        "degrees": [
+          "50.062",
+          "30.070",
+          "279.868"
+        ]
+      }
+    ],
+    "alternatives": [
+      {
+        "choices": [
+          "junction"
+        ],
+        "status": "constructed"
+      }
+    ]
+  },
+  "E/G88-A-22": {
+    "contacts": [
+      {
+        "point": [
+          "18",
+          "24"
+        ],
+        "alternatives": [
+          "junction"
+        ],
+        "through": [],
+        "subdivision": false,
+        "rays": [
+          "s1.1",
+          "s4.0"
+        ],
+        "sectors": [
+          [
+            -129,
+            3554
+          ],
+          [
+            -129,
+            -3554
+          ]
+        ],
+        "degrees": [
+          "92.079",
+          "267.921"
+        ]
+      },
+      {
+        "point": [
+          "68",
+          "25"
+        ],
+        "alternatives": [
+          "junction"
+        ],
+        "through": [],
+        "subdivision": false,
+        "rays": [
+          "s2.1",
+          "s1.0"
+        ],
+        "sectors": [
+          [
+            -1,
+            50
+          ],
+          [
+            -1,
+            -50
+          ]
+        ],
+        "degrees": [
+          "91.146",
+          "268.854"
+        ]
+      },
+      {
+        "point": [
+          "68",
+          "92"
+        ],
+        "alternatives": [
+          "junction"
+        ],
+        "through": [],
+        "subdivision": false,
+        "rays": [
+          "s3.1",
+          "s2.0"
+        ],
+        "sectors": [
+          [
+            -1,
+            18
+          ],
+          [
+            -1,
+            -18
+          ]
+        ],
+        "degrees": [
+          "93.180",
+          "266.820"
+        ]
+      },
+      {
+        "point": [
+          "14",
+          "95"
+        ],
+        "alternatives": [
+          "junction"
+        ],
+        "through": [],
+        "subdivision": false,
+        "rays": [
+          "s4.1",
+          "s3.0"
+        ],
+        "sectors": [
+          [
+            11,
+            98
+          ],
+          [
+            11,
+            -98
+          ]
+        ],
+        "degrees": [
+          "83.596",
+          "276.404"
+        ]
+      }
+    ],
+    "alternatives": [
+      {
+        "choices": [
+          "junction",
+          "junction",
+          "junction",
+          "junction"
+        ],
+        "status": "constructed"
+      }
+    ]
+  },
+  "E/G88-A-24": {
+    "contacts": [
+      {
+        "point": [
+          "29",
+          "23"
+        ],
+        "alternatives": [
+          "junction"
+        ],
+        "through": [],
+        "subdivision": false,
+        "rays": [
+          "s1.0",
+          "s2.1"
+        ],
+        "sectors": [
+          [
+            99,
+            518
+          ],
+          [
+            99,
+            -518
+          ]
+        ],
+        "degrees": [
+          "79.180",
+          "280.820"
+        ]
+      },
+      {
+        "point": [
+          "12",
+          "54"
+        ],
+        "alternatives": [
+          "junction"
+        ],
+        "through": [],
+        "subdivision": false,
+        "rays": [
+          "s3.1",
+          "s2.0"
+        ],
+        "sectors": [
+          [
+            -31,
+            -17
+          ],
+          [
+            -31,
+            17
+          ]
+        ],
+        "degrees": [
+          "208.740",
+          "151.260"
+        ]
+      },
+      {
+        "point": [
+          "12",
+          "64"
+        ],
+        "alternatives": [
+          "junction"
+        ],
+        "through": [],
+        "subdivision": false,
+        "rays": [
+          "s4.1",
+          "s3.0"
+        ],
+        "sectors": [
+          [
+            -32,
+            -21
+          ],
+          [
+            -32,
+            21
+          ]
+        ],
+        "degrees": [
+          "213.275",
+          "146.725"
+        ]
+      },
+      {
+        "point": [
+          "33",
+          "96"
+        ],
+        "alternatives": [
+          "junction"
+        ],
+        "through": [],
+        "subdivision": false,
+        "rays": [
+          "s5.1",
+          "s4.0"
+        ],
+        "sectors": [
+          [
+            -244,
+            -23
+          ],
+          [
+            -244,
+            23
+          ]
+        ],
+        "degrees": [
+          "185.385",
+          "174.615"
+        ]
+      },
+      {
+        "point": [
+          "45",
+          "111"
+        ],
+        "alternatives": [
+          "crossing",
+          "junction"
+        ],
+        "through": [
+          "s5",
+          "s6"
+        ],
+        "subdivision": false,
+        "rays": [
+          "s5.1",
+          "s6.1",
+          "s5.0",
+          "s6.0"
+        ],
+        "sectors": [
+          [
+            352,
+            585
+          ],
+          [
+            -352,
+            585
+          ],
+          [
+            352,
+            585
+          ],
+          [
+            -352,
+            585
+          ]
+        ],
+        "degrees": [
+          "58.964",
+          "121.036",
+          "58.964",
+          "121.036"
+        ]
+      }
+    ],
+    "alternatives": [
+      {
+        "choices": [
+          "junction",
+          "junction",
+          "junction",
+          "junction",
+          "crossing"
+        ],
+        "status": "constructed"
+      },
+      {
+        "choices": [
+          "junction",
+          "junction",
+          "junction",
+          "junction",
+          "junction"
+        ],
+        "status": "constructed"
+      }
+    ]
+  }
+}

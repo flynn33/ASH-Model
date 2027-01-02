@@ -1,6 +1,6 @@
 # ASH Runic Geometry roadmap
 
-**Last updated 2027-01-02 · Roadmap v0.3.0 · Finite baseline v0.1.0**
+**Last updated 2027-01-02 · Roadmap v0.4.0 · Finite baseline v0.1.0**
 
 [Evidence by study](studies/progress.md) · [Phase plans](plans/README.md) · [Purpose and scope](README.md) · [Mathematical basis](MATHEMATICS.md) · [Repository tracker](../../ROADMAP.md)
 
@@ -8,9 +8,9 @@ The first study asks whether a mapping fixed on geometric grounds produces more 
 
 **ARG-01 is active.** The [source catalogue](studies/ARG-01/README.md) covers 24 identities. The [measurement review](studies/ARG-01/reconciliation.md) compares 28 machine readings across 11 positions on one stone. No primary geometry has been approved. ARG-00 establishes properties of the code. The correspondence between that code and the Elder Futhark remains an open question.
 
-**[Next research phases](#next-research-phases)** · The [junction](studies/ARG-15/README.md) and [connected-path](studies/ARG-18/equivalence.md) comparisons are complete within their registered scope. The [identity audit](studies/ARG-16/README.md) is complete through stage 1. Continue the [historical contact search](studies/ARG-01/contact-followup.md).
+**[Next research phases](#next-research-phases)** · The [corrected geometry study](studies/ARG-20/README.md) finds a strict gap between the conditional X at 07 and both openings at 09. The [junction](studies/ARG-15/README.md) and [connected-path](studies/ARG-18/equivalence.md) comparisons are complete within their registered scope. The [identity audit](studies/ARG-16/README.md) is complete through stage 1. Continue the [historical contact search](studies/ARG-01/contact-followup.md).
 
-ARG-00 through ARG-06 retain the original study and its reporting schedule. [Eight additional studies](#additional-studies) share its observations. The five follow-ups below address limits exposed by the [first measurements and controls](studies/progress.md). Study numbers identify questions. The prerequisites govern execution.
+ARG-00 through ARG-06 retain the original study and its reporting schedule. [Eight additional studies](#additional-studies) share its observations. The six follow-ups below address limits exposed by the [first measurements and controls](studies/progress.md). Study numbers identify questions. The prerequisites govern execution.
 
 | ID | Deliverable | Depends on | Status |
 |---|---|---|---|
@@ -34,8 +34,11 @@ ARG-00 through ARG-06 retain the original study and its reporting schedule. [Eig
 | [ARG-17](plans/ARG-17.md) | Stability of the eight geometric bits | ARG-02 frozen map, before ARG-03 outcomes | open |
 | [ARG-18](plans/ARG-18.md) | Connected paths and projection equivalence | ARG-00 and constructed projection controls | complete |
 | [ARG-19](plans/ARG-19.md) | Predictive value of the ASH constraint | ARG-02, a frozen model and an unopened ARG-14 challenge | open |
+| [ARG-20](plans/ARG-20.md) | Angles at intersections in corrected geometry | Published ARG-15 placements and constructed controls | complete |
 
 ## Next research phases
+
+**Priority · Angles in corrected geometry.** Follow the [intersection results](studies/ARG-20/README.md) with a comparison of angle relationships across connected contacts. Keep every straight segment tied to its endpoints. Test whether a relationship is forced, possible or excluded across admissible placements. Separate equalities imposed in construction from observed regularities. Length comparisons remain relative to the drawing. Register the next test before evaluating it.
 
 **Registered question.** The [three scores](studies/ARG-01/length.md) distinguish every pair of eight selected Kylver positions. The [moving crossbar](studies/ARG-01/source-review.md) shows what they miss. Can we recover the relative placement of branches while preserving agreement when two readers split the same straight line differently?
 
@@ -47,10 +50,11 @@ ARG-00 through ARG-06 retain the original study and its reporting schedule. [Eig
 | Stage 1 complete · [16](studies/ARG-16/README.md) | Compare an unseen mark with its own identity and matched alternatives from other objects. | Only 24 of the 32 previous comparisons match by identity. Wait for the atlas and unused families before testing identification. |
 | After the map is frozen · [17](plans/ARG-17.md) | Vary the allowed endpoints and contact decisions jointly. Keep identity labels and orbit results hidden. | Report which bits can change, how often the map rejects a form and which states are certified stable. Apply the registered ARG-02 limits. |
 | Before any answer is revealed · [19](plans/ARG-19.md) | Commit two otherwise identical predictors with the ASH constraint enabled and disabled. | Score both against the same hidden strokes and nearest-form baseline. Measure incremental predictive value, including failures and abstentions. |
+| Complete · [20](plans/ARG-20.md) | Compare sector order within one junction and across several, then test exact line openings within endpoint limits. | The [four-contact construction](studies/ARG-20/README.md) admits a continuous interval of shared openings. The straight X cannot share them. |
 
-[Read the five results and limitations](studies/progress.md#follow-up-questions), including the [joint bit examples](studies/ARG-17/README.md) and [orbit feasibility proof](studies/ARG-19/README.md).
+[Read the six results and limitations](studies/progress.md#follow-up-questions), including the [joint bit examples](studies/ARG-17/README.md) and [orbit feasibility proof](studies/ARG-19/README.md).
 
-**Protect independent evidence.** Keep STONE-G88 and DIE-260 in development. Keep DIE-377 sealed pending allocation. Prioritize ARG-04 replication if independent families are scarce. The new comparisons are secondary. They leave the original 5,040-permutation test, the ARG-06 release conditions and every historical acceptance criterion intact. [Registration and replay rules](plans/README.md#follow-up-studies) apply to all five plans.
+**Protect independent evidence.** Keep STONE-G88 and DIE-260 in development. Keep DIE-377 sealed pending allocation. Prioritize ARG-04 replication if independent families are scarce. The new comparisons are secondary. They leave the original 5,040-permutation test, the ARG-06 release conditions and every historical acceptance criterion intact. [Registration and replay rules](plans/README.md#follow-up-studies) apply to all six plans.
 
 **Original pair leads.** Keep [Othala–Mannaz](MATHEMATICS.md#worked-controls) as a negative test for its provisional encoding. Its difference changes bit 8. Keep the proposed skill-to-wealth relation unverified pending independent support for both labels and their relationship in a specified tradition. The [later lexical entries](studies/ARG-01/relations.csv) alone do not supply it. Exclude both motivating examples from feature selection and independent confirmation. Use [ARG-10](plans/ARG-10.md) for transfer to new pairs and [ARG-11](plans/ARG-11.md) for separately documented meanings.
 
