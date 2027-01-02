@@ -1,10 +1,12 @@
 # ASH Runic Geometry
 
-**Corrected geometry · Results from ARG-21 through ARG-25 · 2 January 2027**
+**Research direction · 2 January 2027**
 
-What information do angles carry when we follow them from one intersection to the next? We study the existing straight-segment drawings as mathematical objects. The goal is to determine which angular relationships recur, which parts of a drawing they determine and whether the ASH Model improves a prediction made from geometry alone.
+**What can the ASH Model use from runic geometry?** The corrected drawings give us concrete cases where two structures share a nine-bit state. We can ask which distinctions matter for a computation, how cheaply we can preserve them and whether they help on unfamiliar structures.
 
-[Current roadmap](ROADMAP.md#next-research-phases) · [Five investigation plans](plans/README.md) · [Fixed geometry inputs](plans/geometry-inputs.json) · [Findings](studies/progress.md) · [ASH mathematics](MATHEMATICS.md)
+[ASH applications](ASH-APPLICATIONS.md) · [Current roadmap](ROADMAP.md#next-research-phases) · [Saved for later](ROADMAP.md#saved-for-later) · [Completed plans](plans/README.md) · [Fixed geometry inputs](plans/geometry-inputs.json) · [Findings](studies/progress.md) · [ASH mathematics](MATHEMATICS.md)
+
+**First example.** Fehu and Hagalaz both encode as `000100100`. A line passes through both junctions in Fehu. The line connecting the two junctions in Hagalaz ends at each one. [ARG-26](ASH-APPLICATIONS.md) asks whether recording distinctions like this can improve retrieval. It also describes a separate possible use in ASH branch selection. Both applications remain open.
 
 ## [ASH Runic Register v1](register/v1/README.md)
 

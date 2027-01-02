@@ -1,12 +1,31 @@
 # ASH Runic Geometry roadmap
 
-**2 January 2027 · Corrected geometry · All five phases complete**
+**2 January 2027 · ASH applications · ARG-26 open**
 
 [Phase plans](plans/README.md) · [Fixed inputs](plans/geometry-inputs.json) · [Results to date](studies/progress.md) · [ASH mathematics](MATHEMATICS.md) · [Repository tracker](../../ROADMAP.md)
 
-**Which relationships between intersection angles survive changes of size and orientation, recur across drawings, and help predict a missing direction?** Use the corrected straight segments already published. The research objects are the drawings themselves. The final comparison asks what the ASH Model adds to an ordinary geometric calculation.
+**What can the ASH Model do better if it retains information from corrected runic geometry?** Use the existing drawings as test cases. Keep the original inputs, both crossing conventions, every output and the canonical ASH mathematics fixed.
 
 ## Next research phases
+
+[ARG-26 · Geometric information for ASH](ASH-APPLICATIONS.md) is open. The first decision is which distinctions a task needs. Two paths that lead to the same operator can safely share a message when only that operator matters.
+
+1. **Test the mathematical connection.** Check whether a change defined on a drawing produces [one consistent ASH operation](ASH-APPLICATIONS.md#when-can-geometry-represent-an-ash-operation) across inputs. The [starting counts](ASH-APPLICATIONS.md#what-ash-keeps) show what the existing representations retain.
+2. **Test a practical use.** Start with structural retrieval. Compare contact information against simpler indexes with the same storage and query budgets. Branch selection is a separate candidate application.
+3. **Decide whether to integrate.** Require a measurable benefit on unseen examples, including non-runic structures. Record a negative result or a useful geometry-only method if that is what the comparison supports. No change to the ASH core is scheduled.
+
+## Saved for later
+
+These four directions remain available independently. None is a prerequisite for the ASH work.
+
+| Direction | Where to resume |
+|---|---|
+| Germanic and Norse comparisons | Start with the [169 open states](register/v1/open-states.csv). Select independent reference material before comparing. Recheck the four earlier layout parallels separately. |
+| Geometric reconstruction | Test how much angles, contact order and proportions constrain the drawings for a state. Retain alternative realizations and [known ambiguities](studies/ARG-23/README.md). |
+| Mythological associations | Score all 300 pairs of the 25 inputs before opening the association key in the [archived experiment](register/v1/ASH-Runic-Archive-v1.zip). Compare the scores with the ASH relationships and a shuffled baseline. |
+| Worldwide comparisons | Keep the original drawing and event IDs. Record exact geometry, shared layout, rotation and reflection separately, with provenance and unsuccessful comparisons. Keep the new log outside the archived replay folder. |
+
+## Completed angle studies
 
 **[Results and replay commands for ARG-21 through ARG-25](studies/findings.md)** At position 09 a single crossbar meets two staves. Measuring the smaller angle at each end discards which way each stave leans. The example below fixes the two smaller angles, every relative segment length and the graph. Only the arrangement changes.
 
@@ -25,6 +44,8 @@ The measurement separated A and B and preserved similarity under the registered 
 All five studies reached their registered endpoints. The ASH association test had no positive pair. The prediction test went ahead and is reported separately.
 
 ## Decisions that apply throughout
+
+The following rules describe ARG-21 through ARG-25. Their eight fixed positions remain separate from the 25-input register.
 
 - **Keep the geometry fixed.** Use the [eight published positions](plans/geometry-inputs.json), with the existing contact alternatives. A straight run has its recorded endpoints. Do not snap angles, move points to improve a match or complete a gap. Keep the earlier constructed X and shared-angle examples in a separate comparison. Equality imposed when making an example cannot count as independent recurrence.
 - **Preserve the whole drawing.** Translate, rotate, uniformly resize or reflect the entire drawing. Keep contact order and incidence. A crossing supplies geometric angles but permits no switch between strokes. Compare each supported graph and report any dependence on that choice.

@@ -20,6 +20,8 @@ The earlier repository overstated self-duality in nine dimensions, error correct
 
 [Research plan](docs/ash-runic-geometry/README.md) · [Mathematics](docs/ash-runic-geometry/MATHEMATICS.md) · [Roadmap](docs/ash-runic-geometry/ROADMAP.md)
 
+The [next question](docs/ash-runic-geometry/ASH-APPLICATIONS.md) is whether contact roles and turn order can help ASH distinguish structures that share a state or a branch message. The proposed first application is retrieving the right geometric record. The reference model remains unchanged.
+
 The [five corrected-geometry studies](docs/ash-runic-geometry/studies/findings.md) recovered every relative direction in 17 complete graph assignments. Seven of eight positions admitted multiple shapes. The tested ASH filter abstained throughout a separate masked prediction challenge.
 
 The separate [ASH Runic Register v1](docs/ash-runic-geometry/register/v1/README.md) preserves the 25-input experiment, including unnamed outputs. Four of 173 consistently unnamed states have example drawings with parallels in a 94-entry sample. The register records geometry and historical interpretation separately.
