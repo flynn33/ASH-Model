@@ -1,0 +1,402 @@
+[
+  {
+    "contacts": [],
+    "form": "S01",
+    "object": "constructed",
+    "segments": {
+      "ray1": 1
+    }
+  },
+  {
+    "contacts": [],
+    "form": "S02",
+    "object": "constructed",
+    "segments": {
+      "ray2": 2
+    }
+  },
+  {
+    "contacts": [],
+    "form": "S03",
+    "object": "constructed",
+    "segments": {
+      "ray3": 3
+    }
+  },
+  {
+    "contacts": [],
+    "form": "S04",
+    "object": "constructed",
+    "segments": {
+      "ray4": 4
+    }
+  },
+  {
+    "contacts": [],
+    "form": "S05",
+    "object": "constructed",
+    "segments": {
+      "ray5": 5
+    }
+  },
+  {
+    "contacts": [],
+    "form": "S06",
+    "object": "constructed",
+    "segments": {
+      "ray6": 6
+    }
+  },
+  {
+    "contacts": [],
+    "form": "S07",
+    "object": "constructed",
+    "segments": {
+      "ray7": 7
+    }
+  },
+  {
+    "contacts": [],
+    "form": "S08",
+    "object": "constructed",
+    "segments": {
+      "ray8": null
+    }
+  },
+  {
+    "contacts": [
+      {
+        "alternatives": [
+          "junction"
+        ],
+        "id": "center",
+        "segments": [
+          "ray1",
+          "ray2"
+        ]
+      }
+    ],
+    "form": "S09",
+    "object": "constructed",
+    "segments": {
+      "ray1": 1,
+      "ray2": 2
+    }
+  },
+  {
+    "contacts": [
+      {
+        "alternatives": [
+          "junction"
+        ],
+        "id": "center",
+        "segments": [
+          "ray2",
+          "ray3"
+        ]
+      }
+    ],
+    "form": "S10",
+    "object": "constructed",
+    "segments": {
+      "ray2": 2,
+      "ray3": 3
+    }
+  },
+  {
+    "contacts": [
+      {
+        "alternatives": [
+          "junction"
+        ],
+        "id": "center",
+        "segments": [
+          "ray3",
+          "ray4"
+        ]
+      }
+    ],
+    "form": "S11",
+    "object": "constructed",
+    "segments": {
+      "ray3": 3,
+      "ray4": 4
+    }
+  },
+  {
+    "contacts": [
+      {
+        "alternatives": [
+          "junction"
+        ],
+        "id": "center",
+        "segments": [
+          "ray4",
+          "ray5"
+        ]
+      }
+    ],
+    "form": "S12",
+    "object": "constructed",
+    "segments": {
+      "ray4": 4,
+      "ray5": 5
+    }
+  },
+  {
+    "contacts": [
+      {
+        "alternatives": [
+          "junction"
+        ],
+        "id": "center",
+        "segments": [
+          "ray5",
+          "ray6"
+        ]
+      }
+    ],
+    "form": "S13",
+    "object": "constructed",
+    "segments": {
+      "ray5": 5,
+      "ray6": 6
+    }
+  },
+  {
+    "contacts": [
+      {
+        "alternatives": [
+          "junction"
+        ],
+        "id": "center",
+        "segments": [
+          "ray6",
+          "ray7"
+        ]
+      }
+    ],
+    "form": "S14",
+    "object": "constructed",
+    "segments": {
+      "ray6": 6,
+      "ray7": 7
+    }
+  },
+  {
+    "contacts": [
+      {
+        "alternatives": [
+          "junction"
+        ],
+        "id": "center",
+        "segments": [
+          "ray7",
+          "ray8"
+        ]
+      }
+    ],
+    "form": "S15",
+    "object": "constructed",
+    "segments": {
+      "ray7": 7,
+      "ray8": null
+    }
+  },
+  {
+    "contacts": [
+      {
+        "alternatives": [
+          "junction"
+        ],
+        "id": "center",
+        "segments": [
+          "ray8",
+          "ray1"
+        ]
+      }
+    ],
+    "form": "S16",
+    "object": "constructed",
+    "segments": {
+      "ray1": 1,
+      "ray8": null
+    }
+  },
+  {
+    "contacts": [
+      {
+        "alternatives": [
+          "junction"
+        ],
+        "id": "center",
+        "segments": [
+          "ray1",
+          "ray2",
+          "ray3"
+        ]
+      }
+    ],
+    "form": "S17",
+    "object": "constructed",
+    "segments": {
+      "ray1": 1,
+      "ray2": 2,
+      "ray3": 3
+    }
+  },
+  {
+    "contacts": [
+      {
+        "alternatives": [
+          "junction"
+        ],
+        "id": "center",
+        "segments": [
+          "ray2",
+          "ray3",
+          "ray4"
+        ]
+      }
+    ],
+    "form": "S18",
+    "object": "constructed",
+    "segments": {
+      "ray2": 2,
+      "ray3": 3,
+      "ray4": 4
+    }
+  },
+  {
+    "contacts": [
+      {
+        "alternatives": [
+          "junction"
+        ],
+        "id": "center",
+        "segments": [
+          "ray3",
+          "ray4",
+          "ray5"
+        ]
+      }
+    ],
+    "form": "S19",
+    "object": "constructed",
+    "segments": {
+      "ray3": 3,
+      "ray4": 4,
+      "ray5": 5
+    }
+  },
+  {
+    "contacts": [
+      {
+        "alternatives": [
+          "junction"
+        ],
+        "id": "center",
+        "segments": [
+          "ray4",
+          "ray5",
+          "ray6"
+        ]
+      }
+    ],
+    "form": "S20",
+    "object": "constructed",
+    "segments": {
+      "ray4": 4,
+      "ray5": 5,
+      "ray6": 6
+    }
+  },
+  {
+    "contacts": [
+      {
+        "alternatives": [
+          "junction"
+        ],
+        "id": "center",
+        "segments": [
+          "ray5",
+          "ray6",
+          "ray7"
+        ]
+      }
+    ],
+    "form": "S21",
+    "object": "constructed",
+    "segments": {
+      "ray5": 5,
+      "ray6": 6,
+      "ray7": 7
+    }
+  },
+  {
+    "contacts": [
+      {
+        "alternatives": [
+          "junction"
+        ],
+        "id": "center",
+        "segments": [
+          "ray6",
+          "ray7",
+          "ray8"
+        ]
+      }
+    ],
+    "form": "S22",
+    "object": "constructed",
+    "segments": {
+      "ray6": 6,
+      "ray7": 7,
+      "ray8": null
+    }
+  },
+  {
+    "contacts": [
+      {
+        "alternatives": [
+          "junction"
+        ],
+        "id": "center",
+        "segments": [
+          "ray7",
+          "ray8",
+          "ray1"
+        ]
+      }
+    ],
+    "form": "S23",
+    "object": "constructed",
+    "segments": {
+      "ray1": 1,
+      "ray7": 7,
+      "ray8": null
+    }
+  },
+  {
+    "contacts": [
+      {
+        "alternatives": [
+          "junction"
+        ],
+        "id": "center",
+        "segments": [
+          "ray8",
+          "ray1",
+          "ray2"
+        ]
+      }
+    ],
+    "form": "S24",
+    "object": "constructed",
+    "segments": {
+      "ray1": 1,
+      "ray2": 2,
+      "ray8": null
+    }
+  }
+]
