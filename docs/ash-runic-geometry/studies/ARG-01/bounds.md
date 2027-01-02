@@ -82,7 +82,7 @@ The smallest guaranteed difference is $137/324-2056/5949=16541/214164>0.07723$. 
 
 Keep both scores as exploratory descriptors. A reliable feature would also have to distinguish different forms, survive uncertainty and generalize across source families. The Kylver examples show that agreement is possible. The Grumpan example shows why the included segments must be justified separately. No ASH bit, orbit, acceptance threshold or historical intent is inferred here.
 
-**Next objective.** Test whether the two scores can distinguish different positions using the same endpoint rules. Start with Kylver’s recorded, gap-free readings. Report every between-position collision or separation and keep repeated readings of one position together. Keep the [disputed-junction requirement](transcription.md#reconciliation-and-export) open and DIE-377 reserved.
+**Follow-up.** The [Kylver position study](positions.md) tests the two scores across recorded, gap-free readings. It separates 25 of 28 position pairs and constructs three exact collisions. Keep the [disputed-junction requirement](transcription.md#reconciliation-and-export) open and DIE-377 reserved.
 
 ## Replay
 

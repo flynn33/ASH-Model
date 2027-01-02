@@ -32,6 +32,8 @@ The [orientation study](studies/ARG-01/invariance.md) finds that 11 of 52 readin
 
 The [endpoint study](studies/ARG-01/bounds.md) finds a common pair of scores in 12 of 26 reader pairs. All four readings of Kylver 07 can reach the same geometry. The comparison between objects remains limited by missing or uncertain segments.
 
+The [Kylver position study](studies/ARG-01/positions.md) separates 25 of 28 pairs across eight positions. Three pairs can share both scores exactly within the reported endpoint limits, so the scores alone cannot uniquely identify the forms.
+
 ### Check the mathematics
 
 From the research branch root, run these standard-library checks with Python 3.12.
@@ -41,6 +43,7 @@ python3 tools/runic/arg01.py --correction
 python3 docs/ash-runic-geometry/studies/ARG-01/verify_correction.py
 python3 docs/ash-runic-geometry/verify_baseline.py
 python3 -m tools.runic.score_bounds --check
+python3 -m tools.runic.positions --check
 ```
 
 The first command [recomputes the Kylver example](studies/ARG-01/correction.md#reproduce-the-calculation) from the published numeric input. The second checks the same data with exact fractions. The third verifies the finite ASH reference. The fourth checks the endpoint bounds and all 82 comparisons. Rune classification remains open.

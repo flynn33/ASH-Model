@@ -1,0 +1,1679 @@
+{
+  "use": "ARG-01 Kylver development only",
+  "bounds_sha256": "ac73a68816575a230086b43ed1e4419870c7c6aa6c90123c575d235a114f8dae",
+  "groups": {
+    "06": [
+      "C/G88-A-06",
+      "D/G88-A-06"
+    ],
+    "07": [
+      "A/G88-A-07",
+      "B/G88-A-07",
+      "C/G88-A-07",
+      "D/G88-A-07"
+    ],
+    "09": [
+      "C/G88-A-09",
+      "D/G88-A-09"
+    ],
+    "10": [
+      "D/G88-A-10"
+    ],
+    "11": [
+      "A/G88-A-11",
+      "D/G88-A-11"
+    ],
+    "17": [
+      "E/G88-A-17",
+      "F/G88-A-17"
+    ],
+    "22": [
+      "E/G88-A-22"
+    ],
+    "24": [
+      "E/G88-A-24"
+    ]
+  },
+  "excluded": {
+    "A/G88-A-01": [
+      "uncertain"
+    ],
+    "B/G88-A-01": [
+      "uncertain",
+      "gap"
+    ],
+    "B/G88-A-11": [
+      "uncertain",
+      "gap"
+    ],
+    "C/G88-A-01": [
+      "uncertain",
+      "gap"
+    ],
+    "C/G88-A-10": [
+      "gap"
+    ],
+    "C/G88-A-11": [
+      "uncertain"
+    ],
+    "C/G88-A-20": [
+      "uncertain",
+      "gap"
+    ],
+    "D/G88-A-01": [
+      "uncertain",
+      "gap"
+    ],
+    "D/G88-A-20": [
+      "uncertain",
+      "gap"
+    ],
+    "E/G88-A-23": [
+      "uncertain"
+    ],
+    "F/G88-A-22": [
+      "uncertain"
+    ],
+    "F/G88-A-23": [
+      "uncertain"
+    ],
+    "F/G88-A-24": [
+      "uncertain"
+    ]
+  },
+  "summary": {
+    "readings": 15,
+    "positions": 8,
+    "same_position_pairs": 10,
+    "reading_pairs": {
+      "total": 95,
+      "baseline_separated": 62,
+      "collision": 5,
+      "separated": 84,
+      "unresolved": 6
+    },
+    "position_pairs": {
+      "total": 28,
+      "baseline_separated": 16,
+      "collision": 3,
+      "separated": 25
+    },
+    "excluding_11": {
+      "total": 21,
+      "baseline_separated": 9,
+      "collision": 3,
+      "separated": 18
+    },
+    "repeated_only": {
+      "total": 10,
+      "baseline_separated": 6,
+      "collision": 1,
+      "separated": 9
+    }
+  },
+  "within": {
+    "06": {
+      "pairs": 1,
+      "joint": "attainable",
+      "direction": "2026/4271",
+      "hull": "1013/1985"
+    },
+    "07": {
+      "pairs": 6,
+      "joint": "attainable",
+      "direction": "41484/153049",
+      "hull": "18886/32609"
+    },
+    "09": {
+      "pairs": 1,
+      "joint": "attainable",
+      "direction": "25658/137367",
+      "hull": "12079/26773"
+    },
+    "10": {
+      "pairs": 0,
+      "joint": "single reading"
+    },
+    "11": {
+      "pairs": 1,
+      "joint": "attainable",
+      "direction": "0",
+      "hull": "0"
+    },
+    "17": {
+      "pairs": 1,
+      "joint": "attainable",
+      "direction": "4808/19199",
+      "hull": "2084/8535"
+    },
+    "22": {
+      "pairs": 0,
+      "joint": "single reading"
+    },
+    "24": {
+      "pairs": 0,
+      "joint": "single reading"
+    }
+  },
+  "records": {
+    "C/G88-A-06": {
+      "direction": {
+        "nominal": "995/2032",
+        "baseline_outer": [
+          "400139/1048576",
+          "1/2"
+        ],
+        "outer": [
+          "13567/32768",
+          "1/2"
+        ],
+        "attained": [
+          "1502/3543",
+          "202/407"
+        ]
+      },
+      "hull": {
+        "nominal": "199/410",
+        "baseline_outer": [
+          "716462381/2650558190",
+          "6257988871/5953612735"
+        ],
+        "outer": [
+          "711/2048",
+          "2623/4096"
+        ],
+        "attained": [
+          "751/2041",
+          "413/687"
+        ]
+      }
+    },
+    "D/G88-A-06": {
+      "direction": {
+        "nominal": "1264/2623",
+        "baseline_outer": [
+          "265519/1048576",
+          "1/2"
+        ],
+        "outer": [
+          "12505/32768",
+          "1/2"
+        ],
+        "attained": [
+          "1864/4165",
+          "1288/2641"
+        ]
+      },
+      "hull": {
+        "nominal": "561/1025",
+        "baseline_outer": [
+          "76444384/265055819",
+          "6713371848/5953612735"
+        ],
+        "outer": [
+          "23987/65536",
+          "12735/16384"
+        ],
+        "attained": [
+          "892/2041",
+          "1352/2061"
+        ]
+      }
+    },
+    "A/G88-A-07": {
+      "direction": {
+        "nominal": "41484/153049",
+        "baseline_outer": [
+          "417323/2097152",
+          "344777/1048576"
+        ],
+        "outer": [
+          "14501/65536",
+          "20797/65536"
+        ],
+        "attained": [
+          "35456/147021",
+          "47512/159077"
+        ]
+      },
+      "hull": {
+        "nominal": "18886/32609",
+        "baseline_outer": [
+          "915375521/1786230184",
+          "38229203433/57216215560"
+        ],
+        "outer": [
+          "35143/65536",
+          "319/512"
+        ],
+        "attained": [
+          "3510/6437",
+          "20222/33065"
+        ]
+      }
+    },
+    "B/G88-A-07": {
+      "direction": {
+        "nominal": "10389/38282",
+        "baseline_outer": [
+          "225951/1048576",
+          "42835/131072"
+        ],
+        "outer": [
+          "3831/16384",
+          "20529/65536"
+        ],
+        "attained": [
+          "19513/75299",
+          "22993/78779"
+        ]
+      },
+      "hull": {
+        "nominal": "19058/32609",
+        "baseline_outer": [
+          "1155402557/2232787730",
+          "38552790879/57216215560"
+        ],
+        "outer": [
+          "35487/65536",
+          "10295/16384"
+        ],
+        "attained": [
+          "17722/32185",
+          "20394/33065"
+        ]
+      }
+    },
+    "C/G88-A-07": {
+      "direction": {
+        "nominal": "41792/152685",
+        "baseline_outer": [
+          "397035/2097152",
+          "768989/2097152"
+        ],
+        "outer": [
+          "13999/65536",
+          "22005/65536"
+        ],
+        "attained": [
+          "38408/149301",
+          "48948/159841"
+        ]
+      },
+      "hull": {
+        "nominal": "1187/2045",
+        "baseline_outer": [
+          "4415529449/9155809238",
+          "40194263867/56124379430"
+        ],
+        "outer": [
+          "33857/65536",
+          "42363/65536"
+        ],
+        "attained": [
+          "8497/16042",
+          "10495/16714"
+        ]
+      }
+    },
+    "D/G88-A-07": {
+      "direction": {
+        "nominal": "20497/76614",
+        "baseline_outer": [
+          "24901/131072",
+          "356135/1048576"
+        ],
+        "outer": [
+          "13755/65536",
+          "21005/65536"
+        ],
+        "attained": [
+          "17071/73188",
+          "24197/80314"
+        ]
+      },
+      "hull": {
+        "nominal": "9472/16477",
+        "baseline_outer": [
+          "4400450702/9219182015",
+          "39990497842/56539553735"
+        ],
+        "outer": [
+          "33501/65536",
+          "41985/65536"
+        ],
+        "attained": [
+          "8467/16165",
+          "10477/16825"
+        ]
+      }
+    },
+    "C/G88-A-09": {
+      "direction": {
+        "nominal": "13052/68985",
+        "baseline_outer": [
+          "73773/524288",
+          "506539/2097152"
+        ],
+        "outer": [
+          "73773/524288",
+          "7765/32768"
+        ],
+        "attained": [
+          "10668/66001",
+          "15436/72033"
+        ]
+      },
+      "hull": {
+        "nominal": "6127/13445",
+        "baseline_outer": [
+          "676677092/1893582799",
+          "13916974045/22899266222"
+        ],
+        "outer": [
+          "12639/32768",
+          "36045/65536"
+        ],
+        "attained": [
+          "10439/26218",
+          "14295/27634"
+        ]
+      }
+    },
+    "D/G88-A-09": {
+      "direction": {
+        "nominal": "25658/137367",
+        "baseline_outer": [
+          "147731/1048576",
+          "497427/2097152"
+        ],
+        "outer": [
+          "147731/1048576",
+          "15243/65536"
+        ],
+        "attained": [
+          "10626/65819",
+          "15032/71629"
+        ]
+      },
+      "hull": {
+        "nominal": "12079/26773",
+        "baseline_outer": [
+          "1350036269/3771268448",
+          "13825266989/22795850336"
+        ],
+        "outer": [
+          "25313/65536",
+          "17795/32768"
+        ],
+        "attained": [
+          "10395/26113",
+          "14067/27505"
+        ]
+      }
+    },
+    "D/G88-A-10": {
+      "direction": {
+        "nominal": "579/1840",
+        "baseline_outer": [
+          "286399/1048576",
+          "374049/1048576"
+        ],
+        "outer": [
+          "17971/65536",
+          "5789/16384"
+        ],
+        "attained": [
+          "1194/4067",
+          "1122/3319"
+        ]
+      },
+      "hull": {
+        "nominal": "2509/7251",
+        "baseline_outer": [
+          "266874349/1029302640",
+          "2251704221/4591908468"
+        ],
+        "outer": [
+          "2331/8192",
+          "3373/8192"
+        ],
+        "attained": [
+          "34/111",
+          "936/2437"
+        ]
+      }
+    },
+    "A/G88-A-11": {
+      "direction": {
+        "nominal": "0",
+        "baseline_outer": [
+          "0",
+          "0"
+        ],
+        "outer": [
+          "0",
+          "0"
+        ],
+        "attained": [
+          "0",
+          "0"
+        ]
+      },
+      "hull": {
+        "nominal": "0",
+        "baseline_outer": [
+          "0",
+          "0"
+        ],
+        "outer": [
+          "0",
+          "0"
+        ],
+        "attained": [
+          "0",
+          "0"
+        ]
+      }
+    },
+    "D/G88-A-11": {
+      "direction": {
+        "nominal": "0",
+        "baseline_outer": [
+          "0",
+          "0"
+        ],
+        "outer": [
+          "0",
+          "0"
+        ],
+        "attained": [
+          "0",
+          "0"
+        ]
+      },
+      "hull": {
+        "nominal": "0",
+        "baseline_outer": [
+          "0",
+          "0"
+        ],
+        "outer": [
+          "0",
+          "0"
+        ],
+        "attained": [
+          "0",
+          "0"
+        ]
+      }
+    },
+    "E/G88-A-17": {
+      "direction": {
+        "nominal": "4808/19199",
+        "baseline_outer": [
+          "427761/2097152",
+          "158551/524288"
+        ],
+        "outer": [
+          "3385/16384",
+          "19337/65536"
+        ],
+        "attained": [
+          "12252/55357",
+          "16596/59845"
+        ]
+      },
+      "hull": {
+        "nominal": "2084/8535",
+        "baseline_outer": [
+          "219030979/1204166656",
+          "118222961/329756672"
+        ],
+        "outer": [
+          "407/2048",
+          "9599/32768"
+        ],
+        "attained": [
+          "5310/25537",
+          "7194/25681"
+        ]
+      }
+    },
+    "F/G88-A-17": {
+      "direction": {
+        "nominal": "4808/19199",
+        "baseline_outer": [
+          "416343/2097152",
+          "322761/1048576"
+        ],
+        "outer": [
+          "825/4096",
+          "19641/65536"
+        ],
+        "attained": [
+          "5940/27509",
+          "8484/30089"
+        ]
+      },
+      "hull": {
+        "nominal": "2084/8535",
+        "baseline_outer": [
+          "635332937/3612499968",
+          "8130415/21939456"
+        ],
+        "outer": [
+          "12627/65536",
+          "19623/65536"
+        ],
+        "attained": [
+          "5151/25537",
+          "7353/25681"
+        ]
+      }
+    },
+    "E/G88-A-22": {
+      "direction": {
+        "nominal": "7408/15291",
+        "baseline_outer": [
+          "222483/524288",
+          "1/2"
+        ],
+        "outer": [
+          "29209/65536",
+          "1/2"
+        ],
+        "attained": [
+          "3233/6821",
+          "6697/13643"
+        ]
+      },
+      "hull": {
+        "nominal": "1793/1954",
+        "baseline_outer": [
+          "787575547/1193110935",
+          "329427914/243222455"
+        ],
+        "outer": [
+          "51373/65536",
+          "4395/4096"
+        ],
+        "attained": [
+          "1041/1186",
+          "8561/8906"
+        ]
+      }
+    },
+    "E/G88-A-24": {
+      "direction": {
+        "nominal": "4837/12270",
+        "baseline_outer": [
+          "623657/2097152",
+          "1/2"
+        ],
+        "outer": [
+          "22017/65536",
+          "463/1024"
+        ],
+        "attained": [
+          "8076/22861",
+          "2286/5279"
+        ]
+      },
+      "hull": {
+        "nominal": "5953/10970",
+        "baseline_outer": [
+          "5052773701/12453653444",
+          "26787387083/37064484562"
+        ],
+        "outer": [
+          "28327/65536",
+          "42669/65536"
+        ],
+        "attained": [
+          "2039/4388",
+          "13617/21940"
+        ]
+      }
+    }
+  },
+  "between": {
+    "06-07": {
+      "baseline": "unresolved",
+      "joint": "separated",
+      "sufficient_alone": [
+        "direction"
+      ],
+      "pairs": {
+        "C/A": {
+          "direction": "separated",
+          "hull": "attainable",
+          "baseline": "separated",
+          "joint": "separated"
+        },
+        "C/B": {
+          "direction": "separated",
+          "hull": "attainable",
+          "baseline": "separated",
+          "joint": "separated"
+        },
+        "C/C": {
+          "direction": "separated",
+          "hull": "attainable",
+          "baseline": "separated",
+          "joint": "separated"
+        },
+        "C/D": {
+          "direction": "separated",
+          "hull": "attainable",
+          "baseline": "separated",
+          "joint": "separated"
+        },
+        "D/A": {
+          "direction": "separated",
+          "hull": "attainable",
+          "baseline": "unresolved",
+          "joint": "separated"
+        },
+        "D/B": {
+          "direction": "separated",
+          "hull": "attainable",
+          "baseline": "unresolved",
+          "joint": "separated"
+        },
+        "D/C": {
+          "direction": "separated",
+          "hull": "attainable",
+          "baseline": "unresolved",
+          "joint": "separated"
+        },
+        "D/D": {
+          "direction": "separated",
+          "hull": "attainable",
+          "baseline": "unresolved",
+          "joint": "separated"
+        }
+      }
+    },
+    "06-09": {
+      "baseline": "separated",
+      "joint": "separated",
+      "sufficient_alone": [
+        "direction"
+      ],
+      "pairs": {
+        "C/C": {
+          "direction": "separated",
+          "hull": "attainable",
+          "baseline": "separated",
+          "joint": "separated"
+        },
+        "C/D": {
+          "direction": "separated",
+          "hull": "attainable",
+          "baseline": "separated",
+          "joint": "separated"
+        },
+        "D/C": {
+          "direction": "separated",
+          "hull": "attainable",
+          "baseline": "separated",
+          "joint": "separated"
+        },
+        "D/D": {
+          "direction": "separated",
+          "hull": "attainable",
+          "baseline": "separated",
+          "joint": "separated"
+        }
+      }
+    },
+    "06-10": {
+      "baseline": "unresolved",
+      "joint": "separated",
+      "sufficient_alone": [
+        "direction"
+      ],
+      "pairs": {
+        "C/D": {
+          "direction": "separated",
+          "hull": "attainable",
+          "baseline": "separated",
+          "joint": "separated"
+        },
+        "D/D": {
+          "direction": "separated",
+          "hull": "unresolved",
+          "baseline": "unresolved",
+          "joint": "separated"
+        }
+      }
+    },
+    "06-11": {
+      "baseline": "separated",
+      "joint": "separated",
+      "sufficient_alone": [
+        "direction",
+        "hull"
+      ],
+      "pairs": {
+        "C/A": {
+          "direction": "separated",
+          "hull": "separated",
+          "baseline": "separated",
+          "joint": "separated"
+        },
+        "C/D": {
+          "direction": "separated",
+          "hull": "separated",
+          "baseline": "separated",
+          "joint": "separated"
+        },
+        "D/A": {
+          "direction": "separated",
+          "hull": "separated",
+          "baseline": "separated",
+          "joint": "separated"
+        },
+        "D/D": {
+          "direction": "separated",
+          "hull": "separated",
+          "baseline": "separated",
+          "joint": "separated"
+        }
+      }
+    },
+    "06-17": {
+      "baseline": "unresolved",
+      "joint": "separated",
+      "sufficient_alone": [
+        "direction",
+        "hull"
+      ],
+      "pairs": {
+        "C/E": {
+          "direction": "separated",
+          "hull": "separated",
+          "baseline": "separated",
+          "joint": "separated"
+        },
+        "C/F": {
+          "direction": "separated",
+          "hull": "separated",
+          "baseline": "separated",
+          "joint": "separated"
+        },
+        "D/E": {
+          "direction": "separated",
+          "hull": "separated",
+          "baseline": "unresolved",
+          "joint": "separated"
+        },
+        "D/F": {
+          "direction": "separated",
+          "hull": "separated",
+          "baseline": "unresolved",
+          "joint": "separated"
+        }
+      }
+    },
+    "06-22": {
+      "baseline": "unresolved",
+      "joint": "separated",
+      "sufficient_alone": [
+        "hull"
+      ],
+      "pairs": {
+        "C/E": {
+          "direction": "attainable",
+          "hull": "separated",
+          "baseline": "unresolved",
+          "joint": "separated"
+        },
+        "D/E": {
+          "direction": "attainable",
+          "hull": "separated",
+          "baseline": "unresolved",
+          "joint": "separated"
+        }
+      }
+    },
+    "06-24": {
+      "baseline": "unresolved",
+      "joint": "collision",
+      "sufficient_alone": [],
+      "pairs": {
+        "C/E": {
+          "direction": "attainable",
+          "hull": "attainable",
+          "baseline": "unresolved",
+          "joint": "collision"
+        },
+        "D/E": {
+          "direction": "attainable",
+          "hull": "attainable",
+          "baseline": "unresolved",
+          "joint": "collision"
+        }
+      }
+    },
+    "07-09": {
+      "baseline": "unresolved",
+      "joint": "collision",
+      "sufficient_alone": [],
+      "pairs": {
+        "A/C": {
+          "direction": "unresolved",
+          "hull": "unresolved",
+          "baseline": "unresolved",
+          "joint": "unresolved"
+        },
+        "A/D": {
+          "direction": "unresolved",
+          "hull": "unresolved",
+          "baseline": "unresolved",
+          "joint": "unresolved"
+        },
+        "B/C": {
+          "direction": "unresolved",
+          "hull": "unresolved",
+          "baseline": "unresolved",
+          "joint": "unresolved"
+        },
+        "B/D": {
+          "direction": "separated",
+          "hull": "unresolved",
+          "baseline": "unresolved",
+          "joint": "separated"
+        },
+        "C/C": {
+          "direction": "unresolved",
+          "hull": "unresolved",
+          "baseline": "unresolved",
+          "joint": "unresolved"
+        },
+        "C/D": {
+          "direction": "unresolved",
+          "hull": "unresolved",
+          "baseline": "unresolved",
+          "joint": "unresolved"
+        },
+        "D/C": {
+          "direction": "attainable",
+          "hull": "attainable",
+          "baseline": "unresolved",
+          "joint": "collision"
+        },
+        "D/D": {
+          "direction": "unresolved",
+          "hull": "unresolved",
+          "baseline": "unresolved",
+          "joint": "unresolved"
+        }
+      }
+    },
+    "07-10": {
+      "baseline": "unresolved",
+      "joint": "separated",
+      "sufficient_alone": [
+        "hull"
+      ],
+      "pairs": {
+        "A/D": {
+          "direction": "attainable",
+          "hull": "separated",
+          "baseline": "separated",
+          "joint": "separated"
+        },
+        "B/D": {
+          "direction": "unresolved",
+          "hull": "separated",
+          "baseline": "separated",
+          "joint": "separated"
+        },
+        "C/D": {
+          "direction": "attainable",
+          "hull": "separated",
+          "baseline": "unresolved",
+          "joint": "separated"
+        },
+        "D/D": {
+          "direction": "attainable",
+          "hull": "separated",
+          "baseline": "unresolved",
+          "joint": "separated"
+        }
+      }
+    },
+    "07-11": {
+      "baseline": "separated",
+      "joint": "separated",
+      "sufficient_alone": [
+        "direction",
+        "hull"
+      ],
+      "pairs": {
+        "A/A": {
+          "direction": "separated",
+          "hull": "separated",
+          "baseline": "separated",
+          "joint": "separated"
+        },
+        "A/D": {
+          "direction": "separated",
+          "hull": "separated",
+          "baseline": "separated",
+          "joint": "separated"
+        },
+        "B/A": {
+          "direction": "separated",
+          "hull": "separated",
+          "baseline": "separated",
+          "joint": "separated"
+        },
+        "B/D": {
+          "direction": "separated",
+          "hull": "separated",
+          "baseline": "separated",
+          "joint": "separated"
+        },
+        "C/A": {
+          "direction": "separated",
+          "hull": "separated",
+          "baseline": "separated",
+          "joint": "separated"
+        },
+        "C/D": {
+          "direction": "separated",
+          "hull": "separated",
+          "baseline": "separated",
+          "joint": "separated"
+        },
+        "D/A": {
+          "direction": "separated",
+          "hull": "separated",
+          "baseline": "separated",
+          "joint": "separated"
+        },
+        "D/D": {
+          "direction": "separated",
+          "hull": "separated",
+          "baseline": "separated",
+          "joint": "separated"
+        }
+      }
+    },
+    "07-17": {
+      "baseline": "separated",
+      "joint": "separated",
+      "sufficient_alone": [
+        "hull"
+      ],
+      "pairs": {
+        "A/E": {
+          "direction": "attainable",
+          "hull": "separated",
+          "baseline": "separated",
+          "joint": "separated"
+        },
+        "A/F": {
+          "direction": "attainable",
+          "hull": "separated",
+          "baseline": "separated",
+          "joint": "separated"
+        },
+        "B/E": {
+          "direction": "attainable",
+          "hull": "separated",
+          "baseline": "separated",
+          "joint": "separated"
+        },
+        "B/F": {
+          "direction": "attainable",
+          "hull": "separated",
+          "baseline": "separated",
+          "joint": "separated"
+        },
+        "C/E": {
+          "direction": "attainable",
+          "hull": "separated",
+          "baseline": "separated",
+          "joint": "separated"
+        },
+        "C/F": {
+          "direction": "attainable",
+          "hull": "separated",
+          "baseline": "separated",
+          "joint": "separated"
+        },
+        "D/E": {
+          "direction": "attainable",
+          "hull": "separated",
+          "baseline": "separated",
+          "joint": "separated"
+        },
+        "D/F": {
+          "direction": "attainable",
+          "hull": "separated",
+          "baseline": "separated",
+          "joint": "separated"
+        }
+      }
+    },
+    "07-22": {
+      "baseline": "separated",
+      "joint": "separated",
+      "sufficient_alone": [
+        "direction",
+        "hull"
+      ],
+      "pairs": {
+        "A/E": {
+          "direction": "separated",
+          "hull": "separated",
+          "baseline": "separated",
+          "joint": "separated"
+        },
+        "B/E": {
+          "direction": "separated",
+          "hull": "separated",
+          "baseline": "separated",
+          "joint": "separated"
+        },
+        "C/E": {
+          "direction": "separated",
+          "hull": "separated",
+          "baseline": "separated",
+          "joint": "separated"
+        },
+        "D/E": {
+          "direction": "separated",
+          "hull": "separated",
+          "baseline": "separated",
+          "joint": "separated"
+        }
+      }
+    },
+    "07-24": {
+      "baseline": "unresolved",
+      "joint": "separated",
+      "sufficient_alone": [
+        "direction"
+      ],
+      "pairs": {
+        "A/E": {
+          "direction": "separated",
+          "hull": "attainable",
+          "baseline": "unresolved",
+          "joint": "separated"
+        },
+        "B/E": {
+          "direction": "separated",
+          "hull": "attainable",
+          "baseline": "unresolved",
+          "joint": "separated"
+        },
+        "C/E": {
+          "direction": "separated",
+          "hull": "attainable",
+          "baseline": "unresolved",
+          "joint": "separated"
+        },
+        "D/E": {
+          "direction": "separated",
+          "hull": "attainable",
+          "baseline": "unresolved",
+          "joint": "separated"
+        }
+      }
+    },
+    "09-10": {
+      "baseline": "separated",
+      "joint": "separated",
+      "sufficient_alone": [
+        "direction"
+      ],
+      "pairs": {
+        "C/D": {
+          "direction": "separated",
+          "hull": "unresolved",
+          "baseline": "separated",
+          "joint": "separated"
+        },
+        "D/D": {
+          "direction": "separated",
+          "hull": "unresolved",
+          "baseline": "separated",
+          "joint": "separated"
+        }
+      }
+    },
+    "09-11": {
+      "baseline": "separated",
+      "joint": "separated",
+      "sufficient_alone": [
+        "direction",
+        "hull"
+      ],
+      "pairs": {
+        "C/A": {
+          "direction": "separated",
+          "hull": "separated",
+          "baseline": "separated",
+          "joint": "separated"
+        },
+        "C/D": {
+          "direction": "separated",
+          "hull": "separated",
+          "baseline": "separated",
+          "joint": "separated"
+        },
+        "D/A": {
+          "direction": "separated",
+          "hull": "separated",
+          "baseline": "separated",
+          "joint": "separated"
+        },
+        "D/D": {
+          "direction": "separated",
+          "hull": "separated",
+          "baseline": "separated",
+          "joint": "separated"
+        }
+      }
+    },
+    "09-17": {
+      "baseline": "unresolved",
+      "joint": "separated",
+      "sufficient_alone": [
+        "hull"
+      ],
+      "pairs": {
+        "C/E": {
+          "direction": "unresolved",
+          "hull": "separated",
+          "baseline": "unresolved",
+          "joint": "separated"
+        },
+        "C/F": {
+          "direction": "unresolved",
+          "hull": "separated",
+          "baseline": "unresolved",
+          "joint": "separated"
+        },
+        "D/E": {
+          "direction": "unresolved",
+          "hull": "separated",
+          "baseline": "unresolved",
+          "joint": "separated"
+        },
+        "D/F": {
+          "direction": "unresolved",
+          "hull": "separated",
+          "baseline": "unresolved",
+          "joint": "separated"
+        }
+      }
+    },
+    "09-22": {
+      "baseline": "separated",
+      "joint": "separated",
+      "sufficient_alone": [
+        "direction",
+        "hull"
+      ],
+      "pairs": {
+        "C/E": {
+          "direction": "separated",
+          "hull": "separated",
+          "baseline": "separated",
+          "joint": "separated"
+        },
+        "D/E": {
+          "direction": "separated",
+          "hull": "separated",
+          "baseline": "separated",
+          "joint": "separated"
+        }
+      }
+    },
+    "09-24": {
+      "baseline": "separated",
+      "joint": "separated",
+      "sufficient_alone": [
+        "direction"
+      ],
+      "pairs": {
+        "C/E": {
+          "direction": "separated",
+          "hull": "attainable",
+          "baseline": "separated",
+          "joint": "separated"
+        },
+        "D/E": {
+          "direction": "separated",
+          "hull": "attainable",
+          "baseline": "separated",
+          "joint": "separated"
+        }
+      }
+    },
+    "10-11": {
+      "baseline": "separated",
+      "joint": "separated",
+      "sufficient_alone": [
+        "direction",
+        "hull"
+      ],
+      "pairs": {
+        "D/A": {
+          "direction": "separated",
+          "hull": "separated",
+          "baseline": "separated",
+          "joint": "separated"
+        },
+        "D/D": {
+          "direction": "separated",
+          "hull": "separated",
+          "baseline": "separated",
+          "joint": "separated"
+        }
+      }
+    },
+    "10-17": {
+      "baseline": "unresolved",
+      "joint": "collision",
+      "sufficient_alone": [],
+      "pairs": {
+        "D/E": {
+          "direction": "attainable",
+          "hull": "attainable",
+          "baseline": "unresolved",
+          "joint": "collision"
+        },
+        "D/F": {
+          "direction": "attainable",
+          "hull": "attainable",
+          "baseline": "unresolved",
+          "joint": "collision"
+        }
+      }
+    },
+    "10-22": {
+      "baseline": "separated",
+      "joint": "separated",
+      "sufficient_alone": [
+        "direction",
+        "hull"
+      ],
+      "pairs": {
+        "D/E": {
+          "direction": "separated",
+          "hull": "separated",
+          "baseline": "separated",
+          "joint": "separated"
+        }
+      }
+    },
+    "10-24": {
+      "baseline": "unresolved",
+      "joint": "separated",
+      "sufficient_alone": [
+        "hull"
+      ],
+      "pairs": {
+        "D/E": {
+          "direction": "unresolved",
+          "hull": "separated",
+          "baseline": "unresolved",
+          "joint": "separated"
+        }
+      }
+    },
+    "11-17": {
+      "baseline": "separated",
+      "joint": "separated",
+      "sufficient_alone": [
+        "direction",
+        "hull"
+      ],
+      "pairs": {
+        "A/E": {
+          "direction": "separated",
+          "hull": "separated",
+          "baseline": "separated",
+          "joint": "separated"
+        },
+        "A/F": {
+          "direction": "separated",
+          "hull": "separated",
+          "baseline": "separated",
+          "joint": "separated"
+        },
+        "D/E": {
+          "direction": "separated",
+          "hull": "separated",
+          "baseline": "separated",
+          "joint": "separated"
+        },
+        "D/F": {
+          "direction": "separated",
+          "hull": "separated",
+          "baseline": "separated",
+          "joint": "separated"
+        }
+      }
+    },
+    "11-22": {
+      "baseline": "separated",
+      "joint": "separated",
+      "sufficient_alone": [
+        "direction",
+        "hull"
+      ],
+      "pairs": {
+        "A/E": {
+          "direction": "separated",
+          "hull": "separated",
+          "baseline": "separated",
+          "joint": "separated"
+        },
+        "D/E": {
+          "direction": "separated",
+          "hull": "separated",
+          "baseline": "separated",
+          "joint": "separated"
+        }
+      }
+    },
+    "11-24": {
+      "baseline": "separated",
+      "joint": "separated",
+      "sufficient_alone": [
+        "direction",
+        "hull"
+      ],
+      "pairs": {
+        "A/E": {
+          "direction": "separated",
+          "hull": "separated",
+          "baseline": "separated",
+          "joint": "separated"
+        },
+        "D/E": {
+          "direction": "separated",
+          "hull": "separated",
+          "baseline": "separated",
+          "joint": "separated"
+        }
+      }
+    },
+    "17-22": {
+      "baseline": "separated",
+      "joint": "separated",
+      "sufficient_alone": [
+        "direction",
+        "hull"
+      ],
+      "pairs": {
+        "E/E": {
+          "direction": "separated",
+          "hull": "separated",
+          "baseline": "separated",
+          "joint": "separated"
+        },
+        "F/E": {
+          "direction": "separated",
+          "hull": "separated",
+          "baseline": "separated",
+          "joint": "separated"
+        }
+      }
+    },
+    "17-24": {
+      "baseline": "separated",
+      "joint": "separated",
+      "sufficient_alone": [
+        "direction",
+        "hull"
+      ],
+      "pairs": {
+        "E/E": {
+          "direction": "separated",
+          "hull": "separated",
+          "baseline": "separated",
+          "joint": "separated"
+        },
+        "F/E": {
+          "direction": "separated",
+          "hull": "separated",
+          "baseline": "separated",
+          "joint": "separated"
+        }
+      }
+    },
+    "22-24": {
+      "baseline": "unresolved",
+      "joint": "separated",
+      "sufficient_alone": [
+        "hull"
+      ],
+      "pairs": {
+        "E/E": {
+          "direction": "unresolved",
+          "hull": "separated",
+          "baseline": "unresolved",
+          "joint": "separated"
+        }
+      }
+    }
+  },
+  "witnesses": {
+    "06-24": {
+      "left": "C/G88-A-06",
+      "subdivided": "D/G88-A-06",
+      "right": "E/G88-A-24",
+      "direction": "690512/1572269",
+      "hull": "50371/87841",
+      "tips": [
+        [
+          "49/2",
+          24
+        ],
+        [
+          "65/2",
+          "131/2"
+        ]
+      ],
+      "chain": [
+        [
+          "215/4",
+          "159/4"
+        ],
+        [
+          30,
+          "103/4"
+        ],
+        [
+          8,
+          "205/4"
+        ],
+        [
+          10,
+          "269/4"
+        ],
+        [
+          "115/4",
+          100
+        ],
+        [
+          "147/2",
+          "573/4"
+        ]
+      ],
+      "diagonal": [
+        [
+          "121/2",
+          "295/4"
+        ],
+        [
+          "45/2",
+          "695/4"
+        ]
+      ],
+      "radicand": "397470344497943/2664009548512936",
+      "t_bracket": [
+        "153/500",
+        "307/1000"
+      ],
+      "original_intersection": {
+        "s5": "71/234",
+        "s6": "47/117",
+        "point": [
+          "5281/117",
+          "13007/117"
+        ]
+      },
+      "moved_intersection": {
+        "s5": "4355/12237",
+        "s6": "20383/48948",
+        "point": [
+          "546700/12237",
+          "5648215/48948"
+        ]
+      }
+    },
+    "07-09": {
+      "left": "D/G88-A-07",
+      "right": "C/G88-A-09",
+      "direction": "1654326/7111079",
+      "hull": "1319212/2549893",
+      "left_lines": [
+        [
+          [
+            "72/5",
+            "49/2"
+          ],
+          [
+            "9433902557045330938269317015083/232304255491662813560392544000",
+            "1163/10"
+          ]
+        ],
+        [
+          [
+            "9433902557045330938269317015083/232304255491662813560392544000",
+            "1163/10"
+          ],
+          [
+            "323/5",
+            "401/2"
+          ]
+        ],
+        [
+          [
+            "752821664119/11219529200",
+            "339/10"
+          ],
+          [
+            "9433902557045330938269317015083/232304255491662813560392544000",
+            "1163/10"
+          ]
+        ],
+        [
+          [
+            "9433902557045330938269317015083/232304255491662813560392544000",
+            "1163/10"
+          ],
+          [
+            "149/10",
+            "1961/10"
+          ]
+        ]
+      ],
+      "right_lines": [
+        [
+          [
+            "63/10",
+            "164/5"
+          ],
+          [
+            "81/5",
+            "922/5"
+          ]
+        ],
+        [
+          [
+            "201/5",
+            "77/2"
+          ],
+          [
+            "129/2",
+            "363/2"
+          ]
+        ],
+        [
+          [
+            "32/5",
+            "476/5"
+          ],
+          [
+            "577/10",
+            "1197/10"
+          ]
+        ]
+      ],
+      "original_s3_parameters": {
+        "s1": "3/703",
+        "s2": "1177/1168"
+      },
+      "moved_s3_parameters": {
+        "s1": "60260/753453",
+        "s2": "621121/674055"
+      }
+    },
+    "10-17": {
+      "left": "D/G88-A-10",
+      "right": "E/G88-A-17",
+      "other": "F/G88-A-17",
+      "direction": "127684/445269",
+      "hull": "55702/193205",
+      "fork": [
+        [
+          40,
+          "49/2"
+        ],
+        [
+          "103/4",
+          "717/4"
+        ],
+        [
+          "81/4",
+          "197/4"
+        ],
+        [
+          "263/4",
+          "175/4"
+        ]
+      ],
+      "stem": [
+        [
+          27,
+          "149/4"
+        ],
+        [
+          "12451/303",
+          "759/4"
+        ]
+      ],
+      "center": [
+        34,
+        113
+      ],
+      "radicand": "1609868090004691/1191552579210025",
+      "a_bracket": [
+        "81/500",
+        "163/1000"
+      ]
+    }
+  }
+}

@@ -1,0 +1,54 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1140" height="542" viewBox="0 0 1140 542" role="img" aria-labelledby="title desc">
+<title id="title">Three pairs of Kylver positions with identical scores</title>
+<desc id="desc">At each pair of positions, permitted movements give the same direction spread and hull ratio. Corrected lines at 06 and 24, 07 and 09, and 10 and 17 are scaled uniformly to equal diameter.</desc>
+<rect width="1140" height="542" fill="#edf4f4"/>
+<g font-family="Arial, Helvetica, sans-serif">
+<text x="27" y="34" text-anchor="start" fill="#405d68" font-weight="700" font-size="15">ARG-01   /   KYLVER   /   CORRECTED GEOMETRY</text>
+<text x="27" y="77" text-anchor="start" fill="#153440" font-weight="700" font-size="32">Different positions can give exactly the same two scores</text>
+<rect x="30" y="100" width="348" height="386" rx="12" fill="#fff"/>
+<text x="123" y="137" text-anchor="middle" fill="#00746a" font-weight="700" font-size="19">06  ·  Reader C</text>
+<line x1="155.201" y1="166.844" x2="52.185" y2="250.456" stroke="#00746a" stroke-width="4.5" stroke-linecap="round"/>
+<line x1="52.185" y1="250.456" x2="193.815" y2="367.156" stroke="#00746a" stroke-width="4.5" stroke-linecap="round"/>
+<text x="285" y="137" text-anchor="middle" fill="#ae4415" font-weight="700" font-size="19">24  ·  Reader E</text>
+<line x1="302.896" y1="184.403" x2="270.201" y2="165.131" stroke="#ae4415" stroke-width="4.5" stroke-linecap="round"/>
+<line x1="270.201" y1="165.131" x2="239.916" y2="200.234" stroke="#ae4415" stroke-width="4.5" stroke-linecap="round"/>
+<line x1="239.916" y1="200.234" x2="242.669" y2="222.260" stroke="#ae4415" stroke-width="4.5" stroke-linecap="round"/>
+<line x1="242.669" y1="222.260" x2="268.481" y2="267.344" stroke="#ae4415" stroke-width="4.5" stroke-linecap="round"/>
+<line x1="268.481" y1="267.344" x2="330.084" y2="326.883" stroke="#ae4415" stroke-width="4.5" stroke-linecap="round"/>
+<line x1="312.188" y1="231.208" x2="259.877" y2="368.869" stroke="#ae4415" stroke-width="4.5" stroke-linecap="round"/>
+<path d="M 55 393 h 298" stroke="#d7e3e3"/>
+<text x="55" y="427" text-anchor="start" fill="#405d68" font-weight="400" font-size="18">Direction</text>
+<text x="353" y="427" text-anchor="end" fill="#153440" font-weight="700" font-size="19">690512/1572269</text>
+<text x="55" y="461" text-anchor="start" fill="#405d68" font-weight="400" font-size="18">Hull</text>
+<text x="353" y="461" text-anchor="end" fill="#153440" font-weight="700" font-size="19">50371/87841</text>
+<rect x="396" y="100" width="348" height="386" rx="12" fill="#fff"/>
+<text x="489" y="137" text-anchor="middle" fill="#00746a" font-weight="700" font-size="19">07  ·  Reader D</text>
+<line x1="459.630" y1="168.912" x2="488.845" y2="271.236" stroke="#00746a" stroke-width="4.5" stroke-linecap="round"/>
+<line x1="488.845" y1="271.236" x2="515.585" y2="365.088" stroke="#00746a" stroke-width="4.5" stroke-linecap="round"/>
+<line x1="518.370" y1="179.390" x2="488.845" y2="271.236" stroke="#00746a" stroke-width="4.5" stroke-linecap="round"/>
+<line x1="488.845" y1="271.236" x2="460.187" y2="360.184" stroke="#00746a" stroke-width="4.5" stroke-linecap="round"/>
+<text x="651" y="137" text-anchor="middle" fill="#ae4415" font-weight="700" font-size="19">09  ·  Reader C</text>
+<line x1="613.824" y1="170.164" x2="626.472" y2="363.836" stroke="#ae4415" stroke-width="4.5" stroke-linecap="round"/>
+<line x1="657.132" y1="177.446" x2="688.176" y2="360.132" stroke="#ae4415" stroke-width="4.5" stroke-linecap="round"/>
+<line x1="613.952" y1="249.881" x2="679.489" y2="281.181" stroke="#ae4415" stroke-width="4.5" stroke-linecap="round"/>
+<path d="M 421 393 h 298" stroke="#d7e3e3"/>
+<text x="421" y="427" text-anchor="start" fill="#405d68" font-weight="400" font-size="18">Direction</text>
+<text x="719" y="427" text-anchor="end" fill="#153440" font-weight="700" font-size="19">1654326/7111079</text>
+<text x="421" y="461" text-anchor="start" fill="#405d68" font-weight="400" font-size="18">Hull</text>
+<text x="719" y="461" text-anchor="end" fill="#153440" font-weight="700" font-size="19">1319212/2549893</text>
+<rect x="762" y="100" width="348" height="386" rx="12" fill="#fff"/>
+<text x="855" y="137" text-anchor="middle" fill="#00746a" font-weight="700" font-size="19">10  ·  Reader D</text>
+<line x1="845.676" y1="165.433" x2="864.447" y2="368.567" stroke="#00746a" stroke-width="4.5" stroke-linecap="round"/>
+<line x1="824.194" y1="252.550" x2="885.806" y2="280.118" stroke="#00746a" stroke-width="4.5" stroke-linecap="round"/>
+<text x="1017" y="137" text-anchor="middle" fill="#ae4415" font-weight="700" font-size="19">17  ·  Reader E</text>
+<line x1="1013.062" y1="165.430" x2="994.356" y2="368.570" stroke="#ae4415" stroke-width="4.5" stroke-linecap="round"/>
+<line x1="1013.062" y1="165.430" x2="987.136" y2="197.919" stroke="#ae4415" stroke-width="4.5" stroke-linecap="round"/>
+<line x1="1013.062" y1="165.430" x2="1046.864" y2="190.699" stroke="#ae4415" stroke-width="4.5" stroke-linecap="round"/>
+<path d="M 787 393 h 298" stroke="#d7e3e3"/>
+<text x="787" y="427" text-anchor="start" fill="#405d68" font-weight="400" font-size="18">Direction</text>
+<text x="1085" y="427" text-anchor="end" fill="#153440" font-weight="700" font-size="19">127684/445269</text>
+<text x="787" y="461" text-anchor="start" fill="#405d68" font-weight="400" font-size="18">Hull</text>
+<text x="1085" y="461" text-anchor="end" fill="#153440" font-weight="700" font-size="19">55702/193205</text>
+<text x="30" y="520" text-anchor="start" fill="#405d68" font-weight="400" font-size="19">Each drawing has the same diameter. The lines show possible placements within the endpoint limits.</text>
+</g>
+</svg>
